@@ -1,0 +1,1331 @@
+{
+  "pdf": "C:\\Users\\pverm\\repos\\edtech\\AQA_Physics\\2022\\74081\\AQA-74081-MS-JUN22.PDF",
+  "tables": [
+    {
+      "page_number": 6,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        87.98,
+        756.18,
+        113.18
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 6,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        118.82,
+        756.18,
+        293.32
+      ],
+      "table_rows": [
+        [
+          "01.1",
+          "4 234\n\u03b1 \u2713+ Th \u2713\n2 90",
+          "1 mark each for alpha and Th; numbers must\nbe correct\nMust see \u201c+\u201d for full marks\nCondone He for alpha\nIf no other mark is given, one mark can be\nawarded if He-3 is used and A and Z are\ncorrect\nMAX 1 for extra particles but condone \u201c+ 2e(-)\u201d\n(not 2\uf062)\nIgnore symbol that is used for Thorium",
+          "2",
+          "2 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 6,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        319.12,
+        756.18,
+        344.32
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 6,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        350.08,
+        756.18,
+        531.6
+      ],
+      "table_rows": [
+        [
+          "01.2",
+          "Idea that a neutron changes to proton/beta minus decay \u2713\nThe particle is W- because\nThis is a weak interaction / it involves the weak force /\nthere is a quark change\nand indication that charge is conserved \u2713",
+          "For MP1 condone \u201cdown quark changes to up\nquark\".\nEvidence for MP1 can be found in the form of\nequations or diagrams.\nSecond mark requires some explanation of\nwhy particle is negative.\nMAX 1 for a complete consistent inverse\ninteraction leading to W+.",
+          "2",
+          "1 x AO2\n1 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 7,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        147.92,
+        756.18,
+        173.06
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 7,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        178.82,
+        756.18,
+        344.38
+      ],
+      "table_rows": [
+        [
+          "01.3",
+          "(FOR:)\nLines C is in (both) hydrogen (and helium spectra)\nOR\nLine E is in (both) sodium (and helium spectra)\u2713\n(AGAINST:)\nLine D is missing (is in neither the hydrogen nor the sodium\nspectra) \u2713",
+          "Treat references to A, B and F\nin FOR or AGAINST\nas neutral.\nMust link line to an element\nIgnore any discussion of any \u201cmissing\u201d lines\nin the helium spectrum.\nCondone use of 390 / 440 / 490 / 505 / 590 /\n670 (nm) for A/B/C/D/E/F\nCondone emission for absorption",
+          "2",
+          "2 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 1,
+      "bbox": [
+        41.24,
+        87.68,
+        756.18,
+        112.82
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 2,
+      "bbox": [
+        41.24,
+        118.46,
+        756.18,
+        239.98
+      ],
+      "table_rows": [
+        [
+          "01.4",
+          "Wavelength = 580 nm to 590 nm \u2713\nUse of E = hc/(their wavelength) \u2713\nConversion of their E in J to eV \u2713",
+          "Expect to see answer in range 2.11 to 2.14\n(eV) \u2713\nWhen an energy difference between two\nspectral wavelengths is correctly calculated,\nonly MP2 and MP3 can be scored.",
+          "3",
+          "1 x AO3\n2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 3,
+      "bbox": [
+        41.24,
+        271.6,
+        756.18,
+        296.8
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 4,
+      "bbox": [
+        41.24,
+        301.9,
+        756.18,
+        497.4
+      ],
+      "table_rows": [
+        [
+          "01.5",
+          "Photon is energy carrier OWTTE \u2713\nIn absorption atom becomes excited/moves to higher\nenergy state/level (by absorbing photon) \u2713\nIn emission atom de-excited/moves to lower energy state\n(by emitting photon) \u2713",
+          "Condone omission of reference to energy\nstates/levels in either MP2 or MP3 but not\nboth.\nTreat discussion of any other irrelevant\nphenomenon or incorrect physics as talk out\nin that marking point.\nAllow \u201cenergy shell\u201d but not \u201cshell\u201d.\nCondone electron for atom\nSuggestions that limit transitions to/from\nground state penalise in either MP2 or MP3\nonce only.",
+          "3",
+          "3 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 5,
+      "bbox": [
+        41.24,
+        503.04,
+        699.56,
+        525.06
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "12"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        88.7,
+        756.18,
+        113.84
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        119.48,
+        756.18,
+        223.4
+      ],
+      "table_rows": [
+        [
+          "02.1",
+          "down quark changes to up quark \u2713",
+          "Allow \u201cd\u2192u\u201d\nCondone udd\u2192uud\nCondone U for u but not D for d.\nDo not accept answers with extra particles.",
+          "1",
+          "AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        253.0,
+        756.18,
+        278.2
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        283.96,
+        756.18,
+        410.28
+      ],
+      "table_rows": [
+        [
+          "02.2",
+          "Idea that (graph shows that) beta particles (from C-14)\nhave a range of (kinetic) energies \u2713\nThere is a fixed/maximum/total amount of energy (released\nby C-14) so there must be another particle that carries the\nenergy differences/missing energy away \u2713",
+          "A mention of conservation of energy on its\nown is insufficient for MP2.",
+          "2",
+          "2 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 5,
+      "bbox": [
+        41.34,
+        439.86,
+        756.18,
+        465.06
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 9,
+      "table_index": 6,
+      "bbox": [
+        41.34,
+        470.82,
+        756.18,
+        516.18
+      ],
+      "table_rows": [
+        [
+          "02.3",
+          "neutron \u2713",
+          "Condone \u201cn\u201d but not \u201cN\u201d.\nDo not allow \u201cudd\u201d.",
+          "1",
+          "AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 10,
+      "table_index": 1,
+      "bbox": [
+        41.19,
+        101.72,
+        756.18,
+        126.86
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 10,
+      "table_index": 2,
+      "bbox": [
+        41.19,
+        132.62,
+        756.18,
+        449.82
+      ],
+      "table_rows": [
+        [
+          "02.4",
+          "Calculation of minimum energy produced in annihilation of\npositron and electron (from rest mass energy \u00d72)\nE.g. 2 \u00d7 0.51 MeV = 1.6 \u00d7 10\u221213 J \u2713\n(2 photons produced so) energy per photon = 8.2 \u00d7 10\u221214 J\n\u2713\nConclusion consistent with their calculated minimum\nenergy. \u2713\nALTERNATIVE\nOne calculation of mass equivalence of photon energy\u2713\nCalculation of remaining mass equivalents\nOR\ndeduction about the other two photon energies \u2713\nOnly G3 has sufficient energy to have been made in\nannihilation. \u2713",
+          "Calculation of the photon energy based on\none particle can get MP2.\nThe \u2018correct\u2019 answer would be a conclusion\nleading to G3 only.\nIf no other mark awarded, award one mark for\ndetermining rest energy of positron or\nelectron in J.\nAllow mass equivalent calculations in (M)eV\nAllow explanation in terms of positron and\nelectron for annihilation in alternative MP3",
+          "3",
+          "3 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 10,
+      "table_index": 3,
+      "bbox": [
+        41.19,
+        455.46,
+        699.27,
+        477.48
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "7"
+        ]
+      ]
+    },
+    {
+      "page_number": 11,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        88.7,
+        756.18,
+        113.84
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 11,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        119.48,
+        756.18,
+        531.72
+      ],
+      "table_rows": [
+        [
+          "03.1",
+          "Volume of A = area \u00d7 length = 4.16 \u00d7 10\u22124 m3\nOR\nMass of A = W/g = 3.6 kg \u2713\nUse density equation \u2713\nCompares\na calculated property of brass (e.g. weight, length or\ndiameter) with A\nOR\nthe calculated density of A with density of brass\nOR\nthe calculated mass of A with the calculated mass\nof brass\nand therefore brass \u2713\nExample:\nVolume of A = area \u00d7 length = 4.16 \u00d7 10\u22124 m3\u2713\nMass if brass = density \u00d7 volume = 3.58 kg\u2713\nWeight = 3.58 \u00d7 9.81 = 35 N (which is weight of A)\nand therefore brass is correct. \u2713",
+          "Condone POT error in M P1\nDo not allow use of weight in density equation\nDo not accept 8.3 x 103 for density of A .\nAward zero marks for an unsupported answer\n\u201cBrass\u201d\nOnly award MP3 if answer \u201cbrass\u201d given.",
+          "3",
+          "3 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        75.0,
+        756.18,
+        100.16
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        105.26,
+        756.18,
+        144.62
+      ],
+      "table_rows": [
+        [
+          "03.2",
+          "Use of T = (35) cos 55 \u2713\n2 x their T (= 40 N) \u2713",
+          "",
+          "2",
+          "2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        170.42,
+        756.18,
+        195.56
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        200.66,
+        756.18,
+        284.2
+      ],
+      "table_rows": [
+        [
+          "03.3",
+          "Angle (to horizontal) decreases \u2713\n(Weight/tension in rope remains constant at 35 N)\nSo horizontal components (from tension in rope) increase\n\u2713\n(Therefore tension in cable must increase)",
+          "Do not award MP2 if answer suggests that\ntension in rope increases.\nDo not allow \u201ctension increases\u201d for credit.",
+          "2",
+          "2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 5,
+      "bbox": [
+        41.34,
+        310.0,
+        756.18,
+        335.14
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 12,
+      "table_index": 6,
+      "bbox": [
+        41.34,
+        340.24,
+        756.18,
+        520.86
+      ],
+      "table_rows": [
+        [
+          "03.4",
+          "Component of the force at right angle to door\n= 41 cos (90\u221212) / 41 sin (12)\n= 8.5 N \u2713\nMoment = 8.5 \u00d7 0.95 = 8.1 (N m) \u2713\nAllow ecf from their value of weight component .",
+          "Alternative:\nPerpendicular distance = 0.95 sin (12)\n= 0.198 m \u2713\nMoment = 41 \u00d7 0.198 = 8.1 \u2713\nAllow ecf from their value of perpendicular\ndistance.\n(Calculator value is 8.098 160 3)\nAward zero marks for simply multiplying 41 N\n\u00d7 0.95 m.",
+          "2",
+          "2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 13,
+      "table_index": 1,
+      "bbox": [
+        41.19,
+        75.0,
+        756.18,
+        100.16
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 13,
+      "table_index": 2,
+      "bbox": [
+        41.19,
+        105.8,
+        756.18,
+        452.64
+      ],
+      "table_rows": [
+        [
+          "03.5",
+          "ALTERNATIVE 1\nIncrease weight / density / mass / volume of A \u2713\nIncreases tension (and therefore moment) \u2713\nALTERNATIVE 2\nPosition pulley R further (out) from gate hinges / increase\ndiameter of pulley R \u2713\nIncreases angle and therefore bigger perpendicular\ncomponent (and therefore moment). \u2713\nALTERNATIVE 3\nDecrease angle of rope eg by putting P and fixed point\ncloser together / further to right \u2713\nIncreases tension (and therefore moment) \u2713\nALTERNATIVE 4\nMove D further from hinge/R OR make C longer \u2713\nIncreases perpendicular distance (and therefore moment)\n\u2713",
+          "Any 2 alternatives\nIf more than two answers given, mark first\ntwo. Ignore the 1 and 2 in answer lines.",
+          "4",
+          "4 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 13,
+      "table_index": 3,
+      "bbox": [
+        41.19,
+        458.28,
+        699.24,
+        480.3
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "13"
+        ]
+      ]
+    },
+    {
+      "page_number": 14,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        88.7,
+        756.18,
+        113.84
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 14,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        128.84,
+        756.18,
+        206.3
+      ],
+      "table_rows": [
+        [
+          "04.1",
+          "\ud835\udc492 6.22\n\ud835\udc45 = = = 8.5(4) (\uf057)\u2713\n\ud835\udc43 4.5",
+          "Condone use of W for P.",
+          "1",
+          "AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 15,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        75.0,
+        756.18,
+        100.16
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 15,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        105.26,
+        756.18,
+        517.98
+      ],
+      "table_rows": [
+        [
+          "04.2",
+          "Calculation of current in lamp (0.73 A)\nOR\nCalculation of current in 12 \uf057 resistor (0.52 A)\nOR\nCalculation of parallel pair resistance (5.0 \u03a9) \u2713\nCalculation of total circuit current (1.2(4) A)\nOR\nCalculation of total circuit resistance (7.5 \uf057)\nOR\nExpression of potential divider arrangement\n\ud835\udf00\u22126.2 6.2\n= OR\n\ud835\udc5f external \ud835\udc45\n\ud835\udf00 6.2\n= \u2713\ntotal circuit restance external R\n(emf = terminal pd + Ir = 6.2 + (1.24 \u00d7 2.5))\n9.3(1) V \u2713",
+          "Allow ecf from 04.1\nAllow alternative methods\nGive full credit to answers that use 9\uf057 :\nExpected values for this method are\nLamp current = 0.69 A\nCurrent in 12 \uf057 resistor = 0.52 A\nParallel pair resistance = 5.1(4) \uf057\nTotal circuit resistance = 7.6(4) \uf057\nTotal circuit current = 1.2(1) A\nemf = 9.2(1) V",
+          "3",
+          "3 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 16,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        100.28,
+        756.18,
+        125.48
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 16,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        130.58,
+        756.18,
+        260.2
+      ],
+      "table_rows": [
+        [
+          "04.3",
+          "Evidence of calculation of A ( = \u03c0 (d / 2)2 = 2.84 \u00d7 10\u22128 ) \u2713\nUse of their A in the resistivity equation = RA/l \u2713\nTo give 5.1\u00d7 10\u22128 (\uf057m)\u2713",
+          "Allow POT errors in MP1 and MP2\nAllow answers that round to 5.10\u00d7 10\u22128 (\uf057m)",
+          "3",
+          "3 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 16,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        286.0,
+        756.18,
+        311.14
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 16,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        316.24,
+        756.18,
+        441.42
+      ],
+      "table_rows": [
+        [
+          "04.4",
+          "Resistance increases \u2713\nReduces current through lamp\nand lamp dimmer\nOR\nGreater pd across plugs as potential divider\nand lamp dimmer\u2713",
+          "Do not condone explanations that confuse\ncurrent and potential difference.\nDo not condone \u201ccurrent across\u201d or \u201cpd\nthrough\u201d.",
+          "2",
+          "2 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 17,
+      "table_index": 1,
+      "bbox": [
+        41.24,
+        87.68,
+        756.18,
+        112.82
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 17,
+      "table_index": 2,
+      "bbox": [
+        41.24,
+        118.46,
+        756.18,
+        245.98
+      ],
+      "table_rows": [
+        [
+          "04.5",
+          "(Resistance increases)\nReduces current in circuit / battery\nOR\nIncreases (external) circuit resistance \u2713\nReduces pd dropped across internal resistance of cell /\nincreases terminal pd so lamp brighter. \u2713",
+          "Award MAX 1 for arguments dealing with\ninitial dimming of bulb when wire attached.\nCondone \u201cpd across lamp and resistor /\nparallel section\u201d for \u201cterminal pd\u201d.\nCondone \u201clost volts\u201d.",
+          "2",
+          "2 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 17,
+      "table_index": 3,
+      "bbox": [
+        41.24,
+        251.62,
+        699.4,
+        273.64
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "11"
+        ]
+      ]
+    },
+    {
+      "page_number": 17,
+      "table_index": 4,
+      "bbox": [
+        41.24,
+        299.8,
+        756.18,
+        324.94
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 17,
+      "table_index": 5,
+      "bbox": [
+        41.24,
+        330.58,
+        756.18,
+        389.98
+      ],
+      "table_rows": [
+        [
+          "05.1",
+          "Use of time = angle \uf0b8 angular speed \u2713\nTo get 3.5 (s) \u2713",
+          "Alternative for MP1: Accept distance\uf0b8speed\nwhen circumference has been calculated.\nAccept answers that round to 3.49",
+          "2",
+          "2 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 18,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        107.9,
+        756.18,
+        133.1
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 18,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        138.14,
+        756.18,
+        165.2
+      ],
+      "table_rows": [
+        [
+          "05.2",
+          "Arrow towards centre of turntable . \u2713",
+          "",
+          "1",
+          "AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 18,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        191.0,
+        756.18,
+        216.14
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 18,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        221.24,
+        756.18,
+        338.38
+      ],
+      "table_rows": [
+        [
+          "05.3",
+          "Use of F = mrw2\nOR\ndetermination of centripetal acceleration and then F=ma \u2713\nTo give 0.097 N \u2713",
+          "Shown by substitution.\nCondone use of diameter or radius halved in\nMP1.\nAccept negative answer.\nCalculator value: 0.0972",
+          "2",
+          "2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 19,
+      "table_index": 1,
+      "bbox": [
+        41.34,
+        87.68,
+        756.18,
+        112.82
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 19,
+      "table_index": 2,
+      "bbox": [
+        41.34,
+        117.92,
+        756.18,
+        344.44
+      ],
+      "table_rows": [
+        [
+          "05.4",
+          "States block is (constantly) changing direction \u2713\nUses appropriate Newton law of motion to link evidence (to\nshow that a force acts) \u2713\nAlternative 1\nBlock constantly changing direction (at constant speed) \u2713\nUses N1 to show that a force must apply \u2713\nAlternative 2\nChanging direction shows (centripetal) acceleration \u2713\nUses N2 to show that a force must apply \u2713",
+          "Reference can be to the name of the law or to\na description of what the law says.\nCondone lack of \u201cresultant force\u201d in N1 and\nN2.\nUse of \u201cchanging velocity\u201d without reference\nto direction is not enough for MP1.",
+          "2",
+          "2 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 19,
+      "table_index": 3,
+      "bbox": [
+        41.34,
+        370.24,
+        756.18,
+        395.38
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 19,
+      "table_index": 4,
+      "bbox": [
+        41.34,
+        400.49,
+        756.18,
+        477.0
+      ],
+      "table_rows": [
+        [
+          "05.5",
+          "Use of pendulum equation by substitution\nor manipulation \u2713\nTo give 1.55 m \u2713",
+          "Allow 2+ sf\nAllow answer that rounds to 1.55\nUse of g = 10 N kg-1 gives 1.58 \u2013 do not allow\nfor MP2",
+          "2",
+          "2 x AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 20,
+      "table_index": 1,
+      "bbox": [
+        41.24,
+        100.28,
+        756.18,
+        125.48
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 20,
+      "table_index": 2,
+      "bbox": [
+        41.24,
+        130.58,
+        756.18,
+        283.54
+      ],
+      "table_rows": [
+        [
+          "05.6",
+          "Amplitude \u2013 the pendulum shadow amplitude becomes\nless than the block shadow amplitude \u2713\nPhase \u2013 time period decreases/changes OR frequency\nincreases/changes (as pendulum amplitude gets less)\ntherefore phase changes \u2713",
+          "Must see a comparison for MP1\nCondone:\nthe time periods/ frequencies remain identical\ntherefore the shadows remain in phase",
+          "2",
+          "2 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 20,
+      "table_index": 3,
+      "bbox": [
+        41.24,
+        288.58,
+        699.4,
+        310.6
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "11"
+        ]
+      ]
+    },
+    {
+      "page_number": 20,
+      "table_index": 4,
+      "bbox": [
+        41.24,
+        336.4,
+        756.18,
+        361.54
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 20,
+      "table_index": 5,
+      "bbox": [
+        41.24,
+        367.18,
+        756.18,
+        463.86
+      ],
+      "table_rows": [
+        [
+          "06.1",
+          "As angle of refraction greater than angle of incidence with\nreference to Snell\u2019s law / n = sin i \uf0b8 sin r\nOR\nlight bends away from normal when it speeds up \u2713\n(Therefore n >n )\nA B",
+          "",
+          "1",
+          "AO1"
+        ]
+      ]
+    },
+    {
+      "page_number": 21,
+      "table_index": 1,
+      "bbox": [
+        41.24,
+        87.68,
+        756.18,
+        112.82
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 21,
+      "table_index": 2,
+      "bbox": [
+        41.24,
+        117.92,
+        756.18,
+        190.76
+      ],
+      "table_rows": [
+        [
+          "06.2",
+          "Calculation of angle of incidence = 90\uf0b0\u221243\uf0b0 = 47\uf0b0 \u2713\nUse of Snell\u2019s law to give angle of refraction\n= 61(.4) \uf0b0 cao \u2713",
+          "MP1 may be seen on diagram\nCalculator value: 61.357 115 7",
+          "2",
+          "2 x AO2"
+        ]
+      ]
+    },
+    {
+      "page_number": 21,
+      "table_index": 3,
+      "bbox": [
+        41.24,
+        216.56,
+        756.18,
+        241.72
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Answers",
+          "Additional comments/Guidelines",
+          "Mark",
+          "AO"
+        ]
+      ]
+    },
+    {
+      "page_number": 21,
+      "table_index": 4,
+      "bbox": [
+        41.24,
+        246.82,
+        756.18,
+        508.02
+      ],
+      "table_rows": [
+        [
+          "06.3",
+          "Use of sin c = 1/n to get c = 48\uf0b0\nOR\ni = (180\uf0b0 \u2013 43\uf0b0 \u2212 61.4\uf0b0 =) 76\uf0b0 \u2713\nOther calculation and i greater than c therefore tir \u2713\nRay reflecting off P to land where the top of the n of \u2018not to\nscale\u2019 label meets the glass surface \u2713",
+          "Condone 77\uf0b0 but not 75\uf0b0\nNo ecf from MP1 to MP2\nAllow a range:",
+          "3",
+          "3 x AO3"
+        ]
+      ]
+    },
+    {
+      "page_number": 21,
+      "table_index": 5,
+      "bbox": [
+        41.24,
+        513.66,
+        699.4,
+        535.68
+      ],
+      "table_rows": [
+        [
+          "Total",
+          "",
+          "",
+          "6"
+        ]
+      ]
+    },
+    {
+      "page_number": 22,
+      "table_index": 1,
+      "bbox": [
+        56.94,
+        88.04,
+        609.58,
+        521.64
+      ],
+      "table_rows": [
+        [
+          "Question",
+          "Key",
+          "Answer"
+        ],
+        [
+          "07",
+          "C (AO1)",
+          "work done and the moment of a couple"
+        ],
+        [
+          "08",
+          "D (AO3)",
+          "m \u03bc p"
+        ],
+        [
+          "09",
+          "B (AO1)",
+          "106 J"
+        ],
+        [
+          "10",
+          "A (AO2)",
+          "4.4 \u00d7 107 C kg\u20131"
+        ],
+        [
+          "11",
+          "C (AO1)",
+          "from 0.5 fm to 3 fm up to 0.5 fm"
+        ],
+        [
+          "12",
+          "B (AO1)",
+          "Strange particles are always created in pairs."
+        ],
+        [
+          "13",
+          "B (AO2)",
+          "s\u016b"
+        ],
+        [
+          "14",
+          "B (AO2)",
+          "maximum kinetic energy of a photoelectron"
+        ],
+        [
+          "15",
+          "B (AO1)",
+          "absorbs photons of ultraviolet light from the gas and emits visible light."
+        ],
+        [
+          "16",
+          "A (AO1)",
+          "electron diffraction photoelectric effect"
+        ],
+        [
+          "17",
+          "D (AO2)",
+          "a proton moving at 8 \u00d7 105 m s\u22121"
+        ],
+        [
+          "18",
+          "C (AO2)",
+          "It oscillates with a time period of 1.5 ms."
+        ],
+        [
+          "19",
+          "A (AO1)",
+          "first"
+        ],
+        [
+          "20",
+          "D (AO2)",
+          "2.2 \u00d7 10\u22124 m"
+        ],
+        [
+          "21",
+          "D (AO2)",
+          "9"
+        ],
+        [
+          "22",
+          "A (AO1)",
+          "270 km"
+        ]
+      ]
+    },
+    {
+      "page_number": 23,
+      "table_index": 1,
+      "bbox": [
+        56.94,
+        75.72,
+        609.58,
+        305.32
+      ],
+      "table_rows": [
+        [
+          "23",
+          "C (AO2)",
+          "14 m"
+        ],
+        [
+          "24",
+          "B (AO2)",
+          "4100 N"
+        ],
+        [
+          "25",
+          "C (AO1)",
+          "the gravitational force of the parachutist on the Earth"
+        ],
+        [
+          "26",
+          "D (AO2)",
+          "0.614 N s"
+        ],
+        [
+          "27",
+          "D (AO1)",
+          "9E"
+        ],
+        [
+          "28",
+          "C (AO3)",
+          "The strain of Q is double the strain of P."
+        ],
+        [
+          "29",
+          "A (AO2)",
+          "1.1 \u00d7 1018"
+        ],
+        [
+          "30",
+          "D (AO2)",
+          "25 \u2126"
+        ],
+        [
+          "31",
+          "C (AO2)",
+          "54 mm s\u22121"
+        ]
+      ]
+    }
+  ]
+}

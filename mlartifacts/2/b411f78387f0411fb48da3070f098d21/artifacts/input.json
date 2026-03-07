@@ -1,0 +1,4 @@
+{
+  "samples": 20,
+  "trigger_type": "hitl_avg_below"
+}

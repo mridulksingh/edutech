@@ -1,0 +1,235 @@
+{
+  "pdf": "C:\\Users\\pverm\\repos\\edtech\\AQA_Physics\\2022\\74081\\AQA-74081-QP-JUN22.PDF",
+  "tables": [
+    {
+      "page_number": 1,
+      "table_index": 3,
+      "bbox": [
+        444.62,
+        447.54,
+        543.62,
+        624.7
+      ],
+      "table_rows": [
+        [
+          "",
+          "For Examiner\u2019s Use",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Question",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Mark",
+          ""
+        ],
+        [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "7\u201331",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "TOTAL",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "page_number": 6,
+      "table_index": 3,
+      "bbox": [
+        188.58,
+        324.3,
+        394.08,
+        439.74
+      ],
+      "table_rows": [
+        [
+          "Gamma photon",
+          "Photon energy / J"
+        ],
+        [
+          "G1",
+          "5.0 \u00d7 10\u221214"
+        ],
+        [
+          "G2",
+          "6.6 \u00d7 10\u221214"
+        ],
+        [
+          "G3",
+          "1.0 \u00d7 10\u221213"
+        ]
+      ]
+    },
+    {
+      "page_number": 8,
+      "table_index": 2,
+      "bbox": [
+        187.86,
+        528.96,
+        393.36,
+        633.0
+      ],
+      "table_rows": [
+        [
+          "Material",
+          "Density / kg m\u20133"
+        ],
+        [
+          "concrete",
+          "2.4 \u00d7 103"
+        ],
+        [
+          "iron",
+          "7.8 \u00d7 103"
+        ],
+        [
+          "brass",
+          "8.6 \u00d7 103"
+        ]
+      ]
+    },
+    {
+      "page_number": 25,
+      "table_index": 4,
+      "bbox": [
+        114.78,
+        522.48,
+        415.14,
+        711.66
+      ],
+      "table_rows": [
+        [
+          "",
+          "Attractive",
+          "Repulsive"
+        ],
+        [
+          "A",
+          "beyond 3 fm",
+          "from 0.5 fm to 3 fm"
+        ],
+        [
+          "B",
+          "from 0.5 fm to 3 fm",
+          "beyond 3 fm"
+        ],
+        [
+          "C",
+          "from 0.5 fm to 3 fm",
+          "up to 0.5 fm"
+        ],
+        [
+          "D",
+          "up to 0.5 fm",
+          "from 0.5 fm to 3 fm"
+        ]
+      ]
+    },
+    {
+      "page_number": 27,
+      "table_index": 3,
+      "bbox": [
+        114.78,
+        334.2,
+        431.88,
+        535.2
+      ],
+      "table_rows": [
+        [
+          "",
+          "Wave nature of electrons",
+          "Particulate nature of light"
+        ],
+        [
+          "A",
+          "electron diffraction",
+          "photoelectric effect"
+        ],
+        [
+          "B",
+          "electron diffraction",
+          "single-slit diffraction"
+        ],
+        [
+          "C",
+          "photoelectric effect",
+          "single-slit diffraction"
+        ],
+        [
+          "D",
+          "photoelectric effect",
+          "electron diffraction"
+        ]
+      ]
+    }
+  ]
+}

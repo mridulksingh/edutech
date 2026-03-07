@@ -1,0 +1,4 @@
+{
+  "samples": 5,
+  "trigger_type": "error_rate_exceeds"
+}

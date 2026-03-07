@@ -1,0 +1,16 @@
+{
+  "pdf": "C:\\Users\\pverm\\repos\\edtech\\AQA_Physics\\2022\\74081\\AQA-74081-MS-JUN22.PDF",
+  "images": [
+    {
+      "page_number": 21,
+      "image_index": 1,
+      "bbox": [
+        409.55,
+        351.78,
+        498.8,
+        482.28
+      ],
+      "image_path": "outputs\\pdf_markscheme_extraction\\AQA-74081-MS-JUN22\\images\\page_021_img_001_01.png"
+    }
+  ]
+}
