@@ -30,6 +30,11 @@ Longer-term vision (after MVP hardening):
 - Ed acts as CTO/orchestrator: define goals, delegate execution, review outputs, and maintain direction.
 - Execution work should be **offloaded to agents/sub-agents wherever practical**.
 - Ed is responsible for verifying that delegated work is correct, coherent, and aligned with the sprint goal.
+- Use the team primarily for **bounded context ownership**, not just parallel execution.
+- Maintain written context packets for specialist roles so implementation does not depend on chat memory.
+- Prefer stable source-of-truth files over repeated re-discovery of context.
+- When delegating, give each agent only the context needed for its role: development, testing, UX, ops, or architecture.
+- Ed remains the integration point across role-specific contexts and makes final merge/commit decisions.
 - Do not start React migration until workflows, semantics, test harness, and data integrity are stable enough.
 - Treat canonical Q&A in the DB as the foundation for downstream generation products.
 
@@ -599,6 +604,35 @@ Reuse generated assets and scripts across multiple channels and formats.
 
 ## Sprint 2 (25 hours): Begin trust/safety implementation
 **Primary focus:** P0/P1 implementation
+
+### Progress so far (2026-03-25)
+Completed/landed:
+- committed Sprint 1 planning/spec pack
+- created manifested real-data regression fixture harness baseline
+- added fixture loader and integration tests for manifest + extraction contracts
+- ran fixture tests against real repo data and corrected expectations to match actual artifacts
+- made `DatabaseManager.save_question()` idempotent by logical key
+- added DB-backed regression tests for exam/question idempotency
+- made `save_question_image()` and `save_question_table()` idempotent
+- added explicit `Question.is_placeholder`
+- added additive migration for `questions.is_placeholder`
+- enforced mark-scheme placeholder exam-context guard (placeholder only if exam exists)
+- made placeholder rows explicitly flagged on creation
+- made placeholder questions upgrade in place during save
+
+Commits landed in repo:
+- `d47698a` — planning/specs/sprint prep
+- `3a60f81` — real-data regression fixture harness baseline
+- `6e606a4` — question persistence idempotency + DB regression tests
+- `302c64c` — image and table persistence idempotency
+- `1ebb2ab` — placeholder flag + exam-context guard
+- `aac875e` — placeholder upgrade in place during saves
+
+Current Sprint 2 status:
+- regression harness: in progress
+- idempotent persistence foundations: in progress
+- placeholder policy MVP enforcement: in progress
+- review semantics MVP enforcement: not started in code
 
 ## Sprint 3 (25 hours): Consolidate MVP and prepare generation foundation
 **Primary focus:** P2 + P3.1

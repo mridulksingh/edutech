@@ -7,6 +7,7 @@ This file converts the MVP backlog into practical execution tickets.
 ## Ticket 1 — Idempotency Audit for Ingestion Writes
 **Priority:** P0  
 **Owners:** Ingestion Platform + Data/Runtime Foundations
+**Status:** Completed (design/spec)
 
 ### Objective
 Ensure rerunning ingestion on the same paper does not create duplicate canonical records.
@@ -35,6 +36,7 @@ Ensure rerunning ingestion on the same paper does not create duplicate canonical
 ## Ticket 2 — Golden Fixture Dataset and Storage Plan
 **Priority:** P0  
 **Owner:** Test Lead
+**Status:** Completed (design/spec)
 
 ### Objective
 Create a representative, stable, real-paper fixture set for regression testing.
@@ -63,6 +65,7 @@ Use real data already available in the repo where possible.
 ## Ticket 3 — Regression Test Pack for MVP Safety
 **Priority:** P0  
 **Owner:** Test Lead
+**Status:** In progress
 
 ### Objective
 Create a repeatable regression suite covering critical end-to-end behavior.
@@ -91,6 +94,7 @@ Create a repeatable regression suite covering critical end-to-end behavior.
 ## Ticket 4 — Reviewer / Ops / Print Workflow Boundary Document
 **Priority:** P0  
 **Owners:** Review Workbench + Product/UX
+**Status:** Completed (design/spec)
 
 ### Objective
 Clarify which current MVP tool is used for which job.
@@ -117,6 +121,7 @@ Clarify which current MVP tool is used for which job.
 ## Ticket 5 — Placeholder Question Policy and Reconciliation Rules
 **Priority:** P0  
 **Owners:** Assessment Domain + Ingestion Platform
+**Status:** In progress
 
 ### Objective
 Prevent placeholder question behavior from corrupting canonical data quality.
@@ -137,6 +142,7 @@ Prevent placeholder question behavior from corrupting canonical data quality.
 ## Ticket 6 — Pipeline Quality Metrics Model
 **Priority:** P1  
 **Owner:** Ingestion Platform
+**Status:** Not started
 
 ### Objective
 Expose paper-level quality metrics, not just stage success.
@@ -156,6 +162,7 @@ Expose paper-level quality metrics, not just stage success.
 ## Ticket 7 — DB Integrity Audit Command
 **Priority:** P1  
 **Owner:** Data/Runtime Foundations
+**Status:** Not started
 
 ### Objective
 Provide a repeatable way to audit canonical data health.
@@ -173,6 +180,7 @@ Provide a repeatable way to audit canonical data health.
 ## Ticket 8 — Canonical Review Action Semantics
 **Priority:** P1  
 **Owners:** Review Workbench + Assessment Domain
+**Status:** In progress
 
 ### Objective
 Standardise review meanings and transitions.
@@ -191,6 +199,7 @@ Standardise review meanings and transitions.
 ## Ticket 9 — Shared Review Service Extraction
 **Priority:** P1  
 **Owner:** Review Workbench
+**Status:** Not started
 
 ### Objective
 Reduce duplicate review logic across UI layers.
