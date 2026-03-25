@@ -5,7 +5,7 @@ import uuid
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from src.database.models import Base, QuestionImage, QuestionTable
+from src.database.models import Base, Question, QuestionImage, QuestionTable
 from src.database.manager import DatabaseManager
 from src.utils.domain_types import ExamMetadata, ExtractedQuestion
 
@@ -95,5 +95,53 @@ def test_save_question_table_is_idempotent_for_same_key():
 
     rows = db.session.query(QuestionTable).filter(QuestionTable.questionid == 1).all()
     assert table1.tableid == table2.tableid
+    assert len(rows) == 1
+    db.session.close()
+
+
+def test_save_question_upgrades_placeholder_in_place():
+    db = make_manager()
+    exam = db.get_or_create_exam(
+        ExamMetadata(
+            exam_board="AQA",
+            subject="Physics",
+            qualification_level="A-Level",
+            tier=None,
+            paper_number="1",
+            exam_month="june",
+            exam_year=2022,
+            spec_code="7408",
+            board_code="74081",
+        )
+    )
+
+    placeholder = Question(
+        examid=exam.examid,
+        questionnumber=2,
+        subquestionnumber=1,
+        questiontext="[HITL] Placeholder question created from mark scheme ingestion.",
+        is_placeholder=True,
+    )
+    db.session.add(placeholder)
+    db.session.flush()
+    placeholder_id = placeholder.questionid
+
+    payload = ExtractedQuestion(
+        question_number=2,
+        sub_question_number=1,
+        question_text="Real question text",
+        marks=2,
+        page_numbers=[4],
+        total_marks=2,
+        tags=["physics"],
+        is_mcq=False,
+    )
+
+    saved = db.save_question(exam.examid, payload)
+    rows = db.session.query(Question).filter(Question.examid == exam.examid, Question.questionnumber == 2, Question.subquestionnumber == 1).all()
+
+    assert saved.questionid == placeholder_id
+    assert saved.is_placeholder is False
+    assert saved.questiontext == "Real question text"
     assert len(rows) == 1
     db.session.close()

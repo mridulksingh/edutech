@@ -121,6 +121,9 @@ class DatabaseManager:
             self.session.add(question)
             self.session.flush()
 
+        if getattr(question, "is_placeholder", False):
+            question.is_placeholder = False
+
         question.questiontext = extracted.question_text
         question.questiontextraw = extracted.question_text_raw
         question.questiontextlatex = extracted.question_text_latex
