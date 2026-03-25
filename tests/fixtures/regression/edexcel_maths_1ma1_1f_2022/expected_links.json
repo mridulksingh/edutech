@@ -1,0 +1,4 @@
+{
+  "must_have_question_refs": ["1", "2", "3"],
+  "must_link_markscheme_refs": ["1", "2"]
+}

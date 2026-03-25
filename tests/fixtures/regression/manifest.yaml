@@ -1,0 +1,11 @@
+version: 1
+fixtures:
+  - id: aqa_phy_74081_jun22
+    path: aqa_phy_74081_jun22/fixture.yaml
+    packs: [smoke, core, idempotency]
+  - id: aqa_phy_74081_nov21
+    path: aqa_phy_74081_nov21/fixture.yaml
+    packs: [core]
+  - id: edexcel_maths_1ma1_1f_2022
+    path: edexcel_maths_1ma1_1f_2022/fixture.yaml
+    packs: [core, idempotency]

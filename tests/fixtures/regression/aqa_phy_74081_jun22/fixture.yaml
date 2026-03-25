@@ -1,0 +1,35 @@
+id: aqa_phy_74081_jun22
+label: AQA Physics A-Level 74081 Jun 2022
+board: AQA
+subject: Physics
+qualification_level: A-Level
+year: 2022
+session: JUN
+paper_number: "1"
+spec_code: "7408"
+board_code: "74081"
+tags:
+  - baseline
+  - markscheme
+  - idempotency
+source:
+  question_pdf: downloads/AQA/Physics/A-Level/2022/AQA-74081-QP-JUN22.PDF
+  markscheme_pdf: downloads/AQA/Physics/A-Level/2022/AQA-74081-MS-JUN22.PDF
+artifacts:
+  question_json: outputs/pdf_question_extraction/AQA-74081-QP-JUN22/questions_pagewise.json
+  images_json: outputs/pdf_question_extraction/AQA-74081-QP-JUN22/images_relevant.json
+  tables_json: outputs/pdf_question_extraction/AQA-74081-QP-JUN22/tables_relevant.json
+  markscheme_json: outputs/pdf_markscheme_extraction/AQA-74081-MS-JUN22/markscheme_pagewise.json
+  markscheme_images_json: outputs/pdf_markscheme_extraction/AQA-74081-MS-JUN22/images_pagewise.json
+  markscheme_tables_json: outputs/pdf_markscheme_extraction/AQA-74081-MS-JUN22/tables_pagewise.json
+coverage:
+  extraction: true
+  media_linking: true
+  markscheme_linking: true
+  review_expectations: true
+  db_idempotency: true
+expected_files:
+  metrics: expected_metrics.json
+  links: expected_links.json
+  reviews: expected_reviews.json
+  db_invariants: expected_db_invariants.json

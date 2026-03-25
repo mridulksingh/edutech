@@ -1,0 +1,5 @@
+{
+  "required_review_types": [],
+  "must_allow_review_types": ["unknown_question_reference", "missing_figure_ref", "missing_table_ref"],
+  "max_review_count": 80
+}

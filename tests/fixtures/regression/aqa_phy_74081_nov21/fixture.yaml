@@ -1,0 +1,26 @@
+id: aqa_phy_74081_nov21
+label: AQA Physics A-Level 74081 Nov 2021
+board: AQA
+subject: Physics
+qualification_level: A-Level
+year: 2021
+session: NOV
+paper_number: "1"
+spec_code: "7408"
+board_code: "74081"
+tags:
+  - edge_case
+  - hard_case
+source:
+  question_pdf: downloads/AQA/Physics/A-Level/2021/AQA-74081-QP-NOV21.PDF
+artifacts:
+  question_json: outputs/pdf_question_extraction/AQA-74081-QP-NOV21/questions_pagewise.json
+  images_json: outputs/pdf_question_extraction/AQA-74081-QP-NOV21/images_relevant.json
+  tables_json: outputs/pdf_question_extraction/AQA-74081-QP-NOV21/tables_relevant.json
+coverage:
+  extraction: true
+  media_linking: true
+  review_expectations: true
+expected_files:
+  metrics: expected_metrics.json
+  reviews: expected_reviews.json

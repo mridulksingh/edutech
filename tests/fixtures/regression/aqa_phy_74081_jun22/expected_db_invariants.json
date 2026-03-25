@@ -1,0 +1,10 @@
+{
+  "single_run": {
+    "exam_rows_added": 1,
+    "question_rows_min": 1
+  },
+  "rerun": {
+    "exam_rows_added": 0,
+    "question_rows_added": 0
+  }
+}
