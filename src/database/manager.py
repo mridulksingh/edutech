@@ -170,6 +170,18 @@ class DatabaseManager:
         page: int,
         image_path: str,
     ) -> QuestionImage:
+        qi = (
+            self.session.query(QuestionImage)
+            .filter(
+                QuestionImage.questionid == question_id,
+                QuestionImage.page == page,
+                QuestionImage.imagepath == image_path,
+            )
+            .one_or_none()
+        )
+        if qi is not None:
+            return qi
+
         qi = QuestionImage(
             questionid=question_id,
             page=page,
@@ -186,6 +198,18 @@ class DatabaseManager:
         table_index: int,
         rows_data: Iterable[dict],
     ) -> QuestionTable:
+        table = (
+            self.session.query(QuestionTable)
+            .filter(
+                QuestionTable.questionid == question_id,
+                QuestionTable.page == page,
+                QuestionTable.tableindex == table_index,
+            )
+            .one_or_none()
+        )
+        if table is not None:
+            return table
+
         table = QuestionTable(
             questionid=question_id,
             page=page,

@@ -5,7 +5,7 @@ import uuid
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from src.database.models import Base
+from src.database.models import Base, QuestionImage, QuestionTable
 from src.database.manager import DatabaseManager
 from src.utils.domain_types import ExamMetadata, ExtractedQuestion
 
@@ -74,4 +74,26 @@ def test_save_question_is_idempotent_for_same_logical_question():
 
     assert first.questionid == second.questionid
     assert len(questions) == 1
+    db.session.close()
+
+
+def test_save_question_image_is_idempotent_for_same_key():
+    db = make_manager()
+    image1 = db.save_question_image(question_id=1, page=2, image_path="img.png")
+    image2 = db.save_question_image(question_id=1, page=2, image_path="img.png")
+
+    rows = db.session.query(QuestionImage).filter(QuestionImage.questionid == 1).all()
+    assert image1.imageid == image2.imageid
+    assert len(rows) == 1
+    db.session.close()
+
+
+def test_save_question_table_is_idempotent_for_same_key():
+    db = make_manager()
+    table1 = db.save_question_table(question_id=1, page=3, table_index=1, rows_data=[{"cells": ["a", "b"]}])
+    table2 = db.save_question_table(question_id=1, page=3, table_index=1, rows_data=[{"cells": ["a", "b"]}])
+
+    rows = db.session.query(QuestionTable).filter(QuestionTable.questionid == 1).all()
+    assert table1.tableid == table2.tableid
+    assert len(rows) == 1
     db.session.close()
