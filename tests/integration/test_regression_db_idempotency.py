@@ -1,0 +1,77 @@
+from __future__ import annotations
+
+import uuid
+
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+
+from src.database.models import Base
+from src.database.manager import DatabaseManager
+from src.utils.domain_types import ExamMetadata, ExtractedQuestion
+
+
+def make_manager() -> DatabaseManager:
+    test_db_url = f"sqlite:///./tests/.tmp_idempotency_{uuid.uuid4().hex}.db"
+    engine = create_engine(test_db_url)
+    TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+    Base.metadata.create_all(bind=engine)
+    session = TestingSessionLocal()
+    return DatabaseManager(session)
+
+
+def test_get_or_create_exam_is_idempotent_for_same_identity():
+    db = make_manager()
+    exam_meta = ExamMetadata(
+        exam_board="AQA",
+        subject="Physics",
+        qualification_level="A-Level",
+        tier=None,
+        paper_number="1",
+        exam_month="june",
+        exam_year=2022,
+        spec_code="7408",
+        board_code="74081",
+    )
+
+    first = db.get_or_create_exam(exam_meta)
+    second = db.get_or_create_exam(exam_meta)
+
+    assert first.examid == second.examid
+    db.session.close()
+
+
+def test_save_question_is_idempotent_for_same_logical_question():
+    db = make_manager()
+    exam = db.get_or_create_exam(
+        ExamMetadata(
+            exam_board="AQA",
+            subject="Physics",
+            qualification_level="A-Level",
+            tier=None,
+            paper_number="1",
+            exam_month="june",
+            exam_year=2022,
+            spec_code="7408",
+            board_code="74081",
+        )
+    )
+
+    payload = ExtractedQuestion(
+        question_number=1,
+        sub_question_number=None,
+        question_text="What is the speed of light?",
+        marks=1,
+        page_numbers=[1],
+        total_marks=1,
+        tags=["physics"],
+        is_mcq=False,
+    )
+
+    first = db.save_question(exam.examid, payload)
+    second = db.save_question(exam.examid, payload)
+
+    questions = db.session.query(type(first)).filter(type(first).examid == exam.examid).all()
+
+    assert first.questionid == second.questionid
+    assert len(questions) == 1
+    db.session.close()

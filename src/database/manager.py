@@ -102,27 +102,41 @@ class DatabaseManager:
     ) -> Question:
         page_numbers_str = ",".join(str(p) for p in extracted.page_numbers)
 
-        question = Question(
-            examid=exam_id,
-            questionnumber=extracted.question_number,
-            subquestionnumber=extracted.sub_question_number,
-            questiontext=extracted.question_text,
-            questiontextraw=extracted.question_text_raw,
-            questiontextlatex=extracted.question_text_latex,
-            pagenumbers=page_numbers_str,
-            marks=extracted.marks,
-            totalmarks=extracted.total_marks,
-            category=extracted.category,
-            subcategory=extracted.subcategory,
-            difficultylevel=extracted.difficulty_level,
+        question = (
+            self.session.query(Question)
+            .filter(
+                Question.examid == exam_id,
+                Question.questionnumber == extracted.question_number,
+                Question.subquestionnumber == extracted.sub_question_number,
+            )
+            .one_or_none()
         )
-        self.session.add(question)
-        self.session.flush()
+
+        if question is None:
+            question = Question(
+                examid=exam_id,
+                questionnumber=extracted.question_number,
+                subquestionnumber=extracted.sub_question_number,
+            )
+            self.session.add(question)
+            self.session.flush()
+
+        question.questiontext = extracted.question_text
+        question.questiontextraw = extracted.question_text_raw
+        question.questiontextlatex = extracted.question_text_latex
+        question.pagenumbers = page_numbers_str
+        question.marks = extracted.marks
+        question.totalmarks = extracted.total_marks
+        question.category = extracted.category
+        question.subcategory = extracted.subcategory
+        question.difficultylevel = extracted.difficulty_level
+        question.ismcq = bool(getattr(extracted, "is_mcq", False))
 
         # Tags (many-to-many)
         if extracted.tags:
             self._attach_tags_to_question(question, extracted.tags)
 
+        self.session.flush()
         logger.info(
             "Saved question",
             extra={"examid": exam_id, "questionid": question.questionid},
@@ -199,6 +213,21 @@ class DatabaseManager:
         question_id: int,
         extracted: ExtractedAnswer,
     ) -> Answer:
+        existing = (
+            self.session.query(Answer)
+            .filter(
+                Answer.questionid == question_id,
+                Answer.answertext == extracted.answer_text,
+                Answer.extrainformation == extracted.extra_information,
+                Answer.mark == (extracted.mark if extracted.mark is not None else 0),
+                Answer.ao == (extracted.ao or ""),
+                Answer.specref == (extracted.spec_ref or ""),
+            )
+            .one_or_none()
+        )
+        if existing:
+            return existing
+
         answer = Answer(
             questionid=question_id,
             answertext=extracted.answer_text,
@@ -224,12 +253,26 @@ class DatabaseManager:
         question_id: int,
         scheme_data: MarkingSchemeData,
     ) -> MarkingScheme:
-        ms = MarkingScheme(
-            questionid=question_id,
-            indicativecontent=scheme_data.indicative_content,
+        ms = (
+            self.session.query(MarkingScheme)
+            .filter(MarkingScheme.questionid == question_id)
+            .one_or_none()
         )
-        self.session.add(ms)
-        self.session.flush()
+        if ms is None:
+            ms = MarkingScheme(
+                questionid=question_id,
+                indicativecontent=scheme_data.indicative_content,
+            )
+            self.session.add(ms)
+            self.session.flush()
+        else:
+            ms.indicativecontent = scheme_data.indicative_content
+            (
+                self.session.query(MarkingSchemeLevel)
+                .filter(MarkingSchemeLevel.markingschemeid == ms.markingschemeid)
+                .delete(synchronize_session=False)
+            )
+            self.session.flush()
 
         for level_data in scheme_data.levels:
             self._save_marking_scheme_level(ms.markingschemeid, level_data)
