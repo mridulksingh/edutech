@@ -53,6 +53,10 @@ def _apply_additive_migrations() -> None:
             stmts.append("ALTER TABLE questions ADD COLUMN questiontextraw TEXT")
         if "questiontextlatex" not in q_cols:
             stmts.append("ALTER TABLE questions ADD COLUMN questiontextlatex TEXT")
+        if "ismcq" not in q_cols:
+            stmts.append("ALTER TABLE questions ADD COLUMN ismcq BOOLEAN DEFAULT FALSE")
+        if "is_placeholder" not in q_cols:
+            stmts.append("ALTER TABLE questions ADD COLUMN is_placeholder BOOLEAN DEFAULT FALSE")
 
     if "exams" in existing_tables:
         e_cols = {c["name"] for c in inspector.get_columns("exams")}

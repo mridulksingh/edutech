@@ -16,7 +16,7 @@ from pydantic import BaseModel, Field, ValidationError
 
 from src.database.manager import DatabaseManager, atomic_transaction
 from src.database.models import Exam, HITLReview, Question
-from src.database.session import get_session
+from src.database.session import get_session, init_db
 from src.utils.domain_types import (
     ExamMetadata,
     ExtractedAnswer,
@@ -107,6 +107,7 @@ class LLMClient:
             "answers[] fields: question_reference, answer_text, extra_information, mark, ao, spec_ref, page_numbers. "
             "marking_schemes[] fields: question_reference, indicative_content, levels, page_numbers. "
             "levels[] fields: level, descriptor, marks_range. "
+            "If chunk_payload includes known_question_references, prefer those exact references and do not invent new ones. "
             "If uncertain, add review_items entries."
         )
         return self._ask_json(prompt, chunk_payload)
@@ -210,17 +211,50 @@ def _merge_exam_metadata(llm_meta: ExamOutputModel, filename_meta: ExamMetadata)
     )
 
 
+def _find_existing_exam(session, metadata: ExamMetadata) -> Optional[Exam]:
+    return (
+        session.query(Exam)
+        .filter(
+            Exam.examboard == metadata.exam_board,
+            Exam.subject == metadata.subject,
+            Exam.tier == metadata.tier,
+            Exam.papernumber == metadata.paper_number,
+            Exam.exammonth == metadata.exam_month,
+            Exam.examyear == metadata.exam_year,
+        )
+        .one_or_none()
+    )
+
+
+def _format_question_reference(question_number: Optional[int], sub_question_number: Optional[int]) -> Optional[str]:
+    if question_number is None:
+        return None
+    if sub_question_number is None:
+        return str(question_number)
+    if 1 <= sub_question_number <= 26:
+        return f"{question_number}{chr(96 + sub_question_number)}"
+    return f"{question_number}.{sub_question_number}"
+
+
 def _parse_question_reference(ref: str) -> Tuple[Optional[int], Optional[int]]:
-    s = ref.strip().lower()
-    m = re.match(r"^(\d{1,3})\s*[\(\[]?([a-z])?[\)\]]?$", s)
-    if not m:
-        m = re.match(r"^(\d{1,3})([a-z])$", s)
+    s = (ref or "").strip().lower()
+    if not s:
+        return None, None
+
+    s = re.sub(r"^(question|q)\s*", "", s)
+    s = re.sub(r"\s+", "", s)
+    s = s.replace(":", "").replace("-", "")
+
+    m = re.match(r"^0*(\d{1,3})\.(\d{1,2})$", s)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+
+    m = re.match(r"^0*(\d{1,3})(?:[\(\[]?([a-z])[\)\]]?)?(?:[\(\[]?[ivx]+[\)\]]?)?$", s)
     if not m:
         return None, None
+
     qn = int(m.group(1))
-    sub = None
-    if len(m.groups()) > 1 and m.group(2):
-        sub = ord(m.group(2)) - 96
+    sub = ord(m.group(2)) - 96 if m.group(2) else None
     return qn, sub
 
 
@@ -266,6 +300,136 @@ def _create_hitl_review(
     )
 
 
+def _load_known_questions(session, exam_id: int) -> Dict[str, Question]:
+    rows = session.query(Question).filter(Question.examid == exam_id).all()
+    known: Dict[str, Question] = {}
+    for row in rows:
+        ref = _format_question_reference(row.questionnumber, row.subquestionnumber)
+        if ref:
+            known[ref] = row
+    return known
+
+
+def _merge_marking_schemes(
+    schemes: List[MarkSchemeOutputModel],
+) -> Tuple[List[MarkSchemeOutputModel], List[ReviewItemModel]]:
+    merged: Dict[str, MarkSchemeOutputModel] = {}
+    reviews: List[ReviewItemModel] = []
+
+    for scheme in schemes:
+        key = scheme.question_reference
+        existing = merged.get(key)
+        if existing is None:
+            merged[key] = scheme
+            continue
+
+        merged_levels = existing.levels + [
+            level for level in scheme.levels
+            if (level.level, level.descriptor, level.marks_range)
+            not in {(x.level, x.descriptor, x.marks_range) for x in existing.levels}
+        ]
+        indicative_parts = [part.strip() for part in [existing.indicative_content, scheme.indicative_content] if part and part.strip()]
+        merged[key] = existing.model_copy(
+            update={
+                "indicative_content": "\n\n".join(dict.fromkeys(indicative_parts)) or None,
+                "levels": merged_levels,
+                "page_numbers": sorted(set(existing.page_numbers) | set(scheme.page_numbers)),
+            }
+        )
+        reviews.append(
+            ReviewItemModel(
+                review_type="duplicate_mark_scheme_reference",
+                reason=f"Multiple mark-scheme rows extracted for reference '{key}'; entries were merged.",
+                page_from=min(merged[key].page_numbers) if merged[key].page_numbers else None,
+                page_to=max(merged[key].page_numbers) if merged[key].page_numbers else None,
+                payload={"question_reference": key},
+            )
+        )
+
+    return list(merged.values()), reviews
+
+
+def _validate_against_known_questions(
+    answers: List[AnswerOutputModel],
+    schemes: List[MarkSchemeOutputModel],
+    known_questions: Dict[str, Question],
+) -> Tuple[List[AnswerOutputModel], List[MarkSchemeOutputModel], List[ReviewItemModel]]:
+    reviews: List[ReviewItemModel] = []
+    valid_answers: List[AnswerOutputModel] = []
+    valid_schemes: List[MarkSchemeOutputModel] = []
+    deduped_answers: set[Tuple[str, str, str, Optional[int], str, str]] = set()
+    require_known_reference = bool(known_questions)
+
+    for answer in answers:
+        qn, sqn = _parse_question_reference(answer.question_reference)
+        ref_key = _format_question_reference(qn, sqn)
+        if ref_key is None:
+            reviews.append(
+                ReviewItemModel(
+                    review_type="unparseable_question_reference",
+                    reason=f"Could not parse answer reference '{answer.question_reference}'.",
+                    page_from=min(answer.page_numbers) if answer.page_numbers else None,
+                    page_to=max(answer.page_numbers) if answer.page_numbers else None,
+                    payload=answer.model_dump(),
+                )
+            )
+            continue
+        if require_known_reference and ref_key not in known_questions:
+            reviews.append(
+                ReviewItemModel(
+                    review_type="unknown_question_reference",
+                    reason=f"Answer reference '{answer.question_reference}' does not match an ingested question.",
+                    page_from=min(answer.page_numbers) if answer.page_numbers else None,
+                    page_to=max(answer.page_numbers) if answer.page_numbers else None,
+                    payload={"normalized_reference": ref_key, **answer.model_dump()},
+                )
+            )
+            continue
+        dedupe_key = (
+            ref_key,
+            (answer.answer_text or "").strip(),
+            (answer.extra_information or "").strip(),
+            answer.mark,
+            _normalize_ao(answer.ao),
+            _normalize_spec_ref(answer.spec_ref),
+        )
+        if dedupe_key in deduped_answers:
+            continue
+        deduped_answers.add(dedupe_key)
+        valid_answers.append(answer.model_copy(update={"question_reference": ref_key}))
+
+    for scheme in schemes:
+        qn, sqn = _parse_question_reference(scheme.question_reference)
+        ref_key = _format_question_reference(qn, sqn)
+        if ref_key is None:
+            reviews.append(
+                ReviewItemModel(
+                    review_type="unparseable_question_reference",
+                    reason=f"Could not parse mark-scheme reference '{scheme.question_reference}'.",
+                    page_from=min(scheme.page_numbers) if scheme.page_numbers else None,
+                    page_to=max(scheme.page_numbers) if scheme.page_numbers else None,
+                    payload=scheme.model_dump(),
+                )
+            )
+            continue
+        if require_known_reference and ref_key not in known_questions:
+            reviews.append(
+                ReviewItemModel(
+                    review_type="unknown_question_reference",
+                    reason=f"Mark-scheme reference '{scheme.question_reference}' does not match an ingested question.",
+                    page_from=min(scheme.page_numbers) if scheme.page_numbers else None,
+                    page_to=max(scheme.page_numbers) if scheme.page_numbers else None,
+                    payload={"normalized_reference": ref_key, **scheme.model_dump()},
+                )
+            )
+            continue
+        valid_schemes.append(scheme.model_copy(update={"question_reference": ref_key}))
+
+    merged_schemes, merge_reviews = _merge_marking_schemes(valid_schemes)
+    reviews.extend(merge_reviews)
+    return valid_answers, merged_schemes, reviews
+
+
 def _find_existing_question(
     session,
     exam_id: int,
@@ -303,7 +467,9 @@ def _create_placeholder_question(
         difficulty_level=None,
         tags=["hitl_placeholder"],
     )
-    return db.save_question(exam_id, extracted_q)
+    question = db.save_question(exam_id, extracted_q)
+    question.is_placeholder = True
+    return question
 
 
 def ingest_run(
@@ -332,9 +498,17 @@ def ingest_run(
     llm_exam_meta = llm.extract_exam(file_name=file_name, first_page_text=first_page_text)
     exam_meta = _merge_exam_metadata(llm_exam_meta, filename_meta)
 
+    known_question_references: List[str] = []
+    with get_session() as session:
+        existing_exam = _find_existing_exam(session, exam_meta)
+        if existing_exam is not None:
+            known_question_references = sorted(_load_known_questions(session, existing_exam.examid).keys())
+
     chunk_outputs: List[ChunkOutputModel] = []
     for chunk in _chunk_pages(pages, max(1, chunk_size)):
-        payload = {"pages": chunk}
+        payload: Dict[str, Any] = {"pages": chunk}
+        if known_question_references:
+            payload["known_question_references"] = known_question_references
         raw_output: Dict[str, Any] = {}
         try:
             raw_output = llm.extract_chunk_raw(payload)
@@ -389,22 +563,67 @@ def ingest_run(
         schemes.extend(co.marking_schemes)
         reviews.extend(co.review_items)
 
-    if dry_run:
-        return {
-            "pdf": pdf_path,
-            "exam_metadata": asdict(exam_meta),
-            "answers_extracted": len(answers),
-            "mark_schemes_extracted": len(schemes),
-            "reviews_created": len(reviews),
-            "dry_run": True,
-        }
-
     with get_session() as session:
         db = DatabaseManager(session)
+        existing_exam = _find_existing_exam(session, exam_meta)
+        known_questions = _load_known_questions(session, existing_exam.examid) if existing_exam is not None else {}
+        answers, schemes, reference_reviews = _validate_against_known_questions(answers, schemes, known_questions)
+        reviews.extend(reference_reviews)
+
+        if dry_run:
+            return {
+                "pdf": pdf_path,
+                "exam_metadata": asdict(exam_meta),
+                "known_question_references": sorted(known_questions.keys()),
+                "answers_extracted": len(answers),
+                "mark_schemes_extracted": len(schemes),
+                "reviews_created": len(reviews),
+                "dry_run": True,
+            }
+
         with atomic_transaction(session):
-            exam = db.get_or_create_exam(exam_meta)
+            if existing_exam is None:
+                for review in reviews:
+                    _create_hitl_review(
+                        session=session,
+                        exam_id=None,
+                        question_id=None,
+                        source_pdf=pdf_path,
+                        page_from=review.page_from,
+                        page_to=review.page_to,
+                        review_type=review.review_type,
+                        reason=review.reason,
+                        payload=review.payload,
+                    )
+                _create_hitl_review(
+                    session=session,
+                    exam_id=None,
+                    question_id=None,
+                    source_pdf=pdf_path,
+                    page_from=pages[0]["page_number"] if pages else None,
+                    page_to=pages[-1]["page_number"] if pages else None,
+                    review_type="missing_exam_context",
+                    reason="Mark scheme ingestion requires an existing exam context before placeholders may be created.",
+                    payload={"exam_metadata": asdict(exam_meta), "pdf": pdf_path},
+                )
+                return {
+                    "pdf": pdf_path,
+                    "exam_metadata": asdict(exam_meta),
+                    "known_question_references": [],
+                    "answers_extracted": 0,
+                    "mark_schemes_extracted": 0,
+                    "reviews_created": len(reviews) + 1,
+                    "dry_run": False,
+                    "blocked_reason": "missing_exam_context",
+                }
+
+            exam = existing_exam
 
             question_cache: Dict[Tuple[Optional[int], Optional[int]], int] = {}
+            if known_questions:
+                for ref_key, question in known_questions.items():
+                    qn, sqn = _parse_question_reference(ref_key)
+                    question_cache[(qn, sqn)] = question.questionid
             answers_saved = 0
             schemes_saved = 0
 
@@ -416,6 +635,19 @@ def ingest_run(
                 if question_id is None:
                     existing_q = _find_existing_question(session, exam.examid, qn, sqn)
                     if existing_q is None:
+                        if qn is None:
+                            _create_hitl_review(
+                                session=session,
+                                exam_id=exam.examid,
+                                question_id=None,
+                                source_pdf=pdf_path,
+                                page_from=min(a.page_numbers) if a.page_numbers else None,
+                                page_to=max(a.page_numbers) if a.page_numbers else None,
+                                review_type="unparseable_question_reference",
+                                reason=f"Could not parse answer reference '{a.question_reference}'.",
+                                payload=a.model_dump(),
+                            )
+                            continue
                         placeholder = _create_placeholder_question(
                             db=db,
                             exam_id=exam.examid,
@@ -458,6 +690,19 @@ def ingest_run(
                 if question_id is None:
                     existing_q = _find_existing_question(session, exam.examid, qn, sqn)
                     if existing_q is None:
+                        if qn is None:
+                            _create_hitl_review(
+                                session=session,
+                                exam_id=exam.examid,
+                                question_id=None,
+                                source_pdf=pdf_path,
+                                page_from=min(ms.page_numbers) if ms.page_numbers else None,
+                                page_to=max(ms.page_numbers) if ms.page_numbers else None,
+                                review_type="unparseable_question_reference",
+                                reason=f"Could not parse marking scheme reference '{ms.question_reference}'.",
+                                payload=ms.model_dump(),
+                            )
+                            continue
                         placeholder = _create_placeholder_question(
                             db=db,
                             exam_id=exam.examid,
@@ -567,6 +812,8 @@ def main() -> None:
     run_summary_path = Path(args.run_summary)
     if not run_summary_path.exists():
         raise FileNotFoundError(f"run_summary not found: {run_summary_path}")
+
+    init_db()
 
     summary_json = _load_json(run_summary_path)
     runs = summary_json.get("runs", [])

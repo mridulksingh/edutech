@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, Text, ForeignKey, JSON, Table
+from sqlalchemy import Boolean, Column, Integer, String, Text, ForeignKey, JSON, Table
 from sqlalchemy.orm import relationship, declarative_base
 
 Base = declarative_base()
@@ -42,12 +42,14 @@ class Question(Base):
     category = Column(String(100))
     subcategory = Column(String(100))
     difficultylevel = Column(String(50))
+    ismcq = Column(Boolean, default=False)
+    is_placeholder = Column(Boolean, nullable=False, default=False)
 
     exam = relationship("Exam", back_populates="questions")
-    answers = relationship("Answer", back_populates="question")
-    markingscheme = relationship("MarkingScheme", uselist=False, back_populates="question")
-    tables = relationship("QuestionTable", back_populates="question")
-    images = relationship("QuestionImage", back_populates="question")
+    answers = relationship("Answer", back_populates="question", cascade="all, delete-orphan")
+    markingscheme = relationship("MarkingScheme", uselist=False, back_populates="question", cascade="all, delete-orphan")
+    tables = relationship("QuestionTable", back_populates="question", cascade="all, delete-orphan")
+    images = relationship("QuestionImage", back_populates="question", cascade="all, delete-orphan")
     tags = relationship("Tag", secondary=question_tags, back_populates="questions")
 
 class Answer(Base):
