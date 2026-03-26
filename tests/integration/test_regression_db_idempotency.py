@@ -5,9 +5,9 @@ import uuid
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from src.database.models import Base, Question, QuestionImage, QuestionTable
+from src.database.models import Base, MarkingScheme, Question, QuestionImage, QuestionTable
 from src.database.manager import DatabaseManager
-from src.utils.domain_types import ExamMetadata, ExtractedQuestion
+from src.utils.domain_types import ExamMetadata, ExtractedAnswer, ExtractedQuestion, MarkingSchemeData
 
 
 def make_manager() -> DatabaseManager:
@@ -144,4 +144,93 @@ def test_save_question_upgrades_placeholder_in_place():
     assert saved.is_placeholder is False
     assert saved.questiontext == "Real question text"
     assert len(rows) == 1
+    db.session.close()
+
+
+def test_save_answer_is_idempotent_for_same_normalized_payload():
+    db = make_manager()
+    exam = db.get_or_create_exam(
+        ExamMetadata(
+            exam_board="AQA",
+            subject="Physics",
+            qualification_level="A-Level",
+            tier=None,
+            paper_number="1",
+            exam_month="june",
+            exam_year=2022,
+            spec_code="7408",
+            board_code="74081",
+        )
+    )
+    question = db.save_question(
+        exam.examid,
+        ExtractedQuestion(
+            question_number=3,
+            sub_question_number=None,
+            question_text="State Newton's second law.",
+            marks=1,
+            page_numbers=[5],
+            total_marks=1,
+            tags=["physics"],
+            is_mcq=False,
+        ),
+    )
+
+    ans = ExtractedAnswer(
+        question_reference="3",
+        answer_text="Force equals mass times acceleration",
+        mark=1,
+        ao=None,
+        spec_ref=None,
+        extra_information=None,
+        page_numbers=[5],
+    )
+    a1 = db.save_answer(question.questionid, ans)
+    a2 = db.save_answer(question.questionid, ans)
+
+    rows = db.session.query(type(a1)).filter(type(a1).questionid == question.questionid).all()
+    assert a1.answerid == a2.answerid
+    assert len(rows) == 1
+    db.session.close()
+
+
+def test_save_marking_scheme_updates_existing_parent_row():
+    db = make_manager()
+    exam = db.get_or_create_exam(
+        ExamMetadata(
+            exam_board="AQA",
+            subject="Physics",
+            qualification_level="A-Level",
+            tier=None,
+            paper_number="1",
+            exam_month="june",
+            exam_year=2022,
+            spec_code="7408",
+            board_code="74081",
+        )
+    )
+    question = db.save_question(
+        exam.examid,
+        ExtractedQuestion(
+            question_number=4,
+            sub_question_number=None,
+            question_text="Explain momentum conservation.",
+            marks=4,
+            page_numbers=[6],
+            total_marks=4,
+            tags=["physics"],
+            is_mcq=False,
+        ),
+    )
+
+    ms1 = MarkingSchemeData(indicative_content="Initial content", levels=[])
+    ms2 = MarkingSchemeData(indicative_content="Updated content", levels=[])
+
+    first = db.save_marking_scheme(question.questionid, ms1)
+    second = db.save_marking_scheme(question.questionid, ms2)
+
+    rows = db.session.query(MarkingScheme).filter(MarkingScheme.questionid == question.questionid).all()
+    assert first.markingschemeid == second.markingschemeid
+    assert len(rows) == 1
+    assert rows[0].indicativecontent == "Updated content"
     db.session.close()
