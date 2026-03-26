@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+import openai
 import requests
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field, ValidationError
@@ -65,6 +66,8 @@ class LLMClient:
         self.provider = provider.lower().strip()
         self.model = model.strip()
         self.api_key = api_key.strip()
+        if self.provider == "openai":
+            self._openai_client = openai.OpenAI(api_key=self.api_key, timeout=300.0)
 
     def classify_question(
         self,
@@ -106,24 +109,16 @@ class LLMClient:
         raise ValueError(f"Unsupported provider: {self.provider}")
 
     def _ask_openai(self, prompt: str, payload: Dict[str, Any], model_override: Optional[str] = None) -> Dict[str, Any]:
-        endpoint = "https://api.openai.com/v1/chat/completions"
-        headers = {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-        }
-        req = {
-            "model": model_override or self.model,
-            "temperature": 0.1,
-            "response_format": {"type": "json_object"},
-            "messages": [
+        response = self._openai_client.chat.completions.create(
+            model=model_override or self.model,
+            temperature=0.1,
+            response_format={"type": "json_object"},
+            messages=[
                 {"role": "system", "content": prompt},
                 {"role": "user", "content": json.dumps(payload, ensure_ascii=True)},
             ],
-        }
-        resp = requests.post(endpoint, headers=headers, json=req, timeout=120)
-        resp.raise_for_status()
-        data = resp.json()
-        return json.loads(data["choices"][0]["message"]["content"])
+        )
+        return json.loads(response.choices[0].message.content)
 
     def _ask_gemini(self, prompt: str, payload: Dict[str, Any], model_override: Optional[str] = None) -> Dict[str, Any]:
         endpoint = (
@@ -309,6 +304,7 @@ def run_enrichment(
                 session.query(Question)
                 .options(joinedload(Question.tags))
                 .filter(Question.examid == exam.examid)
+                .filter((Question.is_placeholder == False) | Question.is_placeholder.is_(None))  # noqa: E712
                 .order_by(Question.questionnumber.asc(), Question.subquestionnumber.asc().nullsfirst())
             )
             all_questions = q.all()
