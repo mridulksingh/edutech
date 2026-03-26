@@ -1,11 +1,15 @@
 from __future__ import annotations
 
+import html
+import secrets
+import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Literal, Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import func
 from sqlalchemy.orm import Session, joinedload
@@ -20,9 +24,15 @@ from src.database.models import (
     QuestionTable,
     TableRow,
 )
+from src.database.models import MarkingSchemeLevel
 from src.database.session import SessionLocal
+from src.utils.review_semantics import build_resolveddata, derive_display_status
 
 DocType = Literal["all", "question_paper", "mark_scheme"]
+
+# In-memory store for short-lived print tokens (token -> payload + expiry)
+_print_tokens: Dict[str, Dict[str, Any]] = {}
+_PRINT_TOKEN_TTL = 600  # seconds
 
 
 def get_db() -> Session:
@@ -147,6 +157,8 @@ class HitlCreateIn(BaseModel):
 
 class HitlStatusPatchIn(BaseModel):
     status: Literal["pending", "resolved", "rejected"]
+    action: Optional[Literal["approve", "reject", "edit", "escalate", "reopen"]] = None
+    resolution_outcome: Optional[Literal["approved", "edited", "rejected", "deleted", "auto_resolved"]] = None
     resolution_note: Optional[str] = None
 
 
@@ -515,7 +527,7 @@ def list_hitl(
             pagefrom=r.pagefrom,
             pageto=r.pageto,
             reviewtype=r.reviewtype,
-            status=r.status,
+            status=derive_display_status(r.status, r.resolveddata),
             reason=r.reason,
             proposeddata=r.proposeddata,
             resolveddata=r.resolveddata,
@@ -562,10 +574,11 @@ def update_hitl_status(review_id: int, body: HitlStatusPatchIn, db: Session = De
     if row is None:
         raise HTTPException(status_code=404, detail="HITL row not found")
     row.status = body.status
-    row.resolveddata = {
-        "note": body.resolution_note,
-        "updated_utc": datetime.utcnow().isoformat(),
-    }
+    row.resolveddata = build_resolveddata(
+        action=body.action or ("escalate" if body.status == "pending" else "approve"),
+        resolution_outcome=body.resolution_outcome,
+        resolution_note=body.resolution_note,
+    )
     db.add(row)
     db.commit()
     db.refresh(row)
@@ -582,3 +595,149 @@ def update_hitl_status(review_id: int, body: HitlStatusPatchIn, db: Session = De
         proposeddata=row.proposeddata,
         resolveddata=row.resolveddata,
     )
+
+
+# ---------------------------------------------------------------------------
+# Print view
+# ---------------------------------------------------------------------------
+
+class PrintTokenIn(BaseModel):
+    question_ids: List[int]
+    include_mark_scheme: bool = False
+    group_by_category: bool = False
+    randomise: bool = False
+    blank_answer_lines: int = 0
+    title: str = "Practice Questions"
+
+
+@app.post("/api/print-token")
+def create_print_token(body: PrintTokenIn) -> Dict[str, str]:
+    now = time.time()
+    expired = [k for k, v in _print_tokens.items() if now > v["expires"]]
+    for k in expired:
+        del _print_tokens[k]
+    token = secrets.token_hex(16)
+    _print_tokens[token] = {"payload": body.model_dump(), "expires": now + _PRINT_TOKEN_TTL}
+    return {"token": token}
+
+
+@app.get("/print-view", response_class=HTMLResponse)
+def print_view(token: str = Query(...), db: Session = Depends(get_db)) -> HTMLResponse:
+    entry = _print_tokens.pop(token, None)
+    if entry is None or time.time() > entry["expires"]:
+        raise HTTPException(status_code=404, detail="Print token not found or expired")
+
+    payload = entry["payload"]
+    question_ids: List[int] = payload["question_ids"]
+
+    rows = (
+        db.query(Question)
+        .options(
+            joinedload(Question.exam),
+            joinedload(Question.answers),
+            joinedload(Question.markingscheme).joinedload(MarkingScheme.levels),
+        )
+        .filter(Question.questionid.in_(question_ids))
+        .all()
+    )
+
+    id_order = {qid: i for i, qid in enumerate(question_ids)}
+    rows.sort(key=lambda q: id_order.get(q.questionid, 9999))
+
+    if payload["randomise"]:
+        import random
+        random.shuffle(rows)
+
+    return HTMLResponse(content=_build_print_html(rows, payload))
+
+
+def _build_print_html(questions: list, options: dict) -> str:
+    title = html.escape(options.get("title", "Practice Questions"))
+    include_ms = options.get("include_mark_scheme", False)
+    group_by_cat = options.get("group_by_category", False)
+    blank_lines = int(options.get("blank_answer_lines", 0))
+
+    def _q_text(q: Question) -> str:
+        return html.escape((q.questiontextlatex or q.questiontextraw or "").strip()).replace("\n", "<br>")
+
+    def _ms_html(q: Question) -> str:
+        parts = []
+        if q.markingscheme:
+            if q.markingscheme.indicativecontent:
+                parts.append(f"<p><strong>Indicative content:</strong> {html.escape(q.markingscheme.indicativecontent)}</p>")
+            for lvl in sorted(q.markingscheme.levels, key=lambda l: l.level or 0):
+                parts.append(f"<p>Level {lvl.level} ({html.escape(lvl.marksrange or '')}): {html.escape(lvl.descriptor or '')}</p>")
+        elif q.answers:
+            for ans in q.answers:
+                parts.append(f"<p>{html.escape(ans.answertext or '')}</p>")
+        return "".join(parts) or "<p><em>No mark scheme available.</em></p>"
+
+    blocks = []
+    last_cat = None
+    for i, q in enumerate(questions, 1):
+        cat = q.category or "Uncategorised"
+        if group_by_cat and cat != last_cat:
+            blocks.append(f'<div class="category-header">{html.escape(cat)}</div>')
+            last_cat = cat
+
+        subq = f"({chr(96 + q.subquestionnumber)})" if q.subquestionnumber else ""
+        marks_str = f"{q.marks} mark{'s' if (q.marks or 0) != 1 else ''}" if q.marks else ""
+        blank_html = "".join("<div class='blank-line'></div>" * blank_lines)
+
+        blocks.append(f"""
+<div class="question-block">
+  <div class="question-header">
+    <span>Q{i} &nbsp;&nbsp; Q{q.questionnumber}{subq}</span>
+    {"<span class='marks-badge'>" + marks_str + "</span>" if marks_str else ""}
+  </div>
+  <div class="question-text">{_q_text(q)}</div>
+  {"<div class='blank-lines'>" + blank_html + "</div>" if blank_lines else ""}
+  {"<div class='mark-scheme'><strong>Mark Scheme:</strong>" + _ms_html(q) + "</div>" if include_ms else ""}
+</div>""")
+
+    total_marks = sum(q.marks or 0 for q in questions)
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{title}</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {{
+      throwOnError: false,
+      delimiters: [{{left:'$$',right:'$$',display:true}},{{left:'$',right:'$',display:false}}]
+    }});"></script>
+  <style>
+    body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            max-width: 820px; margin: 0 auto; padding: 2rem; color: #0b0f19; }}
+    h1 {{ font-size: 1.5rem; margin-bottom: 0.25rem; }}
+    .meta {{ color: #666; font-size: 0.9rem; margin-bottom: 2rem; }}
+    .question-block {{ margin-bottom: 2rem; padding-bottom: 1.5rem;
+                       border-bottom: 1px solid #dee2e6; page-break-inside: avoid; }}
+    .question-header {{ display: flex; justify-content: space-between;
+                        font-weight: 700; margin-bottom: 0.6rem; }}
+    .marks-badge {{ background: #f1f3f5; padding: 2px 10px; border-radius: 4px; font-size: 0.82em; }}
+    .question-text {{ line-height: 1.75; }}
+    .blank-line {{ border-bottom: 1px solid #adb5bd; height: 1.8em; margin-top: 0.3rem; }}
+    .mark-scheme {{ background: #f8f9fa; border-left: 3px solid #339af0;
+                    padding: 0.75rem 1rem; margin-top: 0.75rem; font-size: 0.9rem; }}
+    .category-header {{ font-size: 1.2rem; font-weight: 700; margin: 2.5rem 0 1rem;
+                        padding-bottom: 0.4rem; border-bottom: 2px solid #339af0; color: #1971c2; }}
+    .print-btn {{ position: fixed; top: 1rem; right: 1rem; padding: 0.5rem 1.25rem;
+                  background: #339af0; color: white; border: none; border-radius: 6px;
+                  cursor: pointer; font-size: 0.95rem; }}
+    @media print {{
+      .print-btn {{ display: none; }}
+      body {{ padding: 1rem; max-width: 100%; }}
+    }}
+  </style>
+</head>
+<body>
+  <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+  <h1>{title}</h1>
+  <p class="meta">{len(questions)} questions &nbsp;|&nbsp; {total_marks} marks total</p>
+  {"".join(blocks)}
+</body>
+</html>"""

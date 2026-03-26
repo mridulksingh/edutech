@@ -22,6 +22,7 @@ from src.database.models import Answer, Exam, HITLReview, MarkingScheme, Questio
 from src.database.models import QuestionImage, QuestionTable, TableRow
 from src.database.session import get_session
 from src.utils.feedback_framework_client import FeedbackFrameworkClient
+from src.utils.review_semantics import build_resolveddata, derive_display_status
 
 st.set_page_config(page_title="HITL Review Console", layout="wide")
 
@@ -163,16 +164,24 @@ def _save_hitl_feedback(
         return row.reviewid
 
 
-def _update_hitl_status(review_id: int, new_status: str, resolution_note: str) -> None:
+def _update_hitl_status(
+    review_id: int,
+    new_status: str,
+    resolution_note: str,
+    *,
+    action: Optional[str] = None,
+    resolution_outcome: Optional[str] = None,
+) -> None:
     with get_session() as session:
         row = session.query(HITLReview).filter(HITLReview.reviewid == review_id).one_or_none()
         if row is None:
             raise ValueError(f"HITL review {review_id} not found")
         row.status = new_status
-        row.resolveddata = {
-            "note": resolution_note,
-            "updated_utc": datetime.utcnow().isoformat(),
-        }
+        row.resolveddata = build_resolveddata(
+            action=action or ("escalate" if new_status == "pending" else "approve"),
+            resolution_outcome=resolution_outcome,
+            resolution_note=resolution_note,
+        )
         session.add(row)
 
 
@@ -917,7 +926,7 @@ def main() -> None:
             ]
             st.write(f"Rows: {len(question_hitl_rows)}")
             for r in question_hitl_rows:
-                with st.expander(f"Review #{r.reviewid} | {r.reviewtype} | {r.status}"):
+                with st.expander(f"Review #{r.reviewid} | {r.reviewtype} | {derive_display_status(r.status, r.resolveddata)}"):
                     st.write(
                         {
                             "sourcepdf": r.sourcepdf,
@@ -936,9 +945,27 @@ def main() -> None:
                         index=["pending", "resolved", "rejected"].index(r.status) if r.status in {"pending", "resolved", "rejected"} else 0,
                         key=f"status_{r.reviewid}",
                     )
+                    action_value = st.selectbox(
+                        f"Action #{r.reviewid}",
+                        ["approve", "reject", "edit", "escalate", "reopen"],
+                        index=0,
+                        key=f"action_{r.reviewid}",
+                    )
+                    outcome_value = st.selectbox(
+                        f"Resolution Outcome #{r.reviewid}",
+                        ["", "approved", "edited", "rejected", "deleted", "auto_resolved"],
+                        index=0,
+                        key=f"outcome_{r.reviewid}",
+                    )
                     resolution_note = st.text_area("Resolution Note", key=f"res_{r.reviewid}")
                     if st.button(f"Save HITL Status #{r.reviewid}"):
-                        _update_hitl_status(r.reviewid, new_status, resolution_note)
+                        _update_hitl_status(
+                            r.reviewid,
+                            new_status,
+                            resolution_note,
+                            action=action_value,
+                            resolution_outcome=outcome_value or None,
+                        )
                         _emit_feedback(
                             ff_client,
                             selected_doc_type,
