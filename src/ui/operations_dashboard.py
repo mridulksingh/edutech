@@ -278,8 +278,16 @@ def _render_schedule_presets() -> None:
     scheduler = get_scheduler_service()
     st.markdown("#### Quick Presets")
 
-    physics_boards = get_supported_boards_for_subject_level("Physics", "A-Level")
-    economics_boards = get_supported_boards_for_subject_level("Economics", "A-Level")
+    physics_boards = [
+        board
+        for board in get_supported_boards_for_subject_level("Physics", "A-Level")
+        if board in {"AQA", "Edexcel"}
+    ]
+    economics_boards = [
+        board
+        for board in get_supported_boards_for_subject_level("Economics", "A-Level")
+        if board in {"AQA", "Edexcel"}
+    ]
 
     c1, c2 = st.columns(2)
     if c1.button("Create A-Level Physics Periodic Schedule", use_container_width=True):
