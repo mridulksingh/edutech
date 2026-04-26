@@ -1,0 +1,471 @@
+{
+  "version": "2",
+  "papers": {
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74081-QP-JUN24.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "june",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:51:51.693185+00:00",
+          "status": "not_found"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:51:58.067954+00:00",
+          "status": "not_found"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74082-QP-JUN24.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "june",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:51:54.878159+00:00",
+          "status": "not_found"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:52:01.276562+00:00",
+          "status": "not_found"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74083B-QP-JUN24.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "june",
+      "paper": "3B",
+      "tier": null,
+      "spec_code": "7408/3B",
+      "doc_type": "QP",
+      "stages": {}
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-QP-JUN23.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "june",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:19:48.470391+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2023\\AQA-74081-QP-JUN23.PDF",
+          "hash": "44e561afa262d70e57928f195fdc7c0aac72dd88fb7591e49f19320747356a17"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:20:01.983446+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2023\\AQA-74081-MS-JUN23.PDF",
+          "hash": "de31490caed2f7c8dd9aa95c2d85a1c4b22ca1837111891a51f705fc75f1f20a"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-12T16:53:54.097206+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-12T18:27:23.041316+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.183531+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-QP-JUN23.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "june",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:19:49.881019+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2023\\AQA-74082-QP-JUN23.PDF",
+          "hash": "01317c253d98dc93f181953438be9181a1d7d0fcbd307428cad683edd672088b"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:20:03.364140+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2023\\AQA-74082-MS-JUN23.PDF",
+          "hash": "0192b1231f2630a945ccb789e4d25115724f2a48d1225771d0e5789c2cd14e79"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-12T16:53:54.333198+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-12T18:45:10.145512+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.210665+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74083B-QP-JUN23.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "june",
+      "paper": "3B",
+      "tier": null,
+      "spec_code": "7408/3B",
+      "doc_type": "QP",
+      "stages": {}
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-QP-JUN22.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "june",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:19:52.911375+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2022\\AQA-74081-QP-JUN22.PDF",
+          "hash": "a19eaad8ba0607100adb08fcd99baeccc1fda9f170968a35ec341c97d0c48586"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:20:06.274613+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2022\\AQA-74081-MS-JUN22.PDF",
+          "hash": "eb563037e0c2c5a1b9912455d2a7325817c12cf91853518e999797e941bb554a"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-12T16:53:53.832785+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-12T18:47:24.559577+00:00",
+          "status": "skipped",
+          "note": "Already in DB; marked skipped manually to prevent duplicate insert"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.233367+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-QP-JUN22.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "june",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-12T15:19:54.166310+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2022\\AQA-74082-QP-JUN22.PDF",
+          "hash": "75aa7d883e99dcd0f2d1ad77829e13db409f8cf1adb5d669c396aa2a1a093f09"
+        },
+        "ms_download": {
+          "ts": "2026-03-12T15:20:07.524392+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2022\\AQA-74082-MS-JUN22.PDF",
+          "hash": "b16d6dbc5094e24aa672fc1d235260d5ce9860fc92b2e58149b39a3e29ff914f"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-12T18:04:01.983894+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-13T22:06:34.713793+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.255299+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74083B-QP-JUN22.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "june",
+      "paper": "3B",
+      "tier": null,
+      "spec_code": "7408/3B",
+      "doc_type": "QP",
+      "stages": {}
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-QP-NOV21.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "november",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-13T21:44:28.634774+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2021\\AQA-74081-QP-NOV21.PDF",
+          "hash": "343af345c3237d2e544a2325a58020ec10a7fa195083c2787bda148094058d6d"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-13T21:44:37.658871+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-13T22:21:50.540452+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.278646+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-QP-NOV21.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "november",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-13T21:44:30.154790+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2021\\AQA-74082-QP-NOV21.PDF",
+          "hash": "0b7042ef0ad00f7f181651970b1ae3317a10e6f49ed08f1e90c5325d35e7af4e"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-13T21:44:43.352369+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-13T22:41:52.324786+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-13T22:42:08.301351+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-QP-JUN19.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "june",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-27T10:56:59.657754+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2019\\AQA-74081-QP-JUN19.PDF",
+          "hash": "404968c469852af627e6567e27ab694136f5518791006dbb42c674e8972e9c7e"
+        },
+        "ms_download": {
+          "ts": "2026-03-27T21:51:19.688004+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2019\\AQA-74081-MS-JUN19.PDF",
+          "hash": "b222cbc9a53b1f11181edabaa8a74c578c6bdb93682dc498bcf0bf8f0fae8185"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-27T10:57:27.777534+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-27T11:24:59.513975+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-27T11:49:04.067302+00:00",
+          "status": "done"
+        },
+        "ms_extraction": {
+          "ts": "2026-03-27T22:11:00.612155+00:00",
+          "status": "done"
+        },
+        "ms_ingestion": {
+          "ts": "2026-03-27T22:13:03.527576+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-QP-JUN19.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "june",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-27T10:57:02.732177+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2019\\AQA-74082-QP-JUN19.PDF",
+          "hash": "40c2d8e1c66dd2d83eedf76fef37c1fecda57954d6ea07d30c36fbe868d74a27"
+        },
+        "ms_download": {
+          "ts": "2026-03-27T21:51:24.324500+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2019\\AQA-74082-MS-JUN19.PDF",
+          "hash": "9b9edbd30f24073b82a19a79227f2c9105a52e3fd55593aaf4438549b29d9384"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-27T11:25:02.374926+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-27T22:34:16.977801+00:00",
+          "status": "done"
+        },
+        "ms_extraction": {
+          "ts": "2026-03-27T22:34:19.490359+00:00",
+          "status": "done"
+        },
+        "ms_ingestion": {
+          "ts": "2026-03-27T22:36:25.204322+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-27T22:44:06.117266+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-QP-JUN18.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "june",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "7408/1",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-27T21:20:57.740319+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2018\\AQA-74081-QP-JUN18.PDF",
+          "hash": "ab847502305140b9e08184f4cfcf9debf946e768a87095ce81b03a809a8e40b2"
+        },
+        "ms_download": {
+          "ts": "2026-03-27T21:21:03.631917+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2018\\AQA-74081-MS-JUN18.PDF",
+          "hash": "62103639ad3421e1b98e342e61cc33240bb4a4447f29bc653b069d70304735b4"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-27T21:45:19.414759+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-27T22:56:19.075032+00:00",
+          "status": "done"
+        },
+        "ms_extraction": {
+          "ts": "2026-03-27T22:09:13.274316+00:00",
+          "status": "done"
+        },
+        "ms_ingestion": {
+          "ts": "2026-03-27T22:11:21.140893+00:00",
+          "status": "done"
+        },
+        "taxonomy": {
+          "ts": "2026-03-27T23:09:57.558301+00:00",
+          "status": "done"
+        }
+      }
+    },
+    "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-QP-JUN18.PDF": {
+      "board": "AQA",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "june",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "7408/2",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-03-27T21:20:59.007528+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2018\\AQA-74082-QP-JUN18.PDF",
+          "hash": "d714fef57f59fee5558a2d0de63f0ce7992829f5d6ceba5376e32a7fc29ce77f"
+        },
+        "ms_download": {
+          "ts": "2026-03-27T21:21:08.231854+00:00",
+          "status": "done",
+          "local_path": "downloads\\AQA\\Physics\\A-Level\\2018\\AQA-74082-MS-JUN18.PDF",
+          "hash": "40768581afa95bbbe13ad75f2923852d2dadeea3e3d3ad6e2c4e7710ea9e6c62"
+        },
+        "qp_extraction": {
+          "ts": "2026-03-27T22:11:23.960192+00:00",
+          "status": "done"
+        },
+        "qp_ingestion": {
+          "ts": "2026-03-27T23:09:34.847944+00:00",
+          "status": "failed",
+          "error": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\"\n2026-03-27 23:04:08,458 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\"\n2026-03-27 23:04:14,721 | WARNING | src.utils.feedback_framework_client | Feedback framework POST exception\n2026-03-27 23:04:31,457 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\"\n2026-03-27 23:04:37,760 | WARNING | src.utils.feedback_framework_client | Feedback framework POST exception\n2026-03-27 23:09:23,812 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\"\n2026-03-27 23:09:30,138 | WARNING | src.utils.feedback_framework_client | Feedback framework POST exception\n2026-03-27 23:09:34,201 | WARNING | src.utils.feedback_framework_client | Feedback framework PATCH exception\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\pverm\\repos\\edtech\\src\\utils\\pdf_llm_ingestion_agent.py\", line 1749, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\pverm\\repos\\edtech\\src\\utils\\pdf_llm_ingestion_agent.py\", line 1714, in main\n    result = ingest_run(\n        run,\n    ...<8 lines>...\n        question_text_format=args.question_text_format,\n    )\n  File \"C:\\Users\\pverm\\repos\\edtech\\src\\utils\\pdf_llm_ingestion_agent.py\", line 1189, in ingest_run\n    all_questions, all_reviews = _extract_once()\n                                 ~~~~~~~~~~~~~^^\n  File \"C:\\Users\\pverm\\repos\\edtech\\src\\utils\\pdf_llm_ingestion_agent.py\", line 1046, in _extract_once\n    validated_draft = llm.extract_chunk_raw(\n        payload,\n    ...<3 lines>...\n        question_text_format=effective_question_text_format,\n    )\n  File \"C:\\Users\\pverm\\repos\\edtech\\src\\utils\\pdf_llm_ingestion_agent.py\", line 627, in extract_chunk_raw\n    raw_output = self._ask_json(prompt, chunk_payload, model_override=model_override)\n  File \""
+        },
+        "ms_extraction": {
+          "ts": "2026-03-27T22:41:28.215568+00:00",
+          "status": "done"
+        },
+        "ms_ingestion": {
+          "ts": "2026-03-27T22:43:42.848081+00:00",
+          "status": "done"
+        }
+      }
+    }
+  }
+}

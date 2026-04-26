@@ -234,3 +234,45 @@ def test_save_marking_scheme_updates_existing_parent_row():
     assert len(rows) == 1
     assert rows[0].indicativecontent == "Updated content"
     db.session.close()
+
+
+def test_save_question_truncates_bounded_fields_before_flush():
+    db = make_manager()
+    exam = db.get_or_create_exam(
+        ExamMetadata(
+            exam_board="AQA",
+            subject="Physics",
+            qualification_level="A-Level",
+            tier=None,
+            paper_number="2",
+            exam_month="june",
+            exam_year=2019,
+            spec_code="7408",
+            board_code="74082",
+        )
+    )
+
+    payload = ExtractedQuestion(
+        question_number=6,
+        sub_question_number=None,
+        question_text="Explain the observation.",
+        marks=6,
+        page_numbers=list(range(1, 60)),
+        category="C" * 140,
+        subcategory="S" * 140,
+        difficulty_level="D" * 80,
+        tags=["T" * 140, "T" * 140, "  "],
+        total_marks=6,
+        is_mcq=False,
+    )
+
+    saved = db.save_question(exam.examid, payload)
+    tag_names = sorted(tag.name for tag in saved.tags)
+
+    assert len(saved.pagenumbers) <= 100
+    assert len(saved.category) == 100
+    assert len(saved.subcategory) == 100
+    assert len(saved.difficultylevel) == 50
+    assert len(tag_names) == 1
+    assert len(tag_names[0]) == 100
+    db.session.close()
