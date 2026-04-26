@@ -1,7 +1,30 @@
 __pycache__/
 *.pyc
+.pytest_cache/
 .env
 venv/
 settings_config.json
 eval/
 *.log
+
+# JavaScript dependencies
+node_modules/
+**/node_modules/
+
+# Local databases and test scratch files
+*.db
+*.sqlite
+*.sqlite3
+tests/.tmp_*.db
+tests/.tmp_idempotency_*.db
+
+# Pipeline/runtime artifacts
+downloads/
+mlruns/
+mlartifacts/
+outputs/*
+!outputs/pm_sprint_state.json
+
+# Local editor/workspace files
+.vscode/
+*.code-workspace
