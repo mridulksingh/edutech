@@ -1,0 +1,33 @@
+{
+  "decisions": [
+    "2026-04-26T00:00:00Z - MVP starts with AQA and Edexcel A-Level Maths, Physics, and Economics for 2017-2024.",
+    "2026-04-26T00:00:00Z - Public sample papers use newly generated questions; ingested past-paper content is reference material for grounding and QA."
+  ],
+  "focus_ticket_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "18",
+    "19",
+    "25"
+  ],
+  "goal": "Make the MVP ingestion and generated sample-paper cycle executable for A-Level Maths, Physics, and Economics.",
+  "risks": [
+    "2026-04-26T00:00:00Z - Edexcel catalog coverage is currently empty and blocks Edexcel MVP ingestion.",
+    "2026-04-26T00:00:00Z - Public site/social distribution requires clear originality and usage policy before release."
+  ],
+  "session_objective": "Lock MVP coverage, catalog gaps, ingestion runbook, generation templates, and public distribution gates.",
+  "sprint": "MVP Cycle 1",
+  "success_criteria": [
+    "MVP coverage manifest exists for AQA and Edexcel A-Level Maths, Physics, and Economics from 2017-2024.",
+    "AQA MVP catalog audit is complete.",
+    "Edexcel MVP catalog and resolver work is implementation-ready.",
+    "Batch ingestion runbook covers dry-run, download-only, full ingestion, retry, audit, and quality checks.",
+    "Generated sample-paper templates are defined for the three MVP subjects.",
+    "Public distribution and originality gates are documented."
+  ],
+  "updated_utc": "2026-04-26T00:00:00Z"
+}

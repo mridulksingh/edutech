@@ -1,19 +1,39 @@
 # EdTech MVP Backlog & Project Plan
 
-_Last updated: 2026-03-25_
+_Last updated: 2026-04-26_
 
 ## Goal
 
-Stabilise the current MVP, protect canonical data quality, clarify internal workflows, and build enough test coverage to change the system safely before any React migration.
+Ingest all in-scope AQA and Edexcel exam questions and mark schemes into a trustworthy canonical database, then generate sample papers for every supported subject.
+
+## Release Strategy
+
+MVP release:
+- A-Level only
+- AQA and Edexcel
+- Mathematics, Physics, and Economics
+- 2017-2024 question papers and mark schemes
+- newly generated sample papers and mark schemes for website and social distribution
+
+Full release:
+- GCSE and A-Level
+- AQA and Edexcel
+- mirror the current AQA subject set across Edexcel where possible
+- 2017-2024 question papers and mark schemes
+- generated sample papers, mark schemes, web exports, and social publishing workflow
+
+Detailed plan: `MVP_RELEASE_PLAN.md`.
 
 ## Strategic product vision
 
 Near-term mission:
-- get high-quality canonical Q&A into the database
-- make ingestion and review safe enough to trust
-- define clear reviewer, ops, and print workflows
+- define exact AQA and Edexcel coverage by subject, level, year, paper, and document type
+- ingest high-quality canonical questions and mark schemes into the database
+- make ingestion, review, and reruns safe enough to trust at full-board scale
+- expose coverage, quality, audit, and review status clearly enough to run the project operationally
+- generate new sample papers and mark schemes from approved, traceable reference content
 
-Longer-term vision (after MVP hardening):
+Longer-term vision (after full-board ingestion and sample-paper foundations):
 - use canonical Q&A, taxonomy, and media assets to generate **new questions and answers**
 - support **multimodal generation** where diagrams, tables, figures, worked steps, and visual explanations are needed
 - generate **teaching scripts** from the structured content
@@ -36,7 +56,7 @@ Longer-term vision (after MVP hardening):
 - When delegating, give each agent only the context needed for its role: development, testing, UX, ops, or architecture.
 - Ed remains the integration point across role-specific contexts and makes final merge/commit decisions.
 - Do not start React migration until workflows, semantics, test harness, and data integrity are stable enough.
-- Treat canonical Q&A in the DB as the foundation for downstream generation products.
+- Treat canonical Q&A and mark schemes in the DB as the foundation for downstream sample-paper and generation products.
 
 ## Sprint model
 
@@ -633,6 +653,14 @@ Current Sprint 2 status:
 - idempotent persistence foundations: in progress
 - placeholder policy MVP enforcement: in progress
 - review semantics MVP enforcement: not started in code
+- DB integrity audit tooling: in progress
+
+Additional Sprint 2 progress after initial plan update:
+- placeholders excluded from print and taxonomy flows by default
+- scheduler presets added for periodic A-Level Physics and Economics runs using existing scheduler infrastructure
+- scheduler presets then restricted to AQA + Edexcel only
+- DB integrity audit command added for duplicate exams/questions, placeholder collisions, orphan answers/mark schemes, and unresolved placeholders
+- MVP review semantics code slice landed in active API/UI paths using action + resolution outcome metadata
 
 ## Sprint 3 (25 hours): Consolidate MVP and prepare generation foundation
 **Primary focus:** P2 + P3.1

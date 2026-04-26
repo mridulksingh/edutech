@@ -1,6 +1,6 @@
 # Team Context
 
-_Last updated: 2026-03-25_
+_Last updated: 2026-04-26_
 
 ## Purpose
 
@@ -10,22 +10,25 @@ This file exists so execution does not depend on chat memory.
 
 ## Current mission
 
-We are hardening the EdTech MVP before any React migration or broader product expansion.
+Ingest all in-scope AQA and Edexcel questions and mark schemes into a trustworthy canonical database, then generate sample papers for every supported subject.
 
 Current focus:
-- make canonical ingestion safer
-- build a real regression harness using existing papers
-- tighten placeholder behavior
-- clarify and enforce review semantics
+- execute MVP first: A-Level Maths, Physics, and Economics for AQA and Edexcel, 2017-2024
+- complete AQA and Edexcel catalog/resolver support for the MVP subjects
+- run ingestion safely at scale with audit and quality gates
+- review and reconcile canonical content before it becomes generation-reference eligible
+- generate new sample papers and mark schemes for website and social distribution
 
 ## Current sprint
 
-### Sprint 2 goal
-Turn Sprint 1 design decisions into the first enforceable trust-and-safety layer by implementing:
-- idempotent canonical persistence
-- a manifested 3-fixture regression harness
-- minimum viable placeholder controls
-- minimum viable review-semantics controls
+### Next sprint goal
+Turn the MVP into an executable ingestion and generation cycle by completing:
+- AQA/Edexcel A-Level Maths/Physics/Economics coverage manifest for 2017-2024
+- board coverage manifest
+- Edexcel MVP catalog/resolver plan
+- MVP batch ingestion runbook
+- sample-paper template requirements
+- public distribution and originality gates
 
 ## Product rules already decided
 
@@ -53,6 +56,11 @@ Separate:
 
 `resolved` is closure state, not shorthand for approved.
 
+### Public sample-paper rule
+- public-facing sample papers should use newly generated questions
+- ingested past-paper content is reference material for grounding, style, coverage, and QA
+- past-paper text should not be copied into public outputs unless a separate usage policy explicitly permits it
+
 ## Current code progress already landed
 
 ### Commits
@@ -70,13 +78,21 @@ Separate:
 - placeholders have explicit `is_placeholder`
 - mark-scheme placeholder creation is blocked when exam context is missing
 - placeholder rows upgrade in place during save behavior
+- generated-question pipeline exists with QA/HITL routing and approved generated content tables
+- PM dashboard exists with control room, sprint, backlog, paper pipeline, tests, and docs tabs
 
 ## Current unresolved implementation areas
+- exact AQA/Edexcel coverage scope
+- Edexcel catalog and resolver coverage
+- board/subject/level/year coverage manifest
 - downstream placeholder exclusion in print/taxonomy/query paths
 - review semantics write-path enforcement in active UI/API paths
 - stronger answer/mark-scheme idempotency
-- DB integrity audit tooling
+- DB integrity audit operational gating
 - pipeline quality metrics
+- MVP AQA ingestion batch
+- MVP Edexcel ingestion batch
+- generated sample-paper requirements, generation, mark scheme export, and review workflow
 
 ## Role model
 - Ed = planning, supervision, integration, final decisions
