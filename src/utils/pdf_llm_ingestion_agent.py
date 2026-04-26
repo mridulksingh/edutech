@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
+import openai
 import requests
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field, ValidationError
@@ -144,6 +145,7 @@ Return ONLY valid JSON with keys: "questions", "review_items".
 
 ## question_text rules (LaTeX mode)
 - Render ALL math/science notation as LaTeX inline ($...$) or display ($$...$$).
+- CRITICAL: every LaTeX command (\\frac, \\sqrt, ^{}, _{}, \\alpha, \\circ, etc.) MUST be inside $...$ delimiters. Never emit a bare \\command outside $.
 - Glyph->LaTeX map for UK physics/chemistry PDF artefacts:
     "4\\n2He", "4\\n2 He"           ->  $^{4}_{2}\\text{He}$
     "238\\n92U"                     ->  $^{238}_{92}\\text{U}$
@@ -155,7 +157,7 @@ Return ONLY valid JSON with keys: "questions", "review_items".
     "−" (unicode minus \\u2212)    ->  $-$ inside math
     "×" (\\u00d7)                  ->  $\\times$
     "5.0 × 10−14"                  ->  $5.0 \\times 10^{-14}$
-    "°" (\\u00b0)                  ->  $^{\\circ}$
+    "°" (\\u00b0)                  ->  $^{\\circ}$ (always wrap the entire number+unit: "100 °C" -> $100\\,^{\\circ}\\text{C}$)
     "→"                            ->  $\\rightarrow$
     "√x"                           ->  $\\sqrt{x}$
     Superscript on separate line: reconstruct as LaTeX super/subscript.
@@ -482,9 +484,17 @@ def _validate_extracted_questions(questions: List[QuestionOutputModel]) -> Dict[
     }
 
 
+def _strip_nul(value: Optional[str]) -> Optional[str]:
+    """Remove NUL (\\x00) bytes that PostgreSQL rejects in string literals."""
+    if value is None:
+        return None
+    return value.replace("\x00", "")
+
+
 def _sanitize_questions_for_write(questions: List[QuestionOutputModel]) -> Tuple[List[QuestionOutputModel], List[Dict[str, Any]]]:
     """
     Best-effort salvage so a run can continue:
+    - strip NUL bytes from all text fields (PostgreSQL rejects \\x00)
     - drop rows with missing question_number
     - drop duplicate (question_number, sub_question_number)
     """
@@ -493,6 +503,15 @@ def _sanitize_questions_for_write(questions: List[QuestionOutputModel]) -> Tuple
     dropped: List[Dict[str, Any]] = []
 
     for q in questions:
+        # Strip NUL bytes from every string field before DB write
+        q.question_text  = _strip_nul(q.question_text) or ""
+        q.category       = _strip_nul(q.category)
+        q.subcategory    = _strip_nul(q.subcategory)
+        q.difficulty_level = _strip_nul(q.difficulty_level)
+        q.evidence_start = _strip_nul(q.evidence_start)
+        q.evidence_end   = _strip_nul(q.evidence_end)
+        q.tags           = [_strip_nul(t) or "" for t in (q.tags or [])]
+
         if q.question_number is None:
             dropped.append({"reason": "missing_question_number", "question_text": q.question_text[:120]})
             continue
@@ -510,6 +529,8 @@ class LLMClient:
         self.provider = provider.lower().strip()
         self.model = model.strip()
         self.api_key = api_key.strip()
+        if self.provider == "openai":
+            self._openai_client = openai.OpenAI(api_key=self.api_key, timeout=300.0)
 
     def extract_exam(self, file_name: str, first_page_text: str) -> ExamOutputModel:
         prompt = """Extract metadata from a UK exam paper filename and first-page text.
@@ -615,25 +636,24 @@ Rules:
         raise ValueError(f"Unsupported provider: {self.provider}")
 
     def _ask_openai(self, prompt: str, payload: Dict[str, Any], model_override: Optional[str] = None) -> Dict[str, Any]:
-        endpoint = "https://api.openai.com/v1/chat/completions"
-        headers = {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-        }
-        req = {
-            "model": model_override or self.model,
-            "temperature": 0.1,
-            "response_format": {"type": "json_object"},
-            "messages": [
+        response = self._openai_client.chat.completions.create(
+            model=model_override or self.model,
+            temperature=0.1,
+            response_format={"type": "json_object"},
+            messages=[
                 {"role": "system", "content": prompt},
                 {"role": "user", "content": json.dumps(payload, ensure_ascii=True)},
             ],
-        }
-        resp = requests.post(endpoint, headers=headers, json=req, timeout=120)
-        resp.raise_for_status()
-        data = resp.json()
-        content = data["choices"][0]["message"]["content"]
-        return json.loads(content)
+        )
+        raw = response.choices[0].message.content
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            # The LLM occasionally emits invalid \uXXXX escapes (e.g. from
+            # physics equations).  Strip lone backslashes that are not part of
+            # a valid JSON escape sequence and retry.
+            repaired = re.sub(r'\\(?!["\\/bfnrtux]|u[0-9a-fA-F]{4})', r"\\\\", raw)
+            return json.loads(repaired)
 
     def _ask_gemini(self, prompt: str, payload: Dict[str, Any], model_override: Optional[str] = None) -> Dict[str, Any]:
         endpoint = (
@@ -651,7 +671,7 @@ Rules:
                 }
             ],
         }
-        resp = requests.post(endpoint, json=req, timeout=120)
+        resp = requests.post(endpoint, json=req, timeout=300)
         resp.raise_for_status()
         data = resp.json()
         parts = data["candidates"][0]["content"]["parts"]
@@ -678,7 +698,7 @@ def _build_page_bundle(
         page_num = int(p["page_number"])
         pages[page_num] = {
             "page_number": page_num,
-            "text": p.get("text", ""),
+            "text": (p.get("text", "") or "").replace("\x00", ""),
             "images": [],
             "tables": [],
         }
@@ -1498,6 +1518,16 @@ def ingest_run(
 
             for idx, q in enumerate(all_questions):
                 page_numbers = sorted(set(q.page_numbers))
+                _raw_for_mcq = (
+                    q.question_text.strip()
+                    if effective_question_text_format == "plain"
+                    else _strip_latex_to_plain(q.question_text.strip())
+                )
+                _mcq_lines = [ln.strip() for ln in _raw_for_mcq.splitlines() if ln.strip()]
+                _is_mcq = sum(
+                    1 for ln in _mcq_lines
+                    if len(ln) > 2 and ln[0] in "ABCD" and ln[1] in ".)"
+                ) >= 2
                 extracted_q = ExtractedQuestion(
                     question_number=_normalize_question_number(idx, q),
                     sub_question_number=q.sub_question_number,
@@ -1519,6 +1549,7 @@ def ingest_run(
                     subcategory=q.subcategory,
                     difficulty_level=q.difficulty_level,
                     tags=q.tags,
+                    is_mcq=_is_mcq,
                 )
                 saved_q = db.save_question(exam.examid, extracted_q)
 

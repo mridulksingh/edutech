@@ -1,0 +1,195 @@
+{
+  "boards": {
+    "AQA": {
+      "base_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes",
+      "alt_base_url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes",
+      "qp_pattern": "{base_url}/{year}/{month_lower}/AQA-{code_nodash}-QP-{MON}{yy}.PDF",
+      "ms_pattern": "{base_url}/{year}/{month_lower}/AQA-{code_nodash}-MS-{MON}{yy}.PDF",
+      "subjects": {
+        "Physics": {
+          "A-Level": [
+            {"spec_code": "7408/1", "paper": "1", "ms_spec_code": "7408"},
+            {"spec_code": "7408/2", "paper": "2", "ms_spec_code": "7408"}
+          ],
+          "AS-Level": [
+            {"spec_code": "7407/1", "paper": "1", "ms_spec_code": "7407"},
+            {"spec_code": "7407/2", "paper": "2", "ms_spec_code": "7407"}
+          ],
+          "GCSE": [
+            {"spec_code": "8463/1H", "paper": "1H", "tier": "Higher"},
+            {"spec_code": "8463/1F", "paper": "1F", "tier": "Foundation"},
+            {"spec_code": "8463/2H", "paper": "2H", "tier": "Higher"},
+            {"spec_code": "8463/2F", "paper": "2F", "tier": "Foundation"}
+          ]
+        },
+        "Chemistry": {
+          "A-Level": [
+            {"spec_code": "7405/1", "paper": "1", "ms_spec_code": "7405"},
+            {"spec_code": "7405/2", "paper": "2", "ms_spec_code": "7405"},
+            {"spec_code": "7405/3", "paper": "3", "ms_spec_code": "7405"}
+          ],
+          "AS-Level": [
+            {"spec_code": "7404/1", "paper": "1", "ms_spec_code": "7404"},
+            {"spec_code": "7404/2", "paper": "2", "ms_spec_code": "7404"}
+          ],
+          "GCSE": [
+            {"spec_code": "8462/1H", "paper": "1H", "tier": "Higher"},
+            {"spec_code": "8462/1F", "paper": "1F", "tier": "Foundation"},
+            {"spec_code": "8462/2H", "paper": "2H", "tier": "Higher"},
+            {"spec_code": "8462/2F", "paper": "2F", "tier": "Foundation"}
+          ]
+        },
+        "Biology": {
+          "A-Level": [
+            {"spec_code": "7402/1", "paper": "1", "ms_spec_code": "7402"},
+            {"spec_code": "7402/2", "paper": "2", "ms_spec_code": "7402"},
+            {"spec_code": "7402/3", "paper": "3", "ms_spec_code": "7402"}
+          ],
+          "AS-Level": [
+            {"spec_code": "7401/1", "paper": "1", "ms_spec_code": "7401"},
+            {"spec_code": "7401/2", "paper": "2", "ms_spec_code": "7401"}
+          ],
+          "GCSE": [
+            {"spec_code": "8461/1H", "paper": "1H", "tier": "Higher"},
+            {"spec_code": "8461/1F", "paper": "1F", "tier": "Foundation"},
+            {"spec_code": "8461/2H", "paper": "2H", "tier": "Higher"},
+            {"spec_code": "8461/2F", "paper": "2F", "tier": "Foundation"}
+          ]
+        },
+        "Mathematics": {
+          "A-Level": [
+            {"spec_code": "7357/1", "paper": "1", "ms_spec_code": "7357"},
+            {"spec_code": "7357/2", "paper": "2", "ms_spec_code": "7357"},
+            {"spec_code": "7357/3", "paper": "3", "ms_spec_code": "7357"}
+          ],
+          "AS-Level": [
+            {"spec_code": "7356/1", "paper": "1", "ms_spec_code": "7356"},
+            {"spec_code": "7356/2", "paper": "2", "ms_spec_code": "7356"}
+          ],
+          "GCSE": [
+            {"spec_code": "8300/1H", "paper": "1H", "tier": "Higher"},
+            {"spec_code": "8300/1F", "paper": "1F", "tier": "Foundation"},
+            {"spec_code": "8300/2H", "paper": "2H", "tier": "Higher"},
+            {"spec_code": "8300/2F", "paper": "2F", "tier": "Foundation"},
+            {"spec_code": "8300/3H", "paper": "3H", "tier": "Higher"},
+            {"spec_code": "8300/3F", "paper": "3F", "tier": "Foundation"}
+          ]
+        },
+        "English Language": {
+          "A-Level": [
+            {"spec_code": "7702/1", "paper": "1", "ms_spec_code": "7702"},
+            {"spec_code": "7702/2", "paper": "2", "ms_spec_code": "7702"}
+          ],
+          "GCSE": [
+            {"spec_code": "8700/1", "paper": "1"},
+            {"spec_code": "8700/2", "paper": "2"}
+          ]
+        },
+        "English Literature": {
+          "A-Level": [
+            {"spec_code": "7712/1", "paper": "1", "ms_spec_code": "7712"},
+            {"spec_code": "7712/2", "paper": "2", "ms_spec_code": "7712"}
+          ],
+          "GCSE": [
+            {"spec_code": "8702/1", "paper": "1"},
+            {"spec_code": "8702/2", "paper": "2"}
+          ]
+        },
+        "History": {
+          "A-Level": [
+            {"spec_code": "7042/1A", "paper": "1A", "ms_spec_code": "7042"},
+            {"spec_code": "7042/2O", "paper": "2O", "ms_spec_code": "7042"},
+            {"spec_code": "7042/2P", "paper": "2P", "ms_spec_code": "7042"}
+          ],
+          "GCSE": [
+            {"spec_code": "8145/1A", "paper": "1A"},
+            {"spec_code": "8145/1B", "paper": "1B"},
+            {"spec_code": "8145/2A", "paper": "2A"},
+            {"spec_code": "8145/2B", "paper": "2B"}
+          ]
+        },
+        "Geography": {
+          "A-Level": [
+            {"spec_code": "7037/1", "paper": "1", "ms_spec_code": "7037"},
+            {"spec_code": "7037/2", "paper": "2", "ms_spec_code": "7037"},
+            {"spec_code": "7037/3", "paper": "3", "ms_spec_code": "7037"}
+          ],
+          "GCSE": [
+            {"spec_code": "8035/1", "paper": "1"},
+            {"spec_code": "8035/2", "paper": "2"},
+            {"spec_code": "8035/3", "paper": "3"}
+          ]
+        },
+        "Economics": {
+          "A-Level": [
+            {"spec_code": "7136/1", "paper": "1", "ms_spec_code": "7136"},
+            {"spec_code": "7136/2", "paper": "2", "ms_spec_code": "7136"},
+            {"spec_code": "7136/3", "paper": "3", "ms_spec_code": "7136"}
+          ]
+        },
+        "Psychology": {
+          "A-Level": [
+            {"spec_code": "7182/1", "paper": "1", "ms_spec_code": "7182"},
+            {"spec_code": "7182/2", "paper": "2", "ms_spec_code": "7182"},
+            {"spec_code": "7182/3", "paper": "3", "ms_spec_code": "7182"}
+          ]
+        },
+        "Computer Science": {
+          "A-Level": [
+            {"spec_code": "7517/1", "paper": "1", "ms_spec_code": "7517"},
+            {"spec_code": "7517/2", "paper": "2", "ms_spec_code": "7517"}
+          ],
+          "GCSE": [
+            {"spec_code": "8525/1A", "paper": "1A"},
+            {"spec_code": "8525/1B", "paper": "1B"},
+            {"spec_code": "8525/2", "paper": "2"}
+          ]
+        }
+      },
+      "sessions": [
+        {"year": 2024, "month": "june"},
+        {"year": 2023, "month": "june"},
+        {"year": 2022, "month": "june"},
+        {"year": 2021, "month": "november"},
+        {"year": 2019, "month": "june"},
+        {"year": 2018, "month": "june"},
+        {"year": 2017, "month": "june"}
+      ]
+    },
+    "Edexcel": {
+      "aggregator_urls": {
+        "Physics": {
+          "A-Level": "https://revisionscience.com/a2-level-level-revision/physics/a-level-physics-past-papers/edexcel-a-level-physics-past-papers",
+          "GCSE": "https://revisionscience.com/gcse-revision/physics/physics-gcse-past-papers/edexcel-gcse-physics-past-papers"
+        },
+        "Chemistry": {
+          "A-Level": "https://revisionscience.com/a2-level-level-revision/chemistry/a-level-chemistry-past-papers/edexcel-a-level-chemistry-past-papers",
+          "GCSE": "https://revisionscience.com/gcse-revision/chemistry/chemistry-gcse-past-papers/edexcel-gcse-chemistry-past-papers"
+        },
+        "Biology": {
+          "A-Level": "https://revisionscience.com/a2-level-level-revision/biology/a-level-biology-past-papers/edexcel-a-level-biology-past-papers",
+          "GCSE": "https://revisionscience.com/gcse-revision/biology/biology-gcse-past-papers/edexcel-gcse-biology-past-papers"
+        },
+        "Mathematics": {
+          "A-Level": "https://revisionmaths.com/level-maths/level-maths-past-papers/edexcel-level-maths-past-papers",
+          "GCSE": "https://revisionmaths.com/gcse-maths/gcse-maths-past-papers/edexcel-gcse-maths-past-papers"
+        }
+      }
+    },
+    "OCR": {
+      "aggregator_urls": {
+        "Physics": {
+          "A-Level": "https://revisionscience.com/a2-level-level-revision/physics/a-level-physics-past-papers/ocr-a-level-physics-past-papers",
+          "GCSE": "https://revisionscience.com/gcse-revision/physics/physics-gcse-past-papers/ocr-gcse-physics-past-papers"
+        },
+        "Chemistry": {
+          "A-Level": "https://revisionscience.com/a2-level-level-revision/chemistry/a-level-chemistry-past-papers/ocr-a-level-chemistry-past-papers"
+        },
+        "Mathematics": {
+          "A-Level": "https://revisionmaths.com/level-maths/level-maths-past-papers/ocr-level-maths-past-papers",
+          "GCSE": "https://revisionmaths.com/gcse-maths/gcse-maths-past-papers/ocr-gcse-maths-past-papers"
+        }
+      }
+    }
+  }
+}

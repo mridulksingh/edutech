@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from contextlib import contextmanager
-from typing import Iterable, List, Sequence
+from typing import Iterable, List, Optional, Sequence
 
 from sqlalchemy.orm import Session
 
@@ -27,6 +27,32 @@ from src.utils.domain_types import (
 from src.utils.logger import get_logger
 
 logger = get_logger(__name__)
+
+
+def _clean_bounded_text(value: Optional[str], max_len: int) -> Optional[str]:
+    if value is None:
+        return None
+    cleaned = value.strip()
+    if not cleaned:
+        return None
+    if len(cleaned) > max_len:
+        return cleaned[:max_len].rstrip()
+    return cleaned
+
+
+def _normalize_tags(tags: Sequence[str]) -> List[str]:
+    seen: set[str] = set()
+    cleaned: List[str] = []
+    for raw_tag in tags:
+        tag = _clean_bounded_text(raw_tag, 100)
+        if not tag:
+            continue
+        low = tag.lower()
+        if low in seen:
+            continue
+        seen.add(low)
+        cleaned.append(tag)
+    return cleaned
 
 
 @contextmanager
@@ -58,14 +84,14 @@ class DatabaseManager:
 
     def save_exam(self, metadata: ExamMetadata) -> Exam:
         exam = Exam(
-            examboard=metadata.exam_board,
-            subject=metadata.subject,
-            qualificationlevel=metadata.qualification_level or metadata.level,
-            tier=metadata.tier,
-            papernumber=metadata.paper_number,
-            speccode=metadata.spec_code,
-            boardcode=metadata.board_code,
-            exammonth=metadata.exam_month,
+            examboard=_clean_bounded_text(metadata.exam_board, 50),
+            subject=_clean_bounded_text(metadata.subject, 100),
+            qualificationlevel=_clean_bounded_text(metadata.qualification_level or metadata.level, 20),
+            tier=_clean_bounded_text(metadata.tier, 20),
+            papernumber=_clean_bounded_text(metadata.paper_number, 10),
+            speccode=_clean_bounded_text(metadata.spec_code, 50),
+            boardcode=_clean_bounded_text(metadata.board_code, 50),
+            exammonth=_clean_bounded_text(metadata.exam_month, 20),
             examyear=metadata.exam_year,
             )
 
@@ -100,7 +126,10 @@ class DatabaseManager:
         exam_id: int,
         extracted: ExtractedQuestion,
     ) -> Question:
-        page_numbers_str = ",".join(str(p) for p in extracted.page_numbers)
+        page_numbers_str = _clean_bounded_text(
+            ",".join(str(p) for p in extracted.page_numbers),
+            100,
+        )
 
         question = (
             self.session.query(Question)
@@ -130,14 +159,14 @@ class DatabaseManager:
         question.pagenumbers = page_numbers_str
         question.marks = extracted.marks
         question.totalmarks = extracted.total_marks
-        question.category = extracted.category
-        question.subcategory = extracted.subcategory
-        question.difficultylevel = extracted.difficulty_level
+        question.category = _clean_bounded_text(extracted.category, 100)
+        question.subcategory = _clean_bounded_text(extracted.subcategory, 100)
+        question.difficultylevel = _clean_bounded_text(extracted.difficulty_level, 50)
         question.ismcq = bool(getattr(extracted, "is_mcq", False))
 
         # Tags (many-to-many)
         if extracted.tags:
-            self._attach_tags_to_question(question, extracted.tags)
+            self._attach_tags_to_question(question, _normalize_tags(extracted.tags))
 
         self.session.flush()
         logger.info(

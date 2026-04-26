@@ -58,6 +58,7 @@ class ExtractedQuestion:
     difficulty_level: Optional[str] = None
     tags: Optional[List[str]] = None
     total_marks: Optional[int] = None
+    is_mcq: bool = False
 
 
 @dataclass

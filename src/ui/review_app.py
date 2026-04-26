@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import difflib
 import html
+import re
 import random
 import sys
 from dataclasses import asdict, dataclass, field
@@ -19,6 +20,8 @@ from sqlalchemy.orm import joinedload
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+
+from src.ui.operations_dashboard import render_operations_dashboard
 
 st.set_page_config(
     page_title="Exam QA Review",
@@ -98,6 +101,8 @@ except Exception:
         mcq_options: Optional[List[str]]
         created_at: str
         review_history: List[dict] = field(default_factory=list)
+        root_question_text_raw: Optional[str] = None
+        root_question_text_latex: Optional[str] = None
 
     @dataclass
     class ReviewQueue:
@@ -111,11 +116,18 @@ except Exception:
 
 
 try:
-    from src.database.models import Answer, Exam, HITLReview, Question, QuestionImage, QuestionTable, TableRow
-    from src.database.session import get_session
+    from src.database.models import Answer, Exam, HITLReview, Question, QuestionImage, QuestionTable, TableRow, Tag
+    from src.database.session import get_session, init_db
 
     DB_AVAILABLE = True
     DB_IMPORT_ERROR = ""
+    try:
+        init_db()
+    except Exception as _migration_exc:
+        # Migration may fail if the DB user lacks ALTER TABLE privilege.
+        # The app can still run; run the SQL migration manually as the DB owner.
+        import warnings
+        warnings.warn(f"DB migration skipped (insufficient privileges): {_migration_exc}")
 except Exception as exc:
     DB_AVAILABLE = False
     DB_IMPORT_ERROR = str(exc)
@@ -138,9 +150,26 @@ def init_state() -> None:
         "filter_status": "all",
         "undo_stack": [],
         "reason_code": REASON_CODES[0],
-        "confirm_comment": "",
+        "_confirm_comment_input": "",
         "pending_delete_target": None,
         "use_mock_data": False,
+        "edited_latex": "",
+        "latex_suggestion": None,
+        "print_subject": "All",
+        "print_qualification": "All",
+        "print_category": "All",
+        "print_difficulty": "All",
+        "print_year_min": 2017,
+        "print_year_max": 2024,
+        "print_marks_min": 1,
+        "print_marks_max": 25,
+        "print_tags": "",
+        "print_include_ms": False,
+        "print_group_by_category": False,
+        "print_randomise": False,
+        "print_blank_lines": 0,
+        "print_matched_ids": [],
+        "workspace_view": "Operations Dashboard",
     }
     for key, value in defaults.items():
         if key not in st.session_state:
@@ -294,10 +323,99 @@ def _subq_to_label(subq: Optional[int]) -> str:
     return str(subq)
 
 
+def _autoformat_latex(text: str) -> str:
+    import os
+    import openai
+    client = openai.OpenAI(api_key=os.environ.get("OPENAI_API_KEY", ""), timeout=60.0)
+    resp = client.chat.completions.create(
+        model="gpt-4o-mini",
+        temperature=0.1,
+        messages=[
+            {"role": "system", "content": (
+                "You are a LaTeX formatter for exam questions and answers.\n"
+                "Wrap ONLY mathematical symbols, variables, equations, and units in LaTeX delimiters. "
+                "Regular English text must stay as plain text — never wrap sentences or words in $ signs.\n\n"
+                "Rules:\n"
+                "- $...$ for inline math: variables, symbols, equations within a sentence.\n"
+                "- $$...$$ (on its own line) only for standalone display equations.\n"
+                "- Never wrap a full sentence or paragraph in $ signs.\n"
+                "- Preserve all line breaks and question structure exactly.\n"
+                "- Return ONLY the formatted text, nothing else.\n\n"
+                "Example input:  The equation pV = 1/3 Nm c_rms^2 applies.\n"
+                "Example output: The equation $pV = \\frac{1}{3} Nm\\, c_{\\text{rms}}^{2}$ applies."
+            )},
+            {"role": "user", "content": text},
+        ],
+    )
+    return resp.choices[0].message.content.strip()
+
+
+def _save_metadata_to_db(question_id: int, **fields: Any) -> None:
+    """Lightweight direct DB write for metadata fields (ismcq etc.) without creating a review entry."""
+    if not DB_AVAILABLE:
+        return
+    with get_session() as session:
+        q_row = session.query(Question).filter(Question.questionid == question_id).one_or_none()
+        if q_row:
+            for col, val in fields.items():
+                setattr(q_row, col, val)
+            session.add(q_row)
+
+
+
+def _split_at_question_mark(text: str):
+    """Split 'stem? A opt B opt C opt D opt' into (stem, options_text).
+    Returns (text, '') if no '?' found."""
+    idx = text.rfind("?")
+    if idx == -1:
+        return text, ""
+    return text[: idx + 1].strip(), text[idx + 1 :].strip()
+
+
+def _parse_options_from_fragment(fragment: str) -> Optional[List[str]]:
+    """Parse 'A opt B opt C opt D opt' (any delimiter) from a text fragment."""
+    if not fragment:
+        return None
+    # Line-based (nicely formatted)
+    lines = [ln.strip() for ln in fragment.splitlines() if ln.strip()]
+    if len(lines) >= 2 and lines[0][0] in "ABCD":
+        return [ln for ln in lines if ln and ln[0] in "ABCD"]
+    # Inline: split on word boundary before A/B/C/D followed by space
+    parts = re.split(r"\s+(?=[A-D]\s)", fragment.strip())
+    opts = [p.strip() for p in parts if p.strip() and p.strip()[0] in "ABCD"]
+    return opts if len(opts) >= 2 else None
+
+
 def _extract_mcq_options(text: str) -> Optional[List[str]]:
-    lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
+    """Extract A/B/C/D options from question text."""
+    if not text:
+        return None
+    # Primary: split at last '?' — options always follow the question
+    _, after_q = _split_at_question_mark(text)
+    if after_q:
+        opts = _parse_options_from_fragment(after_q)
+        if opts:
+            return opts
+    # Fallback: line-based scan (options on their own lines, no '?')
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
     opts = [ln for ln in lines if len(ln) > 2 and ln[0] in {"A", "B", "C", "D"} and ln[1] in {".", ")"}]
     return opts if len(opts) >= 2 else None
+
+
+def _split_mcq_stem(text: str) -> str:
+    """Return only the stem text, stripping A/B/C/D option lines."""
+    if not text:
+        return ""
+    # Primary: split at last '?'
+    stem_part, after_q = _split_at_question_mark(text)
+    if after_q and _parse_options_from_fragment(after_q):
+        return stem_part
+    # Fallback: strip option lines (well-formatted, each on own line)
+    lines = text.splitlines()
+    stem = [
+        ln for ln in lines
+        if not (len(ln.strip()) > 2 and ln.strip()[0] in "ABCD" and ln.strip()[1] in ".)")]
+    return "\n".join(stem).strip()
 
 
 def _derive_status_from_history(hitl_rows: List[Any]) -> str:
@@ -345,7 +463,12 @@ def _load_queue_from_postgres(limit: int = 500) -> ReviewQueue:
             questions = questions.filter(Question.examid == selected_exam_int)
         questions = (
             questions
-            .order_by(Question.examid.asc(), Question.questionnumber.asc(), Question.subquestionnumber.asc(), Question.questionid.asc())
+            .order_by(
+                Question.examid.asc(),
+                Question.questionnumber.asc(),
+                Question.subquestionnumber.asc().nullsfirst(),
+                Question.questionid.asc(),
+            )
             .limit(limit)
             .all()
         )
@@ -417,6 +540,7 @@ def _load_queue_from_postgres(limit: int = 500) -> ReviewQueue:
         text_raw = q.questiontextraw or q.questiontext or ""
         text_latex = q.questiontextlatex
         mcq_options = _extract_mcq_options(text_raw)
+        is_mcq_db = bool(q.ismcq) if getattr(q, "ismcq", None) is not None else None
 
         history_rows = []
         for rr in sorted(q_rows, key=lambda x: x.reviewid, reverse=True):
@@ -451,12 +575,29 @@ def _load_queue_from_postgres(limit: int = 500) -> ReviewQueue:
                 table_refs=table_refs,
                 answer_text_raw=answer_raw,
                 answer_text_latex=answer_latex,
-                is_mcq=bool(mcq_options),
+                is_mcq=is_mcq_db if is_mcq_db is not None else bool(mcq_options),
                 mcq_options=mcq_options,
                 created_at="",
                 review_history=history_rows,
             )
         )
+
+    # Attach root (parent) question text to sub-questions
+    root_text_lookup: Dict[tuple, tuple] = {}
+    for item in ui_questions:
+        if not item.sub_question_number:
+            root_text_lookup[(item.exam_id, item.question_number)] = (
+                item.question_text_raw,
+                item.question_text_latex,
+            )
+    for item in ui_questions:
+        if item.sub_question_number:
+            key = (item.exam_id, item.question_number)
+            if key in root_text_lookup:
+                root_raw, root_latex = root_text_lookup[key]
+                if root_raw != item.question_text_raw:
+                    item.root_question_text_raw = root_raw
+                    item.root_question_text_latex = root_latex
 
     counts = {"pending": 0, "approved": 0, "rejected": 0, "escalated": 0}
     for item in ui_questions:
@@ -492,6 +633,8 @@ def _persist_action_to_db(
     question: ReviewQuestion,
     entry: Dict[str, Any],
     edited_text: Optional[str],
+    latex_text: Optional[str] = None,
+    is_mcq: Optional[bool] = None,
 ) -> None:
     if not DB_AVAILABLE:
         return
@@ -516,40 +659,49 @@ def _persist_action_to_db(
             else:
                 q_row.questiontextraw = edited_text
                 q_row.questiontext = edited_text
-                q_row.questiontextlatex = None
+                q_row.questiontextlatex = latex_text  # None clears it; a string sets it
+                if is_mcq is not None:
+                    q_row.ismcq = is_mcq
                 session.add(q_row)
 
         target = st.session_state.get("pending_delete_target")
-        if action == "delete" and target:
-            t_type = target.get("type")
-            t_index = int(target.get("index", -1))
-            if t_type == "image":
-                img = (
-                    session.query(QuestionImage)
-                    .filter(QuestionImage.questionid == question.id)
-                    .order_by(QuestionImage.imageid.asc())
-                    .offset(t_index)
-                    .limit(1)
-                    .one_or_none()
-                )
-                if img is None:
-                    raise ValueError("Image row not found for unlink")
-                session.delete(img)
-            if t_type == "table":
-                tbl = (
-                    session.query(QuestionTable)
-                    .filter(QuestionTable.questionid == question.id)
-                    .order_by(QuestionTable.tableid.asc())
-                    .offset(t_index)
-                    .limit(1)
-                    .one_or_none()
-                )
-                if tbl is None:
-                    raise ValueError("Table row not found for unlink")
-                rows = session.query(TableRow).filter(TableRow.tableid == tbl.tableid).all()
-                for row in rows:
-                    session.delete(row)
-                session.delete(tbl)
+        if action == "delete":
+            if target:
+                t_type = target.get("type")
+                t_index = int(target.get("index", -1))
+                if t_type == "image":
+                    img = (
+                        session.query(QuestionImage)
+                        .filter(QuestionImage.questionid == question.id)
+                        .order_by(QuestionImage.imageid.asc())
+                        .offset(t_index)
+                        .limit(1)
+                        .one_or_none()
+                    )
+                    if img is None:
+                        raise ValueError("Image row not found for unlink")
+                    session.delete(img)
+                if t_type == "table":
+                    tbl = (
+                        session.query(QuestionTable)
+                        .filter(QuestionTable.questionid == question.id)
+                        .order_by(QuestionTable.tableid.asc())
+                        .offset(t_index)
+                        .limit(1)
+                        .one_or_none()
+                    )
+                    if tbl is None:
+                        raise ValueError("Table row not found for unlink")
+                    rows = session.query(TableRow).filter(TableRow.tableid == tbl.tableid).all()
+                    for row in rows:
+                        session.delete(row)
+                    session.delete(tbl)
+            else:
+                # Remove HITLReview rows first (FK constraint prevents deleting question while reviews reference it)
+                session.query(HITLReview).filter(HITLReview.questionid == question.id).delete(synchronize_session=False)
+                # Hard delete the question (cascades to answers, images, tables via ORM relationships)
+                session.delete(q_row)
+                return
 
         status_map = {
             "approve": "resolved",
@@ -606,20 +758,42 @@ def _restore_snapshot_to_db(snapshot: Dict[str, Any]) -> None:
             session.add(q_row.answers[0])
 
 
-def render_latex(text: str) -> None:
+_BARE_MATH_RE = re.compile(
+    r"[A-Za-z0-9_]*"
+    r"(?:\s*[-=+*/≈≤≥<>]?\s*)?"
+    r"(?:\\[a-zA-Z,;! ]+(?:\{[^}]*\})*(?:\^(?:\{[^}]*\}|[A-Za-z0-9]))?(?:_(?:\{[^}]*\}|[A-Za-z0-9]))?[\s]*)+"
+    r"[A-Za-z0-9_]*"
+)
+
+
+def _ensure_math_delimiters(text: str) -> str:
+    """Wrap bare LaTeX math commands (no $ present) in $...$ delimiters."""
+    if "$" in text:
+        return text
+    return _BARE_MATH_RE.sub(lambda m: f"${m.group(0).strip()}$", text)
+
+
+def render_latex(text: str, force_latex: bool = False) -> None:
     if not text:
         st.caption("No content.")
         return
 
     has_dollar_math = "$" in text
-    has_latex_commands = any(token in text for token in [r"\frac", r"\sqrt", r"\text", r"\alpha", r"\beta", r"\Delta"])
+    has_latex_commands = any(token in text for token in [r"\frac", r"\sqrt", r"\text", r"\alpha", r"\beta", r"\Delta", r"\circ", r"\times", r"\cdot", r"\int", r"\sum"])
     if not has_dollar_math and not has_latex_commands:
         st.markdown(text)
         return
 
-    normalized = text
     if has_latex_commands and not has_dollar_math:
-        normalized = f"${text}$"
+        if force_latex:
+            # This is intended LaTeX (from questiontextlatex) — try to add delimiters
+            text = _ensure_math_delimiters(text)
+        else:
+            st.caption("⚠️ Raw LaTeX detected — use **Edit → Auto-format LaTeX** to render equations properly.")
+            st.code(text, language="text")
+            return
+
+    normalized = text
 
     line_count = max(1, len(text.splitlines()))
     height = max(220, min(900, 120 + (line_count * 28) + (len(text) // 5)))
@@ -712,6 +886,8 @@ def execute_action(
     reason_code: str,
     comment: str,
     edited_text: Optional[str] = None,
+    latex_text: Optional[str] = None,
+    is_mcq: Optional[bool] = None,
 ) -> None:
     entry = {
         "reviewer": reviewer,
@@ -746,7 +922,10 @@ def execute_action(
             candidate["answer_text_latex"] = None
         else:
             candidate["question_text_raw"] = edited_text
-            candidate["question_text_latex"] = None
+            candidate["question_text_latex"] = latex_text
+            candidate["mcq_options"] = _extract_mcq_options(edited_text)
+        if is_mcq is not None:
+            candidate["is_mcq"] = is_mcq
 
     target = st.session_state.get("pending_delete_target")
     if action == "delete" and target:
@@ -763,6 +942,8 @@ def execute_action(
             question=question,
             entry=entry,
             edited_text=edited_text,
+            latex_text=latex_text,
+            is_mcq=is_mcq,
         )
 
         for k, v in candidate.items():
@@ -790,9 +971,9 @@ def execute_action(
         st.session_state.pending_action = None
         st.session_state.pending_delete_target = None
         st.session_state.edit_mode = False
-        st.session_state.edited_question = ""
-        st.session_state.edited_answer = ""
-        st.session_state.confirm_comment = ""
+        st.session_state.pop("edited_question", None)
+        st.session_state.pop("edited_answer", None)
+        st.session_state.pop("_confirm_comment_input", None)
     except Exception as e:
         st.session_state.last_action_result = {
             "success": False,
@@ -846,14 +1027,14 @@ def render_top_bar(question: ReviewQuestion) -> None:
         f"⏳ {st.session_state.queue.pending}  ✓ {st.session_state.queue.approved}  ✗ {st.session_state.queue.rejected}"
     )
     cols[4].selectbox(
-        label="",
+        label="Exam filter",
         options=st.session_state.exam_id_options,
         format_func=lambda x: "All Exams" if x == "all" else f"Exam {x}",
         key="selected_exam_id",
         label_visibility="collapsed",
     )
     cols[5].selectbox(
-        label="",
+        label="Status filter",
         options=["all", "pending", "needs_followup"],
         format_func=lambda x: {"all": "All", "pending": "Pending", "needs_followup": "Needs followup"}[x],
         key="filter_status",
@@ -887,12 +1068,14 @@ def render_navigation() -> None:
         st.session_state.pending_action = None
         st.session_state.last_action_result = None
         st.session_state.pending_delete_target = None
+        st.rerun()
     if nav_cols[2].button("Next →", use_container_width=True):
         total = max(1, len(st.session_state.queue.questions))
         st.session_state.current_index = min(total - 1, st.session_state.current_index + 1)
         st.session_state.pending_action = None
         st.session_state.last_action_result = None
         st.session_state.pending_delete_target = None
+        st.rerun()
 
     feedback_placeholder = st.empty()
     result = st.session_state.last_action_result
@@ -917,38 +1100,134 @@ def render_navigation() -> None:
 
 def render_question_tab(question: ReviewQuestion) -> None:
     st.session_state.active_tab = "question"
+    q_label = f"Q{question.question_number}{question.sub_question_number}"
+    st.markdown(f"### {q_label}")
+    if question.root_question_text_raw or question.root_question_text_latex:
+        st.caption(f"Q{question.question_number} stem:")
+        render_latex(question.root_question_text_latex or question.root_question_text_raw, force_latex=bool(question.root_question_text_latex))
+        st.divider()
     if not st.session_state.edit_mode:
-        if question.question_text_latex:
-            render_latex(question.question_text_latex)
-        else:
-            st.code(question.question_text_raw, language="text")
-
         if question.is_mcq and question.mcq_options:
-            st.radio("Options", options=question.mcq_options, disabled=True, index=0)
+            stem_raw = _split_mcq_stem(question.question_text_raw)
+            if question.question_text_latex:
+                stem_latex = _split_mcq_stem(question.question_text_latex)
+                render_latex(stem_latex or question.question_text_latex, force_latex=True)
+            elif stem_raw:
+                render_latex(stem_raw)
+            else:
+                st.warning("No question text available.")
+            st.markdown("**Options:**")
+            for opt in question.mcq_options:
+                st.markdown(f"- {opt}")
+        elif question.question_text_latex:
+            render_latex(question.question_text_latex, force_latex=True)
+        elif question.question_text_raw:
+            render_latex(question.question_text_raw)
+        else:
+            st.warning("No question text available.")
 
-        if st.button("✏️ Edit Question", type="secondary"):
+        b1, b2 = st.columns([3, 1])
+        if b1.button("✏️ Edit Question", type="secondary"):
             st.session_state.edit_mode = True
             st.session_state.edited_question = question.question_text_raw
+            st.session_state.edited_latex = question.question_text_latex or ""
+            st.session_state.latex_suggestion = None
+        is_mcq_current = question.is_mcq
+        new_mcq = b2.checkbox("MCQ", value=is_mcq_current, key=f"mcq_toggle_{question.id}")
+        if new_mcq != is_mcq_current:
+            try:
+                _save_metadata_to_db(question.id, ismcq=new_mcq)
+                question.is_mcq = new_mcq
+                st.rerun()
+            except Exception as e:
+                st.error(f"Could not save: {e}")
     else:
-        st.info("Editing — changes shown as diff before save")
+        st.info("Editing — modify text and/or LaTeX, then save.")
         c1, c2 = st.columns([1, 1])
-        c1.text_area("Original (read-only)", value=question.question_text_raw, height=200, disabled=True, key=f"orig_q_{question.id}")
-        c2.text_area("Your edit", value=st.session_state.edited_question, height=200, key="edited_question")
-        with st.expander("Diff preview", expanded=True):
+        c1.text_area(
+            "Raw text", value=st.session_state.edited_question,
+            height=200, key="edited_question",
+        )
+        # Seed LaTeX field from auto-format suggestion if present
+        latex_init = st.session_state.latex_suggestion or st.session_state.edited_latex
+        c2.text_area(
+            "LaTeX override", value=latex_init,
+            height=200, key="edited_latex",
+            placeholder="Leave blank to clear LaTeX. Use $...$ for inline math.",
+        )
+        if c2.button("🤖 Auto-format LaTeX", type="secondary"):
+            with st.spinner("Formatting with AI..."):
+                try:
+                    st.session_state.latex_suggestion = _autoformat_latex(
+                        st.session_state.edited_question or question.question_text_raw
+                    )
+                    st.rerun()
+                except Exception as e:
+                    st.error(f"Auto-format failed: {e}")
+
+        latex_preview = st.session_state.get("edited_latex") or st.session_state.get("latex_suggestion")
+        if latex_preview:
+            with st.expander("LaTeX preview", expanded=True):
+                preview_text = _split_mcq_stem(latex_preview) if st.session_state.get(f"edit_mcq_{question.id}") else latex_preview
+                render_latex(preview_text or latex_preview, force_latex=True)
+
+        with st.expander("Raw text diff"):
             render_diff(question.question_text_raw, st.session_state.edited_question)
+
+        st.divider()
+        st.caption("MCQ options")
+        is_mcq_edit = st.checkbox("Mark as MCQ", value=question.is_mcq, key=f"edit_mcq_{question.id}")
+        if is_mcq_edit:
+            existing = question.mcq_options or []
+            while len(existing) < 4:
+                existing.append("")
+            # Strip any leading "A. " / "A) " / "A " prefix — inputs show values only
+            def _strip_opt(s: str) -> str:
+                s = s.strip()
+                return s[2:].strip() if len(s) > 2 and s[0] in "ABCD" and s[1] in ".) " else s
+            mc1, mc2 = st.columns(2)
+            mc1.text_input("A", value=_strip_opt(existing[0]), key="mcq_opt_a")
+            mc1.text_input("B", value=_strip_opt(existing[1]), key="mcq_opt_b")
+            mc2.text_input("C", value=_strip_opt(existing[2]), key="mcq_opt_c")
+            mc2.text_input("D", value=_strip_opt(existing[3]), key="mcq_opt_d")
+
         b1, b2 = st.columns([1, 1])
         if b1.button("Cancel", type="secondary", use_container_width=True):
             st.session_state.edit_mode = False
-            st.session_state.edited_question = ""
+            st.session_state.pop("edited_question", None)
+            st.session_state.pop("edited_latex", None)
+            st.session_state.latex_suggestion = None
+            st.rerun()
         if b2.button("Save Edit", type="primary", use_container_width=True):
+            raw_edit = st.session_state.edited_question
+            latex_edit = st.session_state.get("edited_latex") or None
+
+            if is_mcq_edit:
+                stem = _split_mcq_stem(raw_edit)
+                opts = [
+                    st.session_state.get("mcq_opt_a", ""),
+                    st.session_state.get("mcq_opt_b", ""),
+                    st.session_state.get("mcq_opt_c", ""),
+                    st.session_state.get("mcq_opt_d", ""),
+                ]
+                filled = [(i, o) for i, o in enumerate(opts) if o.strip()]
+                if filled:
+                    labels = "ABCD"
+                    options_text = "\n".join(f"{labels[i]}. {o}" for i, o in filled)
+                    raw_edit = f"{stem}\n{options_text}".strip() if stem else options_text
+
             execute_action(
                 action="edit",
                 question=question,
                 reviewer=st.session_state.reviewer_name,
                 reason_code="formatting_error",
                 comment="Question text edited.",
-                edited_text=st.session_state.edited_question,
+                edited_text=raw_edit,
+                latex_text=latex_edit,
+                is_mcq=is_mcq_edit,
             )
+            st.session_state.pop("edited_latex", None)
+            st.session_state.latex_suggestion = None
 
 
 def render_answer_tab(question: ReviewQuestion) -> None:
@@ -963,7 +1242,7 @@ def render_answer_tab(question: ReviewQuestion) -> None:
             a1, a2 = st.columns([1, 1])
             with a1:
                 if question.answer_text_latex:
-                    render_latex(question.answer_text_latex)
+                    render_latex(question.answer_text_latex, force_latex=True)
             with a2:
                 if question.answer_text_raw:
                     st.code(question.answer_text_raw, language="text")
@@ -986,7 +1265,7 @@ def render_answer_tab(question: ReviewQuestion) -> None:
         b1, b2 = st.columns([1, 1])
         if b1.button("Cancel", type="secondary", use_container_width=True, key=f"cancel_a_{question.id}"):
             st.session_state.edit_mode = False
-            st.session_state.edited_answer = ""
+            st.session_state.pop("edited_answer", None)
         if b2.button("Save Edit", type="primary", use_container_width=True, key=f"save_a_{question.id}"):
             execute_action(
                 action="edit",
@@ -1019,7 +1298,7 @@ def render_media_tab(question: ReviewQuestion) -> None:
                 if st.button("Unlink", key=f"unlink_img_{i}"):
                     st.session_state.pending_action = "delete"
                     st.session_state.pending_delete_target = {"type": "image", "index": i}
-                    st.session_state.confirm_comment = f"Unlink image ref {i}"
+                    st.session_state["_confirm_comment_input"] = f"Unlink image ref {i}"
 
     tables_open = len(question.table_refs) > 0
     with st.expander(f"Tables ({len(question.table_refs)})", expanded=tables_open):
@@ -1039,7 +1318,7 @@ def render_media_tab(question: ReviewQuestion) -> None:
             if st.button("Unlink", key=f"unlink_tbl_{i}"):
                 st.session_state.pending_action = "delete"
                 st.session_state.pending_delete_target = {"type": "table", "index": i}
-                st.session_state.confirm_comment = f"Unlink table ref {i}"
+                st.session_state["_confirm_comment_input"] = f"Unlink table ref {i}"
 
 
 def render_history_tab(question: ReviewQuestion) -> None:
@@ -1071,12 +1350,16 @@ def render_action_panel(question: ReviewQuestion) -> None:
                 reason_code="",
                 comment="Approved.",
             )
+            st.rerun()
         if cols[1].button("✗ Reject", type="secondary", use_container_width=True):
             st.session_state.pending_action = "reject"
+            st.rerun()
         if cols[2].button("↑ Escalate", type="secondary", use_container_width=True):
             st.session_state.pending_action = "escalate"
+            st.rerun()
         if cols[3].button("🗑 Delete", type="secondary", use_container_width=True):
             st.session_state.pending_action = "delete"
+            st.rerun()
     else:
         st.markdown('<div class="confirm-panel">', unsafe_allow_html=True)
         st.warning(f"You are about to {str(st.session_state.pending_action).upper()} this question.")
@@ -1084,10 +1367,13 @@ def render_action_panel(question: ReviewQuestion) -> None:
             st.selectbox("Reason", options=REASON_CODES, key="reason_code")
         st.text_area(
             "Comment (required)",
-            key="confirm_comment",
+            key="_confirm_comment_input",
             placeholder="Describe what is wrong or what needs follow-up...",
             height=80,
         )
+        comment_empty = not str(st.session_state.get("_confirm_comment_input", "")).strip()
+        if comment_empty:
+            st.caption("Type a comment above to enable the confirm button.")
         c1, c2 = st.columns([1, 1])
         if c1.button("Cancel", type="secondary", use_container_width=True):
             st.session_state.pending_action = None
@@ -1097,15 +1383,16 @@ def render_action_panel(question: ReviewQuestion) -> None:
             f"Confirm {str(st.session_state.pending_action).title()}",
             type="primary",
             use_container_width=True,
-            disabled=(not str(st.session_state.confirm_comment).strip()),
+            disabled=comment_empty,
         ):
             execute_action(
                 action=st.session_state.pending_action,
                 question=question,
                 reviewer=st.session_state.reviewer_name,
                 reason_code=st.session_state.reason_code,
-                comment=st.session_state.confirm_comment,
+                comment=st.session_state.get("_confirm_comment_input", ""),
             )
+            st.rerun()
         st.markdown("</div>", unsafe_allow_html=True)
 
 
@@ -1115,6 +1402,18 @@ def main() -> None:
 
     if not st.session_state.reviewer_name:
         render_login_screen()
+        return
+
+    st.radio(
+        "Workspace",
+        ["Operations Dashboard", "Review Queue"],
+        horizontal=True,
+        key="workspace_view",
+        label_visibility="collapsed",
+    )
+
+    if st.session_state.workspace_view == "Operations Dashboard":
+        render_operations_dashboard()
         return
 
     try:
