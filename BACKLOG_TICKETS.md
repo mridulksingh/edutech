@@ -94,7 +94,7 @@ Define the exact ingestion target for AQA and Edexcel before large batch work st
 ## Ticket 2 - Build Board Coverage Manifest
 **Priority:** P0  
 **Owners:** Ingestion Platform + Product/Assessment Domain  
-**Status:** Not started
+**Status:** In progress
 
 ### Objective
 Create a coverage manifest that tracks expected, discovered, downloaded, ingested, reviewed, and approved content.
@@ -104,6 +104,11 @@ Create a coverage manifest that tracks expected, discovered, downloaded, ingeste
 - Edexcel coverage still to be added
 - QP and MS coverage
 - Per-board, per-subject, per-level, per-year status
+
+### Work already done
+- MVP coverage manifest builder added for AQA + Edexcel A-Level Mathematics, Physics, and Economics, 2017-2024.
+- `coverage_manifest.json` records expected, discovered, downloaded, ingested, reviewed, and approved status fields.
+- PM dashboard Coverage tab surfaces manifest readiness and gaps.
 
 ### Tasks
 - Define manifest schema.
@@ -538,6 +543,7 @@ Make project progress visible around the new objective.
 
 ### Work already done
 - PM dashboard has Control Room, Sprint, Backlog, Papers, Tests, and Docs tabs.
+- Coverage tab now reads `coverage_manifest.json`.
 
 ### Tasks
 - Add coverage manifest summary.

@@ -1,0 +1,3729 @@
+{
+  "coverage_gaps": [
+    {
+      "board": "AQA",
+      "doc_type": "QP",
+      "issue": "download_not_found",
+      "level": "A-Level",
+      "paper": "1",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "AQA",
+      "doc_type": "MS",
+      "issue": "download_not_found",
+      "level": "A-Level",
+      "paper": "1",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "AQA",
+      "doc_type": "QP",
+      "issue": "download_not_found",
+      "level": "A-Level",
+      "paper": "2",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "AQA",
+      "doc_type": "MS",
+      "issue": "download_not_found",
+      "level": "A-Level",
+      "paper": "2",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "AQA",
+      "doc_type": "QP",
+      "issue": "ingestion_failed",
+      "level": "A-Level",
+      "paper": "2",
+      "subject": "Physics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Mathematics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "missing_edexcel_alevel_catalog",
+      "level": "A-Level",
+      "paper": "TBD",
+      "subject": "Economics",
+      "year": 2024
+    }
+  ],
+  "entries": [
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2017|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2017|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2017|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2018|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2018|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2018|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2019|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2019|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2019|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2021|1|7136/1",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2021|2|7136/2",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2021|3|7136/3",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2022|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2022|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2022|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2023|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2023|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2023|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2024|1|7136/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/1",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2024|2|7136/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/2",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Economics|A-Level|2024|3|7136/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7136/3",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2017|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2017|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2017|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2018|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2018|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2018|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2019|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2019|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2019|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2021|1|7357/1",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2021|2|7357/2",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2021|3|7357/3",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2022|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2022|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2022|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2023|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2023|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2023|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2024|1|7357/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/1",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2024|2|7357/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/2",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Mathematics|A-Level|2024|3|7357/3",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7357/3",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2017|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2017|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "",
+      "readiness": "not_started",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2018|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-QP-JUN18.PDF",
+      "readiness": "ingested",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "failed",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2018|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-QP-JUN18.PDF",
+      "readiness": "failed",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2019|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-QP-JUN19.PDF",
+      "readiness": "ingested",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2019|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-QP-JUN19.PDF",
+      "readiness": "ingested",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2021|1|7408/1",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-QP-NOV21.PDF",
+      "readiness": "in_progress",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2021|2|7408/2",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-QP-NOV21.PDF",
+      "readiness": "in_progress",
+      "session": "november",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "skipped",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2022|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-QP-JUN22.PDF",
+      "readiness": "in_progress",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2022|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-QP-JUN22.PDF",
+      "readiness": "in_progress",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2023|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-QP-JUN23.PDF",
+      "readiness": "in_progress",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "done",
+          "expected": true,
+          "extracted": "done",
+          "ingested": "done",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2023|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-QP-JUN23.PDF",
+      "readiness": "in_progress",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_found",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_found",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2024|1|7408/1",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74081-QP-JUN24.PDF",
+      "readiness": "not_found",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/1",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "AQA",
+      "catalog_source": "catalog.json:AQA.subjects",
+      "catalog_status": "ready",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_found",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "not_found",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "AQA|Physics|A-Level|2024|2|7408/2",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74082-QP-JUN24.PDF",
+      "readiness": "not_found",
+      "session": "june",
+      "source": "catalog.json:AQA.subjects",
+      "spec_code": "7408/2",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2017|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2018|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2019|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2020|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2021|TBD|unspecified",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2022|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2023|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [
+        "missing_edexcel_alevel_catalog"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "missing",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2024|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2017|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2018|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2019|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2020|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2021|TBD|unspecified",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2022|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2023|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2024|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2017|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2018|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2019|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2020|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2021|TBD|unspecified",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2022|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2023|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [
+        "edexcel_mark_scheme_mapping_missing",
+        "edexcel_paper_codes_missing"
+      ],
+      "board": "Edexcel",
+      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_status": "partial",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "discovered": true,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2024|TBD|unspecified",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "TBD",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.aggregator_urls",
+      "spec_code": "",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2024
+    }
+  ],
+  "generated_at_utc": "2026-04-26T14:59:42Z",
+  "scope": {
+    "boards": [
+      "AQA",
+      "Edexcel"
+    ],
+    "doc_types": [
+      "QP",
+      "MS"
+    ],
+    "levels": [
+      "A-Level"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Economics"
+    ],
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "sources": {
+    "approval_status": "not_connected",
+    "catalog": "catalog.json",
+    "pipeline_state": "pipeline_state.json",
+    "review_status": "not_connected"
+  },
+  "summary": {
+    "by_board": {
+      "AQA": {
+        "failed": 1,
+        "in_progress": 6,
+        "ingested": 3,
+        "not_found": 2,
+        "not_started": 44
+      },
+      "Edexcel": {
+        "blocked": 24
+      }
+    },
+    "by_board_subject_level": [
+      {
+        "board": "AQA",
+        "level": "A-Level",
+        "not_started": 21,
+        "subject": "Economics"
+      },
+      {
+        "board": "AQA",
+        "level": "A-Level",
+        "not_started": 21,
+        "subject": "Mathematics"
+      },
+      {
+        "board": "AQA",
+        "failed": 1,
+        "in_progress": 6,
+        "ingested": 3,
+        "level": "A-Level",
+        "not_found": 2,
+        "not_started": 2,
+        "subject": "Physics"
+      },
+      {
+        "blocked": 8,
+        "board": "Edexcel",
+        "level": "A-Level",
+        "subject": "Economics"
+      },
+      {
+        "blocked": 8,
+        "board": "Edexcel",
+        "level": "A-Level",
+        "subject": "Mathematics"
+      },
+      {
+        "blocked": 8,
+        "board": "Edexcel",
+        "level": "A-Level",
+        "subject": "Physics"
+      }
+    ],
+    "catalog_status": {
+      "missing": 8,
+      "partial": 16,
+      "ready": 56
+    },
+    "coverage_gap_count": 53,
+    "documents": {
+      "ms": {
+        "discovered": 56,
+        "downloaded_blocked": 24,
+        "downloaded_done": 8,
+        "downloaded_not_found": 2,
+        "downloaded_not_started": 46,
+        "expected": 80,
+        "ingested_blocked": 24,
+        "ingested_done": 4,
+        "ingested_not_started": 52
+      },
+      "qp": {
+        "discovered": 72,
+        "downloaded_blocked": 24,
+        "downloaded_done": 10,
+        "downloaded_not_found": 2,
+        "downloaded_not_started": 44,
+        "expected": 80,
+        "ingested_blocked": 24,
+        "ingested_done": 8,
+        "ingested_failed": 1,
+        "ingested_not_started": 46,
+        "ingested_skipped": 1
+      }
+    },
+    "entries": 80,
+    "readiness": {
+      "blocked": 24,
+      "failed": 1,
+      "in_progress": 6,
+      "ingested": 3,
+      "not_found": 2,
+      "not_started": 44
+    },
+    "totals": {
+      "ms_discovered": 56,
+      "ms_expected": 80,
+      "ms_ingested": 4,
+      "paper_rows": 80,
+      "qp_discovered": 72,
+      "qp_expected": 80,
+      "qp_ingested": 8
+    }
+  },
+  "version": "1"
+}

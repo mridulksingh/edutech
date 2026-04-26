@@ -13,11 +13,15 @@ from typing import Any, Dict, Iterable, List
 import pandas as pd
 import streamlit as st
 
+from src.pipeline.coverage_manifest import build_manifest
+
 
 ROOT = Path(__file__).resolve().parents[2]
 OUTPUTS_DIR = ROOT / "outputs"
 
 PIPELINE_STATE = ROOT / "pipeline_state.json"
+PIPELINE_SCHEDULER_STATE = ROOT / "pipeline_scheduler_state.json"
+COVERAGE_MANIFEST = ROOT / "coverage_manifest.json"
 MANUAL_QUEUE = OUTPUTS_DIR / "manual_queue.json"
 BACKLOG_MD = ROOT / "BACKLOG_TICKETS.md"
 BACKLOG_STATE = OUTPUTS_DIR / "backlog_state.json"
@@ -81,6 +85,20 @@ def write_json(path: Path, payload: Any) -> None:
 
 def load_pipeline_state() -> Dict[str, Any]:
     return read_json(PIPELINE_STATE, {"papers": {}})
+
+
+def load_coverage_manifest() -> Dict[str, Any]:
+    manifest = read_json(COVERAGE_MANIFEST, {})
+    if manifest.get("entries"):
+        return manifest
+    try:
+        return build_manifest(
+            catalog_path=ROOT / "catalog.json",
+            pipeline_state_path=PIPELINE_STATE,
+            scheduler_state_path=PIPELINE_SCHEDULER_STATE,
+        )
+    except Exception as exc:
+        return {"entries": [], "summary": {}, "error": repr(exc)}
 
 
 def read_manual_queue() -> List[Dict[str, Any]]:
@@ -330,6 +348,33 @@ def pipeline_dataframe() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def coverage_dataframe(manifest: Dict[str, Any]) -> pd.DataFrame:
+    rows: List[Dict[str, Any]] = []
+    for entry in manifest.get("entries", []):
+        docs = entry.get("documents", {})
+        row = {
+            "board": entry.get("board"),
+            "subject": entry.get("subject"),
+            "level": entry.get("level"),
+            "year": entry.get("year"),
+            "month": entry.get("month"),
+            "paper": entry.get("paper"),
+            "tier": entry.get("tier"),
+            "spec_code": entry.get("spec_code"),
+            "source": entry.get("source"),
+        }
+        for doc_type in ("qp", "ms"):
+            doc = docs.get(doc_type, {})
+            row[f"{doc_type}_expected"] = doc.get("expected")
+            row[f"{doc_type}_discovered"] = doc.get("discovered")
+            row[f"{doc_type}_downloaded"] = doc.get("downloaded")
+            row[f"{doc_type}_ingested"] = doc.get("ingested")
+            row[f"{doc_type}_reviewed"] = doc.get("reviewed")
+            row[f"{doc_type}_approved"] = doc.get("approved")
+        rows.append(row)
+    return pd.DataFrame(rows)
+
+
 def status_badge(status: str) -> str:
     labels = {
         "Not started": "Queued",
@@ -342,24 +387,38 @@ def status_badge(status: str) -> str:
     return labels.get(status, status)
 
 
-def render_metric_row(tickets: List[Ticket], papers_df: pd.DataFrame, manual_queue: List[Dict[str, Any]]) -> None:
+def render_metric_row(
+    tickets: List[Ticket],
+    papers_df: pd.DataFrame,
+    manual_queue: List[Dict[str, Any]],
+    coverage_manifest: Dict[str, Any],
+) -> None:
     active_tickets = sum(1 for ticket in tickets if ticket.status in ACTIVE_STATUSES)
     validated = sum(1 for ticket in tickets if ticket.status == "Validated" or ticket.validated)
     p0_open = sum(1 for ticket in tickets if ticket.priority == "P0" and ticket.status not in DONE_STATUSES)
     papers_done = int((papers_df["overall"] == "done").sum()) if not papers_df.empty else 0
     papers_total = len(papers_df)
+    coverage_totals = coverage_manifest.get("summary", {}).get("totals", {})
+    qp_ingested = coverage_totals.get("qp_ingested", 0)
+    qp_expected = coverage_totals.get("qp_expected", 0)
 
-    cols = st.columns(5)
+    cols = st.columns(6)
     cols[0].metric("Active Tickets", active_tickets)
     cols[1].metric("P0 Open", p0_open)
     cols[2].metric("Validated", validated)
     cols[3].metric("Papers Done", f"{papers_done}/{papers_total}")
     cols[4].metric("Manual Queue", len(manual_queue))
+    cols[5].metric("Coverage QP Ingested", f"{qp_ingested}/{qp_expected}")
 
 
-def render_control_room(tickets: List[Ticket], papers_df: pd.DataFrame, sprint: Dict[str, Any]) -> None:
+def render_control_room(
+    tickets: List[Ticket],
+    papers_df: pd.DataFrame,
+    sprint: Dict[str, Any],
+    coverage_manifest: Dict[str, Any],
+) -> None:
     manual_queue = read_manual_queue()
-    render_metric_row(tickets, papers_df, manual_queue)
+    render_metric_row(tickets, papers_df, manual_queue, coverage_manifest)
 
     left, right = st.columns([1.2, 1])
     with left:
@@ -620,6 +679,91 @@ def render_papers(papers_df: pd.DataFrame) -> None:
         st.info("Manual queue is empty.")
 
 
+def render_coverage(manifest: Dict[str, Any]) -> None:
+    st.subheader("Coverage Manifest")
+    if manifest.get("error"):
+        st.error(f"Coverage manifest unavailable: {manifest['error']}")
+        return
+
+    summary = manifest.get("summary", {})
+    totals = summary.get("totals", {})
+    generated_at = manifest.get("generated_at_utc", "")
+    if generated_at:
+        st.caption(f"Generated {generated_at}")
+
+    cols = st.columns(6)
+    cols[0].metric("Paper Rows", totals.get("paper_rows", 0))
+    cols[1].metric("QP Expected", totals.get("qp_expected", 0))
+    cols[2].metric("QP Ingested", totals.get("qp_ingested", 0))
+    cols[3].metric("MS Expected", totals.get("ms_expected", 0))
+    cols[4].metric("MS Ingested", totals.get("ms_ingested", 0))
+    cols[5].metric("Scope Gaps", summary.get("coverage_gap_count", 0))
+
+    by_scope = pd.DataFrame(summary.get("by_board_subject_level", []))
+    if not by_scope.empty:
+        st.dataframe(by_scope, hide_index=True, use_container_width=True)
+
+    df = coverage_dataframe(manifest)
+    if df.empty:
+        st.info("No coverage manifest entries are available.")
+        return
+
+    filters = st.columns([1, 1, 1, 1])
+    board = filters[0].multiselect("Board", sorted(df["board"].dropna().unique().tolist()))
+    subject = filters[1].multiselect("Subject", sorted(df["subject"].dropna().unique().tolist()))
+    only_missing = filters[2].checkbox("Missing or failed", value=False)
+    search = filters[3].text_input("Search coverage")
+
+    filtered = df.copy()
+    if board:
+        filtered = filtered[filtered["board"].isin(board)]
+    if subject:
+        filtered = filtered[filtered["subject"].isin(subject)]
+    if only_missing:
+        filtered = filtered[
+            (filtered["qp_discovered"] != True)
+            | (filtered["ms_discovered"] != True)
+            | (filtered["qp_downloaded"].isin(["failed", "not_found"]))
+            | (filtered["ms_downloaded"].isin(["failed", "not_found"]))
+            | (filtered["qp_ingested"].isin(["failed", "not_started"]))
+            | (filtered["ms_ingested"].isin(["failed", "not_started"]))
+        ]
+    if search:
+        haystack = filtered.fillna("").astype(str).agg(" ".join, axis=1)
+        filtered = filtered[haystack.str.contains(search, case=False, regex=False)]
+
+    display_cols = [
+        "board",
+        "subject",
+        "level",
+        "year",
+        "paper",
+        "source",
+        "qp_expected",
+        "qp_discovered",
+        "qp_downloaded",
+        "qp_ingested",
+        "qp_reviewed",
+        "qp_approved",
+        "ms_expected",
+        "ms_discovered",
+        "ms_downloaded",
+        "ms_ingested",
+        "ms_reviewed",
+        "ms_approved",
+    ]
+    st.dataframe(
+        filtered[display_cols].sort_values(["board", "subject", "year", "paper"], na_position="last"),
+        hide_index=True,
+        use_container_width=True,
+    )
+
+    gaps = manifest.get("coverage_gaps", [])
+    if gaps:
+        with st.expander("Scope Gaps"):
+            st.dataframe(pd.DataFrame(gaps), hide_index=True, use_container_width=True)
+
+
 def format_paper_option(df: pd.DataFrame, url: str) -> str:
     matches = df[df["url"] == url]
     if matches.empty:
@@ -684,7 +828,9 @@ def render_docs() -> None:
         ("Roadmap", ROOT / "ROADMAP.md"),
         ("Project Plan", ROOT / "PROJECT_PLAN.md"),
         ("MVP Release Plan", ROOT / "MVP_RELEASE_PLAN.md"),
+        ("Coverage Manifest", COVERAGE_MANIFEST),
         ("Backlog Tickets", BACKLOG_MD),
+        ("In-Progress Triage", ROOT / "docs" / "in_progress_ticket_triage.md"),
         ("Sprint 2 Plan", ROOT / "SPRINT_2_EXECUTION_PLAN.md"),
         ("Team Context", ROOT / "TEAM_CONTEXT.md"),
         ("Test Strategy", ROOT / "TEST_STRATEGY.md"),
@@ -704,19 +850,22 @@ def main() -> None:
     tickets = load_ticket_state()
     sprint = load_sprint_state()
     papers_df = pipeline_dataframe()
+    coverage_manifest = load_coverage_manifest()
 
-    tab_control, tab_sprint, tab_backlog, tab_papers, tab_tests, tab_docs = st.tabs(
-        ["Control Room", "Sprint", "Backlog", "Papers", "Tests", "Docs"]
+    tab_control, tab_sprint, tab_backlog, tab_papers, tab_coverage, tab_tests, tab_docs = st.tabs(
+        ["Control Room", "Sprint", "Backlog", "Papers", "Coverage", "Tests", "Docs"]
     )
 
     with tab_control:
-        render_control_room(tickets, papers_df, sprint)
+        render_control_room(tickets, papers_df, sprint, coverage_manifest)
     with tab_sprint:
         render_sprint_editor(tickets, sprint)
     with tab_backlog:
         render_backlog(tickets)
     with tab_papers:
         render_papers(papers_df)
+    with tab_coverage:
+        render_coverage(coverage_manifest)
     with tab_tests:
         render_tests()
     with tab_docs:
