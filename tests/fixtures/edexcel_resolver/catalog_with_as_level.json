@@ -1,0 +1,34 @@
+{
+  "boards": {
+    "Edexcel": {
+      "aggregator_urls": {
+        "Mathematics": {
+          "A-Level": "https://revisionmaths.com/level-maths/level-maths-past-papers/edexcel-level-maths-past-papers",
+          "AS-Level": "https://example.invalid/as-level-maths"
+        }
+      },
+      "subjects": {
+        "Mathematics": {
+          "A-Level": [
+            {
+              "spec_code": "9MA0/01",
+              "paper": "1",
+              "component_code": "01",
+              "title": "Pure Mathematics 1",
+              "first_assessment_year": 2018
+            }
+          ],
+          "AS-Level": [
+            {
+              "spec_code": "8MA0/01",
+              "paper": "1",
+              "component_code": "01",
+              "title": "Pure Mathematics",
+              "first_assessment_year": 2018
+            }
+          ]
+        }
+      }
+    }
+  }
+}

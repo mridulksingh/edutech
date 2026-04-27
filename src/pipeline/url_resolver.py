@@ -412,15 +412,19 @@ class URLResolver:
         subjects: Optional[List[str]] = None,
         levels:   Optional[List[str]] = None,
         years:    Optional[List[int]]  = None,
+        doc_types: List[str] = ("QP",),
     ) -> Iterator[PaperSpec]:
         """
         Yield PaperSpec for papers discovered via aggregator scraping.
-        Only QP docs are returned (mark schemes are not reliably discoverable
-        this way for Edexcel/OCR).
+        Boards with catalog subject metadata are resolved against those target
+        papers; other boards keep the generic scraped-QP behavior.
         """
         board_cfg = self.catalog["boards"].get(board)
         if not board_cfg or "aggregator_urls" not in board_cfg:
             return
+
+        doc_type_filter = tuple(str(item).upper() for item in doc_types)
+        catalog_subjects = board_cfg.get("subjects", {})
 
         for subject, levels_dict in board_cfg["aggregator_urls"].items():
             if subjects and subject not in subjects:
@@ -438,8 +442,22 @@ class URLResolver:
                         print(f"  [warn] scrape failed: {exc}")
                         self._scrape_cache[cache_key] = []
 
+                subject_targets = catalog_subjects.get(subject, {}).get(level, [])
+                if subject_targets:
+                    yield from self._iter_catalog_scraped_specs(
+                        board=board,
+                        subject=subject,
+                        level=level,
+                        links=self._scrape_cache[cache_key],
+                        targets=subject_targets,
+                        years=years,
+                        doc_types=doc_type_filter,
+                    )
+                    continue
+
                 for item in self._scrape_cache[cache_key]:
-                    if _classify_doc_type(item["label"], item["url"]) != "QP":
+                    doc_type = _classify_doc_type(item["label"], item["url"])
+                    if doc_type != "QP" or doc_type not in doc_type_filter:
                         continue
                     meta = _parse_scraped_label(item["label"], item["url"])
                     if not meta:
@@ -458,6 +476,73 @@ class URLResolver:
                         doc_type=  "QP",
                         url=       item["url"],
                     )
+
+    def _iter_catalog_scraped_specs(
+        self,
+        board: str,
+        subject: str,
+        level: str,
+        links: List[Dict[str, str]],
+        targets: List[Dict[str, str]],
+        years: Optional[List[int]],
+        doc_types: Tuple[str, ...],
+    ) -> Iterator[PaperSpec]:
+        """Yield only concrete scraped links that match catalog target papers."""
+        target_years = years or sorted(
+            {
+                int(meta["year"])
+                for item in links
+                for meta in [_parse_scraped_label(item.get("label", ""), item.get("url", ""))]
+                if meta and meta.get("year")
+            }
+        )
+        if not target_years:
+            return
+
+        discovery_targets: List[Dict[str, str]] = []
+        target_by_key: Dict[Tuple[str, str], Dict[str, str]] = {}
+        for year in target_years:
+            for target in targets:
+                first_assessment_year = target.get("first_assessment_year")
+                if first_assessment_year and int(year) < int(first_assessment_year):
+                    continue
+
+                paper = str(target.get("paper", "")).strip()
+                spec_code = str(target.get("spec_code", "")).strip()
+                discovery_target = {
+                    "year": str(year),
+                    "paper": paper,
+                    "spec_code": spec_code,
+                    "component_code": str(target.get("component_code", "")).strip(),
+                }
+                discovery_targets.append(discovery_target)
+                target_by_key[(str(year), paper)] = target
+
+        matches = resolve_scraped_document_matches(links, discovery_targets, doc_types=doc_types)
+        for target in discovery_targets:
+            year = target["year"]
+            paper = target["paper"]
+            paper_info = target_by_key[(year, paper)]
+            for doc_type in doc_types:
+                match = matches.get((year, paper, doc_type))
+                if not match or match.get("status") != "discovered":
+                    continue
+                url = str(match.get("url", ""))
+                if not url:
+                    continue
+                meta = _parse_scraped_label("", url) or {}
+                yield PaperSpec(
+                    board=board,
+                    subject=subject,
+                    level=level,
+                    year=int(year),
+                    month=meta.get("month", "unknown"),
+                    paper=paper,
+                    tier=paper_info.get("tier"),
+                    spec_code=str(paper_info.get("spec_code", "")),
+                    doc_type=doc_type,
+                    url=url,
+                )
 
     # ------------------------------------------------------------------
     # Convenience: all specs for a set of boards
@@ -481,5 +566,5 @@ class URLResolver:
             else:
                 yield from self.iter_scraped_specs(
                     board=board, subjects=subjects,
-                    levels=levels, years=years,
+                    levels=levels, years=years, doc_types=doc_types,
                 )
