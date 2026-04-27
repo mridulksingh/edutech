@@ -40,8 +40,109 @@ _AGGREGATOR_DOMAINS = {
     "physicsandmathstutor.com",
 }
 
-_SKIP_LABELS = {"mark scheme", "examiner", "examiner's report", "insert",
-                "answer booklet", "resource booklet"}
+def _classify_doc_type(label: str, url: str) -> Optional[str]:
+    """Return QP/MS when a scraped link label looks like a paper document."""
+    combined = f"{label} {Path(urlparse(url).path).name}".lower()
+    if re.search(r"\b(mark[\s_-]*scheme|marking[\s_-]*scheme|ms|rms)\b", combined):
+        return "MS"
+    if re.search(r"\b(question[\s_-]*paper|examination[\s_-]*paper|exam[\s_-]*paper|qp|que)\b", combined):
+        return "QP"
+    return None
+
+
+def _component_candidates(target: Dict[str, str]) -> set[str]:
+    candidates = {
+        str(target.get("paper", "")).strip().lower(),
+        str(target.get("component_code", "")).strip().lower(),
+    }
+    spec_code = str(target.get("spec_code", "")).strip()
+    if "/" in spec_code:
+        candidates.add(spec_code.rsplit("/", 1)[1].lower())
+    return {item.lstrip("0") or item for item in candidates if item}
+
+
+def _target_spec_base(target: Dict[str, str]) -> str:
+    spec_code = str(target.get("spec_code", "")).strip().upper()
+    return spec_code.split("/", 1)[0] if "/" in spec_code else spec_code
+
+
+def resolve_scraped_document_matches(
+    links: List[Dict[str, str]],
+    targets: List[Dict[str, str]],
+    doc_types: Tuple[str, ...] = ("QP", "MS"),
+) -> Dict[Tuple[str, str, str], Dict[str, object]]:
+    """
+    Match scraped PDF links to catalog targets.
+
+    Returns a dictionary keyed by ``(year, paper, doc_type)``.  Each value has
+    ``status`` set to ``discovered``, ``not_found``, or ``ambiguous`` plus a
+    list of candidate URLs.
+    """
+    results: Dict[Tuple[str, str, str], Dict[str, object]] = {}
+    parsed_links: List[Dict[str, object]] = []
+    for link in links:
+        label = link.get("label", "")
+        url = link.get("url", "")
+        doc_type = _classify_doc_type(label, url)
+        meta = _parse_scraped_label(label, url)
+        if not doc_type or not meta:
+            continue
+        parsed_links.append({"link": link, "doc_type": doc_type, "meta": meta})
+
+    for target in targets:
+        year = str(target.get("year", "")).strip()
+        paper = str(target.get("paper", "")).strip()
+        target_spec = _normalize_spec_code(str(target.get("spec_code", "")))
+        spec_base = _target_spec_base(target)
+        components = _component_candidates(target)
+        for doc_type in doc_types:
+            matches: List[Dict[str, str]] = []
+            rejected_variants: List[Dict[str, str]] = []
+            for parsed in parsed_links:
+                meta = parsed["meta"]
+                if parsed["doc_type"] != doc_type:
+                    continue
+                if str(meta.get("year", "")) != year:
+                    continue
+                parsed_spec = str(meta.get("spec_code", "")).strip().upper()
+                if target_spec and parsed_spec and _normalize_spec_code(parsed_spec) != target_spec:
+                    continue
+                if spec_base and parsed_spec and not parsed_spec.startswith(spec_base):
+                    continue
+                parsed_paper = str(meta.get("paper", "")).strip().lower()
+                if parsed_paper.lstrip("0") not in components:
+                    if spec_base and parsed_spec.startswith(spec_base):
+                        rejected_variants.append(parsed["link"])  # type: ignore[arg-type]
+                    continue
+                matches.append(parsed["link"])  # type: ignore[arg-type]
+
+            status = "not_found"
+            reason = "no_matching_pdf_link"
+            if len(matches) == 1:
+                status = "discovered"
+                reason = ""
+            elif len(matches) > 1:
+                status = "ambiguous"
+                reason = "multiple_matching_pdf_links"
+            elif rejected_variants:
+                reason = "component_code_variant_not_mapped"
+
+            results[(year, paper, doc_type)] = {
+                "status": status,
+                "url": matches[0]["url"] if status == "discovered" else "",
+                "candidates": matches,
+                "reason": reason,
+                "rejected_candidates": rejected_variants,
+            }
+    return results
+
+_NON_PAPER_LABELS = {
+    "examiner",
+    "examiner's report",
+    "insert",
+    "answer booklet",
+    "resource booklet",
+}
 
 
 @dataclass
@@ -139,6 +240,18 @@ def _scrape_pdf_links(page_url: str) -> List[Dict[str, str]]:
     Fetch an aggregator page and return all direct PDF links that point to
     board CDN domains.  Returns [{"url": ..., "label": ...}, ...].
     """
+    time.sleep(_SCRAPE_DELAY)
+    resp = requests.get(page_url, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    return _extract_pdf_links_from_html(resp.text, page_url)
+
+
+def _extract_pdf_links_from_html(html: str, page_url: str) -> List[Dict[str, str]]:
+    """
+    Parse an aggregator/static HTML page and return accepted PDF anchors.
+    This is intentionally network-free so discovery can be unit tested with
+    fixture HTML.
+    """
     try:
         from bs4 import BeautifulSoup
     except ImportError:
@@ -147,10 +260,10 @@ def _scrape_pdf_links(page_url: str) -> List[Dict[str, str]]:
             "Run: pip install beautifulsoup4 lxml"
         )
 
-    time.sleep(_SCRAPE_DELAY)
-    resp = requests.get(page_url, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "lxml")
+    try:
+        soup = BeautifulSoup(html, "lxml")
+    except Exception:
+        soup = BeautifulSoup(html, "html.parser")
 
     found = []
     for a in soup.find_all("a", href=True):
@@ -160,9 +273,8 @@ def _scrape_pdf_links(page_url: str) -> List[Dict[str, str]]:
         if not href.lower().endswith(".pdf"):
             continue
 
-        # Skip non-question-paper documents
         label_lc = label.lower()
-        if any(skip in label_lc for skip in _SKIP_LABELS):
+        if any(skip in label_lc for skip in _NON_PAPER_LABELS):
             continue
 
         domain = urlparse(href).netloc.lower()
@@ -203,12 +315,24 @@ def _parse_scraped_label(label: str, url: str) -> Optional[Dict[str, str]]:
     if m:
         meta["paper"] = m.group(1)
 
+    m = re.search(r"\b([0-9][A-Z]{2,3}[0-9])[\s/_-]*(\d{2})\b", combined, re.I)
+    if m:
+        component = m.group(2)
+        meta["spec_code"] = f"{m.group(1).upper()}/{component}"
+        meta["component_code"] = component
+        if "paper" not in meta:
+            meta["paper"] = str(int(component))
+
     if re.search(r"\bhigher\b|[/_]H[._\-]", combined, re.I):
         meta["tier"] = "Higher"
     elif re.search(r"\bfoundation\b|[/_]F[._\-]", combined, re.I):
         meta["tier"] = "Foundation"
 
     return meta if meta.get("year") else None
+
+
+def _normalize_spec_code(value: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "", value.upper())
 
 
 # ---------------------------------------------------------------------------
@@ -315,6 +439,8 @@ class URLResolver:
                         self._scrape_cache[cache_key] = []
 
                 for item in self._scrape_cache[cache_key]:
+                    if _classify_doc_type(item["label"], item["url"]) != "QP":
+                        continue
                     meta = _parse_scraped_label(item["label"], item["url"])
                     if not meta:
                         continue

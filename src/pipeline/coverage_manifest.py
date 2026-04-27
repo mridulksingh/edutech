@@ -5,7 +5,7 @@ import json
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from src.pipeline.url_resolver import URLResolver
 
@@ -52,6 +52,9 @@ def document_status_from_stages(stages: Dict[str, Any], doc_type: str, expected:
     return {
         "expected": expected,
         "discovered": "unknown",
+        "discovery_status": "unknown",
+        "discovery_url": "",
+        "discovery_candidates": [],
         "downloaded": download,
         "ingested": ingestion,
         "extracted": extraction,
@@ -63,6 +66,8 @@ def document_status_from_stages(stages: Dict[str, Any], doc_type: str, expected:
 def readiness_for_documents(documents: Dict[str, Dict[str, Any]], blockers: List[str]) -> str:
     if blockers:
         return "blocked"
+    if any(doc.get("discovery_status") == "ambiguous" for doc in documents.values()):
+        return "blocked"
     if any(doc.get("ingested") == "failed" for doc in documents.values()):
         return "failed"
     if all(doc.get("ingested") == "done" for doc in documents.values()):
@@ -71,7 +76,10 @@ def readiness_for_documents(documents: Dict[str, Dict[str, Any]], blockers: List
         return "ingested"
     if any(doc.get("downloaded") == "done" or doc.get("ingested") == "done" for doc in documents.values()):
         return "in_progress"
-    if any(doc.get("downloaded") == "not_found" for doc in documents.values()):
+    if any(
+        doc.get("downloaded") == "not_found" or doc.get("discovery_status") == "not_found"
+        for doc in documents.values()
+    ):
         return "not_found"
     return "not_started"
 
@@ -129,7 +137,55 @@ def aqa_catalog_entries(
     return list(specs_by_key.values())
 
 
-def edexcel_catalog_entries(catalog: Dict[str, Any], subjects: Iterable[str], years: Iterable[int]) -> List[Dict[str, Any]]:
+def _edexcel_discovery_targets(
+    year: int,
+    subject_papers: List[Dict[str, Any]],
+) -> List[Dict[str, str]]:
+    targets = []
+    for paper_info in subject_papers:
+        targets.append(
+            {
+                "year": str(year),
+                "paper": str(paper_info.get("paper", "")),
+                "spec_code": str(paper_info.get("spec_code", "")),
+                "component_code": str(paper_info.get("component_code", "")),
+            }
+        )
+    return targets
+
+
+def _edexcel_discovery_for_subject(
+    aggregator_url: str | None,
+    subject_papers: List[Dict[str, Any]],
+    years: Iterable[int],
+) -> Dict[Tuple[str, str, str], Dict[str, Any]]:
+    if not aggregator_url or not subject_papers:
+        return {}
+    targets: List[Dict[str, str]] = []
+    for year in years:
+        targets.extend(_edexcel_discovery_targets(int(year), subject_papers))
+    try:
+        links = _scrape_pdf_links(aggregator_url)
+    except Exception as exc:
+        return {
+            (str(target["year"]), str(target["paper"]), doc_type): {
+                "status": "not_found",
+                "url": "",
+                "candidates": [],
+                "reason": f"scrape_failed:{exc.__class__.__name__}",
+            }
+            for target in targets
+            for doc_type in ("QP", "MS")
+        }
+    return resolve_scraped_document_matches(links, targets)
+
+
+def edexcel_catalog_entries(
+    catalog: Dict[str, Any],
+    subjects: Iterable[str],
+    years: Iterable[int],
+    scrape: bool = True,
+) -> List[Dict[str, Any]]:
     edexcel = catalog.get("boards", {}).get("Edexcel", {})
     aggregators = edexcel.get("aggregator_urls", {})
     catalog_subjects = edexcel.get("subjects", {})
@@ -168,7 +224,7 @@ def edexcel_catalog_entries(catalog: Dict[str, Any], subjects: Iterable[str], ye
                             "paper_title": paper_info.get("title", ""),
                             "catalog_status": "partial" if expected else "known_unavailable",
                             "catalog_source": "catalog.json:Edexcel.subjects",
-                            "urls": {"QP": aggregator_url, "MS": None},
+                            "urls": {"QP": None, "MS": None},
                             "document_expected": {"qp": expected, "ms": expected},
                             "document_blockers": document_blockers,
                             "blockers": blockers,
@@ -207,20 +263,70 @@ def edexcel_catalog_entries(catalog: Dict[str, Any], subjects: Iterable[str], ye
                     "paper_title": "",
                     "catalog_status": "partial" if has_alevel else "missing",
                     "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-                    "urls": {"QP": aggregator_url, "MS": None},
+                    "urls": {"QP": None, "MS": None},
                     "document_expected": {"qp": True, "ms": True},
                     "document_blockers": {
-                        "qp": ["edexcel_paper_codes_missing"] if has_alevel else ["missing_edexcel_alevel_catalog"],
-                        "ms": (
-                            ["edexcel_mark_scheme_resolver_missing", "edexcel_paper_codes_missing"]
+                        "qp": (
+                            ["edexcel_paper_codes_missing", "edexcel_qp_ambiguous_mapping"]
                             if has_alevel
                             else ["missing_edexcel_alevel_catalog"]
                         ),
+                        "ms": (
+                            ["edexcel_ms_ambiguous_mapping", "edexcel_paper_codes_missing"]
+                            if has_alevel
+                            else ["missing_edexcel_alevel_catalog"]
+                        ),
+                    },
+                    "document_discovery": {
+                        doc_type: {
+                            "status": "ambiguous" if has_alevel else "not_found",
+                            "url": "",
+                            "reason": (
+                                "paper_metadata_missing"
+                                if has_alevel
+                                else "missing_edexcel_alevel_catalog"
+                            ),
+                            "candidates": [],
+                            "rejected_candidates": [],
+                        }
+                        for doc_type in DOC_TYPES
                     },
                     "blockers": blockers,
                 }
             )
     return entries
+
+
+def discovery_key(row: Dict[str, Any], doc_type: str) -> Tuple[str, ...]:
+    return normalize_key(
+        row.get("board"),
+        row.get("subject"),
+        row.get("level"),
+        row.get("year"),
+        row.get("paper"),
+        row.get("spec_code"),
+        doc_type,
+    )
+
+
+def apply_document_discovery(
+    document: Dict[str, Any],
+    discovery: Optional[Dict[str, Any]],
+) -> None:
+    if not discovery:
+        document["discovery_status"] = "discovered" if document.get("discovered") is True else "not_found"
+        return
+
+    status = str(discovery.get("status", "not_found"))
+    candidates = discovery.get("candidates", [])
+    url = str(discovery.get("url", ""))
+    document["discovery_status"] = status
+    document["discovered"] = status == "discovered"
+    document["discovery_url"] = url
+    document["discovery_reason"] = str(discovery.get("reason", ""))
+    document["discovery_candidates"] = candidates if isinstance(candidates, list) else []
+    rejected = discovery.get("rejected_candidates", [])
+    document["rejected_candidates"] = rejected if isinstance(rejected, list) else []
 
 
 def build_manifest(
@@ -230,6 +336,7 @@ def build_manifest(
     subjects: Iterable[str] = MVP_SUBJECTS,
     levels: Iterable[str] = MVP_LEVELS,
     years: Iterable[int] = MVP_YEARS,
+    edexcel_discovery: Optional[Dict[Tuple[str, ...], Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     del scheduler_state_path
     catalog = read_json(catalog_path, {"boards": {}})
@@ -237,7 +344,7 @@ def build_manifest(
     pipeline_index = index_pipeline_state(pipeline_state)
 
     rows = aqa_catalog_entries(catalog_path, subjects, levels, years)
-    rows.extend(edexcel_catalog_entries(catalog, subjects, years))
+    rows.extend(edexcel_catalog_entries(catalog, subjects, years, scrape=edexcel_discovery is None))
 
     entries: List[Dict[str, Any]] = []
     for row in rows:
@@ -255,6 +362,7 @@ def build_manifest(
         readiness_blockers = list(row_blockers)
         document_expected = row.get("document_expected", {})
         document_blockers = row.get("document_blockers", {})
+        row_discovery = row.get("document_discovery", {})
         documents = {
             doc_type: document_status_from_stages(
                 stages,
@@ -265,7 +373,33 @@ def build_manifest(
         }
         for doc_type in DOC_TYPES:
             documents[doc_type]["discovered"] = bool(row.get("urls", {}).get(doc_type.upper()))
+            discovery = row_discovery.get(doc_type)
+            if row["board"] == "Edexcel" and edexcel_discovery is not None:
+                discovery = edexcel_discovery.get(
+                    discovery_key(row, doc_type),
+                    {
+                        "status": "not_found",
+                        "url": "",
+                        "reason": "no_matching_pdf_link",
+                        "candidates": [],
+                        "rejected_candidates": [],
+                    },
+                )
+            apply_document_discovery(documents[doc_type], discovery)
             doc_blockers = list(document_blockers.get(doc_type, []))
+            if row["board"] == "Edexcel" and discovery is not None:
+                doc_blockers = [
+                    blocker
+                    for blocker in doc_blockers
+                    if blocker
+                    not in {
+                        "edexcel_mark_scheme_resolver_missing",
+                        "edexcel_qp_aggregator_missing",
+                        "edexcel_ms_aggregator_missing",
+                    }
+                ]
+                if documents[doc_type]["discovery_status"] == "ambiguous":
+                    doc_blockers.append(f"edexcel_{doc_type}_ambiguous_mapping")
             documents[doc_type]["blockers"] = sorted(set(doc_blockers))
             if (row.get("catalog_status") == "missing" or doc_blockers) and row["board"] == "Edexcel":
                 documents[doc_type]["ingested"] = "blocked"
@@ -345,8 +479,10 @@ def summarize_entries(entries: List[Dict[str, Any]]) -> Dict[str, Any]:
         by_scope[(entry["board"], entry["subject"], entry["level"])][entry["readiness"]] += 1
         for doc_type in DOC_TYPES:
             doc = entry["documents"][doc_type]
+            discovery_status = doc.get("discovery_status", "unknown")
             doc_counts[doc_type]["expected"] += 1 if doc.get("expected") else 0
             doc_counts[doc_type]["discovered"] += 1 if doc.get("discovered") is True else 0
+            doc_counts[doc_type][f"discovery_{discovery_status}"] += 1
             doc_counts[doc_type][f"downloaded_{doc.get('downloaded')}"] += 1
             doc_counts[doc_type][f"ingested_{doc.get('ingested')}"] += 1
             totals[f"{doc_type}_expected"] = totals.get(f"{doc_type}_expected", 0) + (1 if doc.get("expected") else 0)
@@ -387,6 +523,10 @@ def coverage_gaps(entries: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                 issue = ",".join(doc["blockers"])
             elif entry.get("blockers"):
                 issue = ",".join(entry["blockers"])
+            elif doc.get("discovery_status") == "ambiguous":
+                issue = "ambiguous"
+            elif doc.get("discovery_status") == "not_found":
+                issue = "not_found"
             elif doc.get("discovered") is not True:
                 issue = "not_discovered"
             elif doc.get("downloaded") in {"failed", "not_found", "blocked"}:

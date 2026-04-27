@@ -19,6 +19,7 @@ def build_manifest_with_files(
     subjects: list[str],
     years: list[int],
     levels: list[str] | None = None,
+    edexcel_discovery: dict | None = None,
 ) -> dict:
     root = Path("outputs") / "test_coverage_manifest_tmp" / uuid.uuid4().hex
     root.mkdir(parents=True, exist_ok=False)
@@ -33,6 +34,7 @@ def build_manifest_with_files(
             subjects=subjects,
             levels=levels or ["A-Level"],
             years=years,
+            edexcel_discovery=edexcel_discovery,
         )
     finally:
         shutil.rmtree(root, ignore_errors=True)
@@ -178,6 +180,18 @@ def test_build_manifest_uses_edexcel_subject_paper_metadata():
         {"version": "2", "papers": {}},
         subjects=["Economics"],
         years=[2024],
+        edexcel_discovery={
+            ("edexcel", "economics", "a-level", "2024", "1", "9ec0/01", "qp"): {
+                "status": "discovered",
+                "url": "https://example.test/9EC0-01-QP-2024.pdf",
+                "candidates": [{"url": "https://example.test/9EC0-01-QP-2024.pdf", "label": "Question Paper 1"}],
+            },
+            ("edexcel", "economics", "a-level", "2024", "1", "9ec0/01", "ms"): {
+                "status": "discovered",
+                "url": "https://example.test/9EC0-01-MS-2024.pdf",
+                "candidates": [{"url": "https://example.test/9EC0-01-MS-2024.pdf", "label": "Mark Scheme 1"}],
+            },
+        },
     )
 
     entries = manifest["entries"]
@@ -186,14 +200,15 @@ def test_build_manifest_uses_edexcel_subject_paper_metadata():
     assert entries[0]["component_code"] == "01"
     assert entries[0]["paper_title"] == "Markets and Business Behaviour"
     assert entries[0]["documents"]["qp"]["discovered"] is True
+    assert entries[0]["documents"]["qp"]["discovery_status"] == "discovered"
     assert entries[0]["documents"]["qp"]["downloaded"] == "not_started"
     assert entries[0]["documents"]["qp"]["blockers"] == []
-    assert entries[0]["documents"]["ms"]["discovered"] is False
-    assert entries[0]["documents"]["ms"]["downloaded"] == "blocked"
-    assert entries[0]["documents"]["ms"]["blockers"] == ["edexcel_mark_scheme_resolver_missing"]
+    assert entries[0]["documents"]["ms"]["discovered"] is True
+    assert entries[0]["documents"]["ms"]["downloaded"] == "not_started"
+    assert entries[0]["documents"]["ms"]["blockers"] == []
     assert "missing_edexcel_alevel_catalog" not in entries[0]["blockers"]
     assert manifest["summary"]["catalog_status"]["partial"] == 2
-    assert {gap["doc_type"] for gap in manifest["coverage_gaps"]} == {"MS"}
+    assert {gap["doc_type"] for gap in manifest["coverage_gaps"]} == {"QP", "MS"}
 
 
 def test_build_manifest_marks_edexcel_aggregator_rows_partial_and_blocked():
@@ -218,21 +233,27 @@ def test_build_manifest_marks_edexcel_aggregator_rows_partial_and_blocked():
     assert entry["paper"] == "TBD"
     assert entry["spec_code"] == ""
     assert entry["blockers"] == []
-    assert entry["documents"]["qp"]["blockers"] == ["edexcel_paper_codes_missing"]
+    assert entry["documents"]["qp"]["blockers"] == [
+        "edexcel_paper_codes_missing",
+        "edexcel_qp_ambiguous_mapping",
+    ]
     assert entry["documents"]["ms"]["blockers"] == [
-        "edexcel_mark_scheme_resolver_missing",
+        "edexcel_ms_ambiguous_mapping",
         "edexcel_paper_codes_missing",
     ]
     assert entry["documents"]["qp"]["expected"] is True
-    assert entry["documents"]["qp"]["discovered"] is True
+    assert entry["documents"]["qp"]["discovered"] is False
+    assert entry["documents"]["qp"]["discovery_status"] == "ambiguous"
+    assert entry["documents"]["qp"]["discovery_reason"] == "paper_metadata_missing"
     assert entry["documents"]["qp"]["downloaded"] == "blocked"
     assert entry["documents"]["qp"]["ingested"] == "blocked"
     assert entry["documents"]["ms"]["expected"] is True
     assert entry["documents"]["ms"]["discovered"] is False
+    assert entry["documents"]["ms"]["discovery_status"] == "ambiguous"
     assert entry["documents"]["ms"]["downloaded"] == "blocked"
     assert entry["documents"]["ms"]["ingested"] == "blocked"
     assert manifest["summary"]["totals"]["paper_rows"] == 1
-    assert manifest["summary"]["totals"]["qp_discovered"] == 1
+    assert manifest["summary"]["totals"]["qp_discovered"] == 0
     assert manifest["summary"]["totals"]["ms_discovered"] == 0
     assert manifest["summary"]["coverage_gap_count"] == 2
 
@@ -276,7 +297,7 @@ def test_build_manifest_summary_totals_span_aqa_and_edexcel_rows():
     assert totals["paper_rows"] == 4
     assert totals["qp_expected"] == 4
     assert totals["ms_expected"] == 4
-    assert totals["qp_discovered"] == 2
+    assert totals["qp_discovered"] == 1
     assert totals["ms_discovered"] == 1
     assert totals["qp_ingested"] == 1
     assert totals["ms_ingested"] == 1
