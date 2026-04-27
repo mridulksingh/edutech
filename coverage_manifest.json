@@ -48,432 +48,684 @@
     {
       "board": "Edexcel",
       "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_before_first_assessment",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2017
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2017
     },
     {
       "board": "Edexcel",
       "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_before_first_assessment",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "2",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "QP",
+      "issue": "edexcel_before_first_assessment",
+      "level": "A-Level",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2018
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2018
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2019
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2019
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2020
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2020
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2021
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2021
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2022
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2022
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2023
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2023
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Mathematics",
       "year": 2024
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Mathematics",
       "year": 2024
     },
     {
       "board": "Edexcel",
       "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_public_code_variant_needs_verification",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "3",
+      "subject": "Mathematics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2017
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2017
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2018
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2018
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2019
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2019
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2020
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2020
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2021
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2021
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2022
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2022
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2023
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2023
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Physics",
       "year": 2024
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_mapping_missing,edexcel_paper_codes_missing",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Physics",
       "year": 2024
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Physics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2017
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2017
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2017
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2018
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2018
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2018
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2019
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2019
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2019
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2020
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2020
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2020
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2021
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2021
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2021
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2022
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2022
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2022
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2023
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
       "subject": "Economics",
       "year": 2023
     },
     {
       "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "missing_edexcel_alevel_catalog",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "3",
+      "subject": "Economics",
+      "year": 2023
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "1",
       "subject": "Economics",
       "year": 2024
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "missing_edexcel_alevel_catalog",
+      "issue": "edexcel_mark_scheme_resolver_missing",
       "level": "A-Level",
-      "paper": "TBD",
+      "paper": "2",
+      "subject": "Economics",
+      "year": 2024
+    },
+    {
+      "board": "Edexcel",
+      "doc_type": "MS",
+      "issue": "edexcel_mark_scheme_resolver_missing",
+      "level": "A-Level",
+      "paper": "3",
       "subject": "Economics",
       "year": 2024
     }
@@ -482,11 +734,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -496,6 +751,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -508,6 +764,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -520,11 +777,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -534,6 +794,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -546,6 +807,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -558,11 +820,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -572,6 +837,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -584,6 +850,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -596,11 +863,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -610,6 +880,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -622,6 +893,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -634,11 +906,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -648,6 +923,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -660,6 +936,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -672,11 +949,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -686,6 +966,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -698,6 +979,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -710,11 +992,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -724,6 +1009,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -736,6 +1022,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -748,11 +1035,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -762,6 +1052,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -774,6 +1065,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -786,11 +1078,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -800,6 +1095,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -812,6 +1108,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -824,11 +1121,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -838,6 +1138,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -850,6 +1151,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -862,11 +1164,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -876,6 +1181,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -888,6 +1194,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -900,11 +1207,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -914,6 +1224,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -926,6 +1237,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -938,11 +1250,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -952,6 +1267,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -964,6 +1280,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -976,11 +1293,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -990,6 +1310,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1002,6 +1323,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1014,11 +1336,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1028,6 +1353,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1040,6 +1366,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1052,11 +1379,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1066,6 +1396,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1078,6 +1409,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1090,11 +1422,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1104,6 +1439,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1116,6 +1452,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1128,11 +1465,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1142,6 +1482,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1154,6 +1495,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1166,11 +1508,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1180,6 +1525,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1192,6 +1538,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1204,11 +1551,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1218,6 +1568,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1230,6 +1581,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1242,11 +1594,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1256,6 +1611,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1268,6 +1624,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1280,11 +1637,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1294,6 +1654,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1306,6 +1667,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1318,11 +1680,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1332,6 +1697,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1344,6 +1710,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1356,11 +1723,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1370,6 +1740,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1382,6 +1753,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1394,11 +1766,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1408,6 +1783,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1420,6 +1796,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1432,11 +1809,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1446,6 +1826,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1458,6 +1839,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1470,11 +1852,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1484,6 +1869,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1496,6 +1882,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1508,11 +1895,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1522,6 +1912,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1534,6 +1925,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1546,11 +1938,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1560,6 +1955,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1572,6 +1968,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1584,11 +1981,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1598,6 +1998,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1610,6 +2011,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1622,11 +2024,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1636,6 +2041,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1648,6 +2054,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -1660,11 +2067,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1674,6 +2084,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1686,6 +2097,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -1698,11 +2110,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1712,6 +2127,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1724,6 +2140,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "november",
@@ -1736,11 +2153,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1750,6 +2170,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1762,6 +2183,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1774,11 +2196,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1788,6 +2213,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1800,6 +2226,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1812,11 +2239,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1826,6 +2256,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1838,6 +2269,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1850,11 +2282,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1864,6 +2299,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1876,6 +2312,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1888,11 +2325,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1902,6 +2342,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1914,6 +2355,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1926,11 +2368,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1940,6 +2385,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1952,6 +2398,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -1964,11 +2411,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1978,6 +2428,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -1990,6 +2441,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -2002,11 +2454,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2016,6 +2471,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2028,6 +2484,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -2040,11 +2497,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2054,6 +2514,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2066,6 +2527,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "3",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -2078,11 +2540,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2092,6 +2557,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2104,6 +2570,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -2116,11 +2583,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2130,6 +2600,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2142,6 +2613,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "",
       "readiness": "not_started",
       "session": "june",
@@ -2154,11 +2626,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2168,6 +2643,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2180,6 +2656,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-QP-JUN18.PDF",
       "readiness": "ingested",
       "session": "june",
@@ -2192,11 +2669,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2206,6 +2686,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2218,6 +2699,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-QP-JUN18.PDF",
       "readiness": "failed",
       "session": "june",
@@ -2230,11 +2712,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2244,6 +2729,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2256,6 +2742,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-QP-JUN19.PDF",
       "readiness": "ingested",
       "session": "june",
@@ -2268,11 +2755,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2282,6 +2772,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2294,6 +2785,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-QP-JUN19.PDF",
       "readiness": "ingested",
       "session": "june",
@@ -2306,11 +2798,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2320,6 +2815,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2332,6 +2828,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-QP-NOV21.PDF",
       "readiness": "in_progress",
       "session": "november",
@@ -2344,11 +2841,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_started",
           "expected": true,
@@ -2358,6 +2858,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2370,6 +2871,7 @@
       "level": "A-Level",
       "month": "november",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-QP-NOV21.PDF",
       "readiness": "in_progress",
       "session": "november",
@@ -2382,11 +2884,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2396,6 +2901,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2408,6 +2914,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-QP-JUN22.PDF",
       "readiness": "in_progress",
       "session": "june",
@@ -2420,11 +2927,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2434,6 +2944,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2446,6 +2957,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-QP-JUN22.PDF",
       "readiness": "in_progress",
       "session": "june",
@@ -2458,11 +2970,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2472,6 +2987,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2484,6 +3000,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-QP-JUN23.PDF",
       "readiness": "in_progress",
       "session": "june",
@@ -2496,11 +3013,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2510,6 +3030,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "done",
           "expected": true,
@@ -2522,6 +3043,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-QP-JUN23.PDF",
       "readiness": "in_progress",
       "session": "june",
@@ -2534,11 +3056,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_found",
           "expected": true,
@@ -2548,6 +3073,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_found",
           "expected": true,
@@ -2560,6 +3086,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "1",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74081-QP-JUN24.PDF",
       "readiness": "not_found",
       "session": "june",
@@ -2572,11 +3099,14 @@
     {
       "blockers": [],
       "board": "AQA",
+      "catalog_metadata": {},
       "catalog_source": "catalog.json:AQA.subjects",
       "catalog_status": "ready",
+      "component_code": "",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_found",
           "expected": true,
@@ -2586,6 +3116,7 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
           "downloaded": "not_found",
           "expected": true,
@@ -2598,6 +3129,7 @@
       "level": "A-Level",
       "month": "june",
       "paper": "2",
+      "paper_title": "",
       "pipeline_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2024/june/AQA-74082-QP-JUN24.PDF",
       "readiness": "not_found",
       "session": "june",
@@ -2608,15 +3140,23 @@
       "year": 2024
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2626,37 +3166,47 @@
         },
         "qp": {
           "approved": "unknown",
-          "discovered": false,
-          "downloaded": "blocked",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
           "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2017|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2017|1|9EC0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2017
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2666,37 +3216,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2017|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2018|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2017|3|9EC0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2018|1|9EC0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2018
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2706,37 +3366,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2018|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2019|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2018|3|9EC0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2019|1|9EC0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2019
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2746,37 +3516,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2019|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2020|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2019|3|9EC0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2020|1|9EC0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2020
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2786,37 +3666,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2020|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2021|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2020|3|9EC0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2021|1|9EC0/01",
       "level": "A-Level",
       "month": "november",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "november",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2021
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2826,37 +3816,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2021|2|9EC0/02",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2022|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2021|3|9EC0/03",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2022|1|9EC0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2022
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2866,37 +3966,147 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2022|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2023|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2022|3|9EC0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2023|1|9EC0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
       "subject": "Economics",
       "tier": null,
       "year": 2023
     },
     {
-      "blockers": [
-        "missing_edexcel_alevel_catalog"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "missing",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2906,79 +4116,403 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2023|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Economics|A-Level|2024|TBD|unspecified",
+      "id": "Edexcel|Economics|A-Level|2023|3|9EC0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2024|1|9EC0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Markets and Business Behaviour",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/01",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2024|2|9EC0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "The National and Global Economy",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/02",
+      "subject": "Economics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "qualification_variant": "Economics A",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Economics|A-Level|2024|3|9EC0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "Microeconomics and Macroeconomics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9EC0/03",
       "subject": "Economics",
       "tier": null,
       "year": 2024
     },
     {
       "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
+        "edexcel_before_first_assessment"
       ],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "partial",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "known_unavailable",
+      "component_code": "01",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
-          "expected": true,
+          "expected": false,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
-          "downloaded": "blocked",
-          "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "downloaded": "not_started",
+          "expected": false,
+          "extracted": "not_started",
+          "ingested": "not_started",
           "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2017|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2017|1|9MA0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2017
     },
     {
       "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
+        "edexcel_before_first_assessment"
       ],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-      "catalog_status": "partial",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "known_unavailable",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": false,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": false,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2017|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [
+        "edexcel_before_first_assessment"
+      ],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "known_unavailable",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": false,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": false,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2017|3|9MA0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -2988,38 +4522,46 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
           "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2018|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2018|1|9MA0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2018
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3029,38 +4571,148 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2018|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2019|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2018|3|9MA0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2019|1|9MA0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2019
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3070,38 +4722,148 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2019|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2020|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2019|3|9MA0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2020|1|9MA0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2020
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3111,38 +4873,148 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2020|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2021|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2020|3|9MA0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2021|1|9MA0/01",
       "level": "A-Level",
       "month": "november",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "november",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2021
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3152,38 +5024,148 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2021|2|9MA0/02",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2022|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2021|3|9MA0/03",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2022|1|9MA0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2022
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3193,38 +5175,148 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2022|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2023|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2022|3|9MA0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2023|1|9MA0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
       "subject": "Mathematics",
       "tier": null,
       "year": 2023
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3234,38 +5326,203 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2023|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Mathematics|A-Level|2024|TBD|unspecified",
+      "id": "Edexcel|Mathematics|A-Level|2023|3|9MA0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2024|1|9MA0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Pure Mathematics 1",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/01",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2024|2|9MA0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Pure Mathematics 2",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/02",
       "subject": "Mathematics",
       "tier": null,
       "year": 2024
     },
     {
       "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
+        "edexcel_public_code_variant_needs_verification"
       ],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2018,
+        "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+        "known_public_code_gap_years": [
+          2024
+        ],
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "03",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3275,38 +5532,95 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Mathematics|A-Level|2024|3|9MA0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "Statistics and Mechanics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9MA0/03",
+      "subject": "Mathematics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2017|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2017|1|9PH0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2017
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3316,38 +5630,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2017|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2018|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2017|3|9PH0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2017
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2018|1|9PH0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2018
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3357,38 +5777,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2018|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2019|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2018|3|9PH0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2018
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2019|1|9PH0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2019
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3398,38 +5924,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2019|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2020|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2019|3|9PH0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2019
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2020|1|9PH0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2020
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3439,38 +6071,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2020|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2021|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2020|3|9PH0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2020
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2021|1|9PH0/01",
       "level": "A-Level",
       "month": "november",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "november",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2021
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3480,38 +6218,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2021|2|9PH0/02",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2022|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2021|3|9PH0/03",
+      "level": "A-Level",
+      "month": "november",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "november",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2021
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2022|1|9PH0/01",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2022
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3521,38 +6365,144 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2022|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2023|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2022|3|9PH0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2022
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2023|1|9PH0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
       "subject": "Physics",
       "tier": null,
       "year": 2023
     },
     {
-      "blockers": [
-        "edexcel_mark_scheme_mapping_missing",
-        "edexcel_paper_codes_missing"
-      ],
+      "blockers": [],
       "board": "Edexcel",
-      "catalog_source": "catalog.json:Edexcel.aggregator_urls",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
       "catalog_status": "partial",
+      "component_code": "02",
       "documents": {
         "ms": {
           "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
           "discovered": false,
           "downloaded": "blocked",
           "expected": true,
@@ -3562,29 +6512,227 @@
         },
         "qp": {
           "approved": "unknown",
+          "blockers": [],
           "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2023|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
           "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
         }
       },
-      "id": "Edexcel|Physics|A-Level|2024|TBD|unspecified",
+      "id": "Edexcel|Physics|A-Level|2023|3|9PH0/03",
       "level": "A-Level",
       "month": "june",
-      "paper": "TBD",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
       "readiness": "blocked",
       "session": "june",
-      "source": "catalog.json:Edexcel.aggregator_urls",
-      "spec_code": "",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2023
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "01",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2024|1|9PH0/01",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "1",
+      "paper_title": "Advanced Physics I",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/01",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "02",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2024|2|9PH0/02",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "2",
+      "paper_title": "Advanced Physics II",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/02",
+      "subject": "Physics",
+      "tier": null,
+      "year": 2024
+    },
+    {
+      "blockers": [],
+      "board": "Edexcel",
+      "catalog_metadata": {
+        "first_assessment_year": 2017,
+        "mark_scheme_resolution": "aggregator_discovery_required",
+        "url_resolution": "aggregator_discovery_required"
+      },
+      "catalog_source": "catalog.json:Edexcel.subjects",
+      "catalog_status": "partial",
+      "component_code": "03",
+      "documents": {
+        "ms": {
+          "approved": "unknown",
+          "blockers": [
+            "edexcel_mark_scheme_resolver_missing"
+          ],
+          "discovered": false,
+          "downloaded": "blocked",
+          "expected": true,
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "reviewed": "unknown"
+        },
+        "qp": {
+          "approved": "unknown",
+          "blockers": [],
+          "discovered": true,
+          "downloaded": "not_started",
+          "expected": true,
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "reviewed": "unknown"
+        }
+      },
+      "id": "Edexcel|Physics|A-Level|2024|3|9PH0/03",
+      "level": "A-Level",
+      "month": "june",
+      "paper": "3",
+      "paper_title": "General and Practical Principles in Physics",
+      "pipeline_url": "",
+      "readiness": "blocked",
+      "session": "june",
+      "source": "catalog.json:Edexcel.subjects",
+      "spec_code": "9PH0/03",
       "subject": "Physics",
       "tier": null,
       "year": 2024
     }
   ],
-  "generated_at_utc": "2026-04-26T14:59:42Z",
+  "generated_at_utc": "2026-04-26T18:44:31Z",
   "scope": {
     "boards": [
       "AQA",
@@ -3629,7 +6777,7 @@
         "not_started": 44
       },
       "Edexcel": {
-        "blocked": 24
+        "blocked": 72
       }
     },
     "by_board_subject_level": [
@@ -3656,59 +6804,57 @@
         "subject": "Physics"
       },
       {
-        "blocked": 8,
+        "blocked": 24,
         "board": "Edexcel",
         "level": "A-Level",
         "subject": "Economics"
       },
       {
-        "blocked": 8,
+        "blocked": 24,
         "board": "Edexcel",
         "level": "A-Level",
         "subject": "Mathematics"
       },
       {
-        "blocked": 8,
+        "blocked": 24,
         "board": "Edexcel",
         "level": "A-Level",
         "subject": "Physics"
       }
     ],
     "catalog_status": {
-      "missing": 8,
-      "partial": 16,
+      "known_unavailable": 3,
+      "partial": 69,
       "ready": 56
     },
-    "coverage_gap_count": 53,
+    "coverage_gap_count": 81,
     "documents": {
       "ms": {
         "discovered": 56,
-        "downloaded_blocked": 24,
+        "downloaded_blocked": 72,
         "downloaded_done": 8,
         "downloaded_not_found": 2,
         "downloaded_not_started": 46,
-        "expected": 80,
-        "ingested_blocked": 24,
+        "expected": 125,
+        "ingested_blocked": 72,
         "ingested_done": 4,
         "ingested_not_started": 52
       },
       "qp": {
-        "discovered": 72,
-        "downloaded_blocked": 24,
+        "discovered": 128,
         "downloaded_done": 10,
         "downloaded_not_found": 2,
-        "downloaded_not_started": 44,
-        "expected": 80,
-        "ingested_blocked": 24,
+        "downloaded_not_started": 116,
+        "expected": 125,
         "ingested_done": 8,
         "ingested_failed": 1,
-        "ingested_not_started": 46,
+        "ingested_not_started": 118,
         "ingested_skipped": 1
       }
     },
-    "entries": 80,
+    "entries": 128,
     "readiness": {
-      "blocked": 24,
+      "blocked": 72,
       "failed": 1,
       "in_progress": 6,
       "ingested": 3,
@@ -3717,11 +6863,11 @@
     },
     "totals": {
       "ms_discovered": 56,
-      "ms_expected": 80,
+      "ms_expected": 125,
       "ms_ingested": 4,
-      "paper_rows": 80,
-      "qp_discovered": 72,
-      "qp_expected": 80,
+      "paper_rows": 128,
+      "qp_discovered": 128,
+      "qp_expected": 125,
       "qp_ingested": 8
     }
   },

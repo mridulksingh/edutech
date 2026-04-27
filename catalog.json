@@ -173,6 +173,109 @@
         "Mathematics": {
           "A-Level": "https://revisionmaths.com/level-maths/level-maths-past-papers/edexcel-level-maths-past-papers",
           "GCSE": "https://revisionmaths.com/gcse-maths/gcse-maths-past-papers/edexcel-gcse-maths-past-papers"
+        },
+        "Economics": {
+          "A-Level": "https://revisionworld.com/a2-level-level-revision/economics-level-revision/economics-level-past-papers/edexcel-level-economics-past-papers"
+        }
+      },
+      "subjects": {
+        "Mathematics": {
+          "A-Level": [
+            {
+              "spec_code": "9MA0/01",
+              "paper": "1",
+              "component_code": "01",
+              "title": "Pure Mathematics 1",
+              "first_assessment_year": 2018,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9MA0/02",
+              "paper": "2",
+              "component_code": "02",
+              "title": "Pure Mathematics 2",
+              "first_assessment_year": 2018,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9MA0/03",
+              "paper": "3",
+              "component_code": "03",
+              "title": "Statistics and Mechanics",
+              "first_assessment_year": 2018,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required",
+              "known_public_code_gap": "Some 2024 public listings split applied papers as 9MA0/31 Statistics and 9MA0/32 Mechanics; verify before deterministic URL mapping.",
+              "known_public_code_gap_years": [2024]
+            }
+          ]
+        },
+        "Physics": {
+          "A-Level": [
+            {
+              "spec_code": "9PH0/01",
+              "paper": "1",
+              "component_code": "01",
+              "title": "Advanced Physics I",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9PH0/02",
+              "paper": "2",
+              "component_code": "02",
+              "title": "Advanced Physics II",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9PH0/03",
+              "paper": "3",
+              "component_code": "03",
+              "title": "General and Practical Principles in Physics",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            }
+          ]
+        },
+        "Economics": {
+          "A-Level": [
+            {
+              "spec_code": "9EC0/01",
+              "paper": "1",
+              "component_code": "01",
+              "title": "Markets and Business Behaviour",
+              "qualification_variant": "Economics A",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9EC0/02",
+              "paper": "2",
+              "component_code": "02",
+              "title": "The National and Global Economy",
+              "qualification_variant": "Economics A",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            },
+            {
+              "spec_code": "9EC0/03",
+              "paper": "3",
+              "component_code": "03",
+              "title": "Microeconomics and Macroeconomics",
+              "qualification_variant": "Economics A",
+              "first_assessment_year": 2017,
+              "url_resolution": "aggregator_discovery_required",
+              "mark_scheme_resolution": "aggregator_discovery_required"
+            }
+          ]
         }
       }
     },

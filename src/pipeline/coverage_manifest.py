@@ -45,12 +45,12 @@ def stage_status(stages: Dict[str, Any], name: str) -> str:
     return "not_started"
 
 
-def document_status_from_stages(stages: Dict[str, Any], doc_type: str) -> Dict[str, Any]:
+def document_status_from_stages(stages: Dict[str, Any], doc_type: str, expected: bool = True) -> Dict[str, Any]:
     download = stage_status(stages, f"{doc_type}_download")
     extraction = stage_status(stages, f"{doc_type}_extraction")
     ingestion = stage_status(stages, f"{doc_type}_ingestion")
     return {
-        "expected": True,
+        "expected": expected,
         "discovered": "unknown",
         "downloaded": download,
         "ingested": ingestion,
@@ -132,10 +132,63 @@ def aqa_catalog_entries(
 def edexcel_catalog_entries(catalog: Dict[str, Any], subjects: Iterable[str], years: Iterable[int]) -> List[Dict[str, Any]]:
     edexcel = catalog.get("boards", {}).get("Edexcel", {})
     aggregators = edexcel.get("aggregator_urls", {})
+    catalog_subjects = edexcel.get("subjects", {})
     entries: List[Dict[str, Any]] = []
     for subject in subjects:
-        subject_cfg = aggregators.get(subject, {})
-        has_alevel = bool(subject_cfg.get("A-Level"))
+        subject_aggregators = aggregators.get(subject, {})
+        subject_papers = catalog_subjects.get(subject, {}).get("A-Level", [])
+        aggregator_url = subject_aggregators.get("A-Level")
+        if subject_papers:
+            for year in years:
+                for paper_info in subject_papers:
+                    first_assessment_year = paper_info.get("first_assessment_year")
+                    expected = not first_assessment_year or year >= int(first_assessment_year)
+                    blockers = []
+                    document_blockers = {"qp": [], "ms": ["edexcel_mark_scheme_resolver_missing"]}
+                    if not aggregator_url:
+                        document_blockers["qp"].append("edexcel_qp_aggregator_missing")
+                    if not expected:
+                        blockers.append("edexcel_before_first_assessment")
+                    gap_years = paper_info.get("known_public_code_gap_years")
+                    if paper_info.get("known_public_code_gap") and (
+                        not gap_years or year in {int(item) for item in gap_years}
+                    ):
+                        blockers.append("edexcel_public_code_variant_needs_verification")
+                    entries.append(
+                        {
+                            "board": "Edexcel",
+                            "subject": subject,
+                            "level": "A-Level",
+                            "year": year,
+                            "session": DEFAULT_SESSION_BY_YEAR.get(year, DEFAULT_SESSION),
+                            "paper": paper_info.get("paper", "TBD"),
+                            "tier": paper_info.get("tier"),
+                            "spec_code": paper_info.get("spec_code", ""),
+                            "component_code": paper_info.get("component_code", ""),
+                            "paper_title": paper_info.get("title", ""),
+                            "catalog_status": "partial" if expected else "known_unavailable",
+                            "catalog_source": "catalog.json:Edexcel.subjects",
+                            "urls": {"QP": aggregator_url, "MS": None},
+                            "document_expected": {"qp": expected, "ms": expected},
+                            "document_blockers": document_blockers,
+                            "blockers": blockers,
+                            "catalog_metadata": {
+                                key: value
+                                for key, value in paper_info.items()
+                                if key
+                                not in {
+                                    "paper",
+                                    "spec_code",
+                                    "component_code",
+                                    "title",
+                                    "tier",
+                                }
+                            },
+                        }
+                    )
+            continue
+
+        has_alevel = bool(aggregator_url)
         for year in years:
             blockers = []
             if not has_alevel:
@@ -150,9 +203,20 @@ def edexcel_catalog_entries(catalog: Dict[str, Any], subjects: Iterable[str], ye
                     "paper": "TBD",
                     "tier": None,
                     "spec_code": "",
+                    "component_code": "",
+                    "paper_title": "",
                     "catalog_status": "partial" if has_alevel else "missing",
                     "catalog_source": "catalog.json:Edexcel.aggregator_urls",
-                    "urls": {"QP": subject_cfg.get("A-Level"), "MS": None},
+                    "urls": {"QP": aggregator_url, "MS": None},
+                    "document_expected": {"qp": True, "ms": True},
+                    "document_blockers": {
+                        "qp": ["edexcel_paper_codes_missing"] if has_alevel else ["missing_edexcel_alevel_catalog"],
+                        "ms": (
+                            ["edexcel_mark_scheme_resolver_missing", "edexcel_paper_codes_missing"]
+                            if has_alevel
+                            else ["missing_edexcel_alevel_catalog"]
+                        ),
+                    },
                     "blockers": blockers,
                 }
             )
@@ -187,17 +251,29 @@ def build_manifest(
         )
         state_entry = pipeline_index.get(key, {})
         stages = state_entry.get("stages", {})
-        blockers = list(row.get("blockers", []))
-        documents = {doc_type: document_status_from_stages(stages, doc_type) for doc_type in DOC_TYPES}
+        row_blockers = list(row.get("blockers", []))
+        readiness_blockers = list(row_blockers)
+        document_expected = row.get("document_expected", {})
+        document_blockers = row.get("document_blockers", {})
+        documents = {
+            doc_type: document_status_from_stages(
+                stages,
+                doc_type,
+                expected=bool(document_expected.get(doc_type, True)),
+            )
+            for doc_type in DOC_TYPES
+        }
         for doc_type in DOC_TYPES:
             documents[doc_type]["discovered"] = bool(row.get("urls", {}).get(doc_type.upper()))
-            if row.get("catalog_status") in {"missing", "partial"} and row["board"] == "Edexcel":
+            doc_blockers = list(document_blockers.get(doc_type, []))
+            documents[doc_type]["blockers"] = sorted(set(doc_blockers))
+            if (row.get("catalog_status") == "missing" or doc_blockers) and row["board"] == "Edexcel":
                 documents[doc_type]["ingested"] = "blocked"
                 documents[doc_type]["downloaded"] = "blocked"
                 documents[doc_type]["extracted"] = "blocked"
-        if row["board"] == "Edexcel" and row.get("catalog_status") == "partial":
-            blockers.append("edexcel_paper_codes_missing")
-            blockers.append("edexcel_mark_scheme_mapping_missing")
+        if row["board"] == "Edexcel":
+            for doc_type in DOC_TYPES:
+                readiness_blockers.extend(documents[doc_type].get("blockers", []))
 
         entry_id = "|".join(
             [
@@ -221,12 +297,15 @@ def build_manifest(
                 "paper": row["paper"],
                 "tier": row["tier"],
                 "spec_code": row["spec_code"],
+                "component_code": row.get("component_code", ""),
+                "paper_title": row.get("paper_title", ""),
                 "catalog_status": row["catalog_status"],
                 "catalog_source": row["catalog_source"],
+                "catalog_metadata": row.get("catalog_metadata", {}),
                 "source": row["catalog_source"],
                 "documents": documents,
-                "readiness": readiness_for_documents(documents, blockers),
-                "blockers": sorted(set(blockers)),
+                "readiness": readiness_for_documents(documents, readiness_blockers),
+                "blockers": sorted(set(row_blockers)),
                 "pipeline_url": state_entry.get("url", ""),
             }
         )
@@ -304,7 +383,9 @@ def coverage_gaps(entries: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         for doc_type in DOC_TYPES:
             doc = entry["documents"][doc_type]
             issue = ""
-            if entry.get("blockers"):
+            if doc.get("blockers"):
+                issue = ",".join(doc["blockers"])
+            elif entry.get("blockers"):
                 issue = ",".join(entry["blockers"])
             elif doc.get("discovered") is not True:
                 issue = "not_discovered"

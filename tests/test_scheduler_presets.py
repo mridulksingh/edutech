@@ -11,6 +11,7 @@ def test_supported_boards_for_physics_alevel_includes_catalog_backed_boards():
 def test_supported_boards_for_economics_alevel_includes_aqa():
     boards = get_supported_boards_for_subject_level("Economics", "A-Level")
     assert "AQA" in boards
+    assert "Edexcel" in boards
 
 
 def test_dashboard_preset_scope_is_aqa_and_edexcel_only():
@@ -21,7 +22,7 @@ def test_dashboard_preset_scope_is_aqa_and_edexcel_only():
         board for board in get_supported_boards_for_subject_level("Economics", "A-Level") if board in {"AQA", "Edexcel"}
     ]
     assert physics_boards == ["AQA", "Edexcel"]
-    assert economics_boards == ["AQA"]
+    assert economics_boards == ["AQA", "Edexcel"]
 
 
 def test_periodic_subject_schedule_preset_uses_conservative_defaults():
