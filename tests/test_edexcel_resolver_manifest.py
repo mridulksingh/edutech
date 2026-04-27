@@ -246,6 +246,110 @@ def test_resolver_marks_ambiguous_and_missing_edexcel_labels():
     assert paper_3_ms["candidates"] == []
 
 
+@pytest.mark.parametrize("year", ["2024", "2023", "2022"])
+@pytest.mark.parametrize("component", ["31", "32"])
+def test_resolver_discovers_live_maths_31_32_variants_when_catalog_targets_are_exact(year, component):
+    target = {
+        "year": year,
+        "paper": component,
+        "spec_code": f"9MA0/{component}",
+        "component_code": component,
+    }
+    matches = resolve_scraped_document_matches(read_links("live_variants.html"), [target])
+
+    match = matches[(year, component, "QP")]
+    assert match["status"] == "discovered"
+    assert f"9MA0-{component}-question-paper-june-{year}.pdf" in match["url"]
+
+    assert matches[(year, component, "MS")]["status"] == "not_found"
+
+
+@pytest.mark.parametrize("year", ["2024", "2023", "2022"])
+def test_live_maths_31_32_variants_do_not_silently_map_to_paper_3(year):
+    target = {
+        "year": year,
+        "paper": "3",
+        "spec_code": "9MA0/03",
+        "component_code": "03",
+    }
+    matches = resolve_scraped_document_matches(read_links("live_variants.html"), [target])
+
+    paper_3_qp = matches[(year, "3", "QP")]
+    assert paper_3_qp["status"] == "not_found"
+    assert paper_3_qp["reason"] == "no_matching_pdf_link"
+    assert paper_3_qp["candidates"] == []
+
+
+@pytest.mark.parametrize("paper", ["1", "2", "3"])
+def test_resolver_discovers_live_physics_generic_questionpaper_urls(paper):
+    target = {
+        "year": "2018",
+        "paper": paper,
+        "spec_code": f"9PH0/0{paper}",
+        "component_code": f"0{paper}",
+    }
+    matches = resolve_scraped_document_matches(read_links("live_variants.html"), [target])
+
+    qp_match = matches[("2018", paper, "QP")]
+    assert qp_match["status"] == "discovered"
+    assert qp_match["url"].endswith(f"Questionpaper-ALevelPaper{paper}-June2018.pdf")
+
+    ms_match = matches[("2018", paper, "MS")]
+    assert ms_match["status"] == "not_found"
+    assert ms_match["reason"] == "no_matching_pdf_link"
+
+
+def test_resolver_rejects_as_physics_variant_when_target_is_alevel():
+    links = read_links("live_variants.html") + [
+        {
+            "label": "Download Paper",
+            "url": "https://qualifications.pearson.com/content/dam/pdf/AS-Level/Physics/2018/Questionpaper-ASPaper1-June2018.pdf",
+        }
+    ]
+    target = {
+        "year": "2018",
+        "paper": "1",
+        "spec_code": "9PH0/01",
+        "component_code": "01",
+    }
+
+    matches = resolve_scraped_document_matches(links, [target])
+
+    qp_match = matches[("2018", "1", "QP")]
+    assert qp_match["status"] == "discovered"
+    assert qp_match["url"].endswith("Questionpaper-ALevelPaper1-June2018.pdf")
+
+
+def test_resolver_parses_pearson_filename_year_and_underscore_que_tokens():
+    links = [
+        {
+            "label": "Download Paper",
+            "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20211007.pdf",
+        },
+        {
+            "label": "Download Mark Scheme",
+            "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20211216.pdf",
+        },
+        {
+            "label": "Download Past Paper",
+            "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-que-20240516.pdf",
+        },
+    ]
+
+    maths_matches = resolve_scraped_document_matches(
+        links,
+        [{"year": "2021", "paper": "1", "spec_code": "9MA0/01", "component_code": "01"}],
+    )
+    economics_matches = resolve_scraped_document_matches(
+        links,
+        [{"year": "2024", "paper": "1", "spec_code": "9EC0/01", "component_code": "01"}],
+    )
+
+    assert maths_matches[("2021", "1", "QP")]["status"] == "discovered"
+    assert maths_matches[("2021", "1", "MS")]["status"] == "discovered"
+    assert economics_matches[("2024", "1", "QP")]["status"] == "discovered"
+
+
 def test_manifest_exposes_edexcel_discovery_states_in_rows_and_summary():
     targets = [
         {"year": "2024", "paper": "1", "spec_code": "9MA0/01", "component_code": "01"},

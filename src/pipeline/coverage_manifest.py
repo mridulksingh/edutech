@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-from src.pipeline.url_resolver import URLResolver
+from src.pipeline.url_resolver import URLResolver, _scrape_pdf_links, resolve_scraped_document_matches
 
 
 MVP_BOARDS = ["AQA", "Edexcel"]
@@ -195,6 +195,11 @@ def edexcel_catalog_entries(
         subject_papers = catalog_subjects.get(subject, {}).get("A-Level", [])
         aggregator_url = subject_aggregators.get("A-Level")
         if subject_papers:
+            subject_discovery = (
+                _edexcel_discovery_for_subject(aggregator_url, subject_papers, years)
+                if scrape
+                else {}
+            )
             for year in years:
                 for paper_info in subject_papers:
                     first_assessment_year = paper_info.get("first_assessment_year")
@@ -227,6 +232,16 @@ def edexcel_catalog_entries(
                             "urls": {"QP": None, "MS": None},
                             "document_expected": {"qp": expected, "ms": expected},
                             "document_blockers": document_blockers,
+                            "document_discovery": {
+                                doc_type.lower(): subject_discovery.get(
+                                    (
+                                        str(year),
+                                        str(paper_info.get("paper", "")),
+                                        doc_type,
+                                    )
+                                )
+                                for doc_type in ("QP", "MS")
+                            },
                             "blockers": blockers,
                             "catalog_metadata": {
                                 key: value

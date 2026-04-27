@@ -43,9 +43,10 @@ _AGGREGATOR_DOMAINS = {
 def _classify_doc_type(label: str, url: str) -> Optional[str]:
     """Return QP/MS when a scraped link label looks like a paper document."""
     combined = f"{label} {Path(urlparse(url).path).name}".lower()
-    if re.search(r"\b(mark[\s_-]*scheme|marking[\s_-]*scheme|ms|rms)\b", combined):
+    normalized = re.sub(r"[\s_.-]+", " ", combined)
+    if re.search(r"\b(mark[\s_-]*scheme|markscheme|marking[\s_-]*scheme|ms|rms)\b", combined):
         return "MS"
-    if re.search(r"\b(question[\s_-]*paper|examination[\s_-]*paper|exam[\s_-]*paper|qp|que)\b", combined):
+    if re.search(r"\b(question paper|questionpaper|examination paper|exam paper|qp|que)\b", normalized):
         return "QP"
     return None
 
@@ -64,6 +65,14 @@ def _component_candidates(target: Dict[str, str]) -> set[str]:
 def _target_spec_base(target: Dict[str, str]) -> str:
     spec_code = str(target.get("spec_code", "")).strip().upper()
     return spec_code.split("/", 1)[0] if "/" in spec_code else spec_code
+
+
+def _level_from_spec_base(spec_base: str) -> Optional[str]:
+    if spec_base.startswith("9"):
+        return "A-Level"
+    if spec_base.startswith("8"):
+        return "AS-Level"
+    return None
 
 
 def resolve_scraped_document_matches(
@@ -108,6 +117,10 @@ def resolve_scraped_document_matches(
                 if target_spec and parsed_spec and _normalize_spec_code(parsed_spec) != target_spec:
                     continue
                 if spec_base and parsed_spec and not parsed_spec.startswith(spec_base):
+                    continue
+                parsed_level = meta.get("level")
+                target_level = _level_from_spec_base(spec_base)
+                if parsed_level and target_level and parsed_level != target_level:
                     continue
                 parsed_paper = str(meta.get("paper", "")).strip().lower()
                 if parsed_paper.lstrip("0") not in components:
@@ -299,15 +312,24 @@ def _extract_pdf_links_from_html(html: str, page_url: str) -> List[Dict[str, str
 def _parse_scraped_label(label: str, url: str) -> Optional[Dict[str, str]]:
     """Extract year, month, paper, tier from label + URL text."""
     combined = f"{label} {url}"
+    normalized = re.sub(r"[\s_.-]+", " ", combined.lower())
     meta: Dict[str, str] = {}
 
-    m = re.search(r"(20\d{2})", combined)
-    if m:
-        meta["year"] = m.group(1)
+    years = re.findall(r"(20\d{2})", combined)
+    if years:
+        # Pearson URLs often contain a qualification launch folder (e.g. 2015
+        # or 2017) before the actual exam date in the filename. Use the last
+        # year-like token so 9ec0-01-que-20240516 maps to 2024, not 2015.
+        meta["year"] = years[-1]
 
     m = re.search(r"\b(june|november|january|october|may)\b", combined.lower())
     if m:
         meta["month"] = m.group(1)
+
+    if re.search(r"\bas level\b|\baspaper\b|/as-level/", normalized):
+        meta["level"] = "AS-Level"
+    elif re.search(r"\ba level\b|\balevel\b|/a-level/", normalized):
+        meta["level"] = "A-Level"
 
     m = re.search(r"paper[\s_-]*(\d[A-Z]?)", combined, re.I)
     if not m:
@@ -315,7 +337,7 @@ def _parse_scraped_label(label: str, url: str) -> Optional[Dict[str, str]]:
     if m:
         meta["paper"] = m.group(1)
 
-    m = re.search(r"\b([0-9][A-Z]{2,3}[0-9])[\s/_-]*(\d{2})\b", combined, re.I)
+    m = re.search(r"([0-9][A-Z]{2,3}[0-9])[\s/_-]*(\d{2})(?=\D|$)", combined, re.I)
     if m:
         component = m.group(2)
         meta["spec_code"] = f"{m.group(1).upper()}/{component}"

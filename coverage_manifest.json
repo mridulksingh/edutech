@@ -57,7 +57,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_before_first_assessment",
       "level": "A-Level",
       "paper": "1",
       "subject": "Mathematics",
@@ -75,7 +75,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_before_first_assessment",
       "level": "A-Level",
       "paper": "2",
       "subject": "Mathematics",
@@ -93,7 +93,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_before_first_assessment",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
@@ -111,7 +111,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Mathematics",
@@ -129,7 +129,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Mathematics",
@@ -147,7 +147,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
@@ -158,42 +158,6 @@
       "doc_type": "QP",
       "issue": "not_found",
       "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2019
@@ -201,47 +165,11 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2020
     },
     {
       "board": "Edexcel",
@@ -255,7 +183,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
@@ -266,42 +194,6 @@
       "doc_type": "QP",
       "issue": "not_found",
       "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2021
@@ -309,47 +201,11 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2022
     },
     {
       "board": "Edexcel",
@@ -363,7 +219,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
@@ -374,42 +230,6 @@
       "doc_type": "QP",
       "issue": "not_found",
       "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2023
@@ -417,47 +237,11 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
       "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Mathematics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Mathematics",
-      "year": 2024
     },
     {
       "board": "Edexcel",
@@ -471,7 +255,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_public_code_variant_needs_verification",
       "level": "A-Level",
       "paper": "3",
       "subject": "Mathematics",
@@ -480,61 +264,7 @@
     {
       "board": "Edexcel",
       "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2017
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
+      "issue": "edexcel_qp_ambiguous_mapping",
       "level": "A-Level",
       "paper": "1",
       "subject": "Physics",
@@ -543,7 +273,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_ms_ambiguous_mapping",
       "level": "A-Level",
       "paper": "1",
       "subject": "Physics",
@@ -552,7 +282,7 @@
     {
       "board": "Edexcel",
       "doc_type": "QP",
-      "issue": "not_found",
+      "issue": "edexcel_qp_ambiguous_mapping",
       "level": "A-Level",
       "paper": "2",
       "subject": "Physics",
@@ -561,353 +291,11 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "edexcel_ms_ambiguous_mapping",
       "level": "A-Level",
       "paper": "2",
       "subject": "Physics",
       "year": 2018
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2018
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2018
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2019
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2020
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2021
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2022
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Physics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Physics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Physics",
-      "year": 2024
     },
     {
       "board": "Edexcel",
@@ -921,7 +309,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -939,7 +327,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -957,7 +345,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -975,7 +363,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -993,7 +381,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -1011,7 +399,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -1029,7 +417,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -1047,7 +435,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -1065,7 +453,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -1083,7 +471,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -1101,7 +489,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -1119,7 +507,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -1137,7 +525,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -1155,7 +543,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -1173,7 +561,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -1191,7 +579,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
@@ -1209,7 +597,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
@@ -1227,7 +615,7 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
@@ -1245,65 +633,11 @@
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Economics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Economics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "2",
-      "subject": "Economics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
-      "issue": "not_found",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Economics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "3",
-      "subject": "Economics",
-      "year": 2023
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "QP",
       "issue": "not_found",
       "level": "A-Level",
       "paper": "1",
       "subject": "Economics",
-      "year": 2024
-    },
-    {
-      "board": "Edexcel",
-      "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
-      "level": "A-Level",
-      "paper": "1",
-      "subject": "Economics",
-      "year": 2024
+      "year": 2023
     },
     {
       "board": "Edexcel",
@@ -1312,16 +646,16 @@
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
-      "year": 2024
+      "year": 2023
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "2",
       "subject": "Economics",
-      "year": 2024
+      "year": 2023
     },
     {
       "board": "Edexcel",
@@ -1330,16 +664,16 @@
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
-      "year": 2024
+      "year": 2023
     },
     {
       "board": "Edexcel",
       "doc_type": "MS",
-      "issue": "edexcel_mark_scheme_resolver_missing",
+      "issue": "not_found",
       "level": "A-Level",
       "paper": "3",
       "subject": "Economics",
-      "year": 2024
+      "year": 2023
     }
   ],
   "entries": [
@@ -4102,17 +3436,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4120,12 +3454,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4135,7 +3471,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4158,17 +3494,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4176,12 +3512,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4191,7 +3529,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -4214,17 +3552,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4232,12 +3570,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4247,7 +3587,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -4270,17 +3610,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4288,12 +3628,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4303,7 +3645,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4326,17 +3668,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4344,12 +3686,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4359,7 +3703,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -4382,17 +3726,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4400,12 +3744,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4415,7 +3761,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -4438,17 +3784,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4456,12 +3802,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4471,7 +3819,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4494,17 +3842,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4512,12 +3860,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4527,7 +3877,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -4550,17 +3900,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4568,12 +3918,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4583,7 +3935,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -4606,17 +3958,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4624,12 +3976,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4639,7 +3993,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4662,17 +4016,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4680,12 +4034,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4695,7 +4051,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -4718,17 +4074,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4736,12 +4092,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4751,7 +4109,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -4774,17 +4132,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4792,12 +4150,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4807,7 +4167,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4830,17 +4190,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4848,12 +4208,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4863,7 +4225,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -4886,17 +4248,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4904,12 +4266,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4919,7 +4283,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -4942,17 +4306,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -4960,12 +4324,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -4975,7 +4341,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -4998,17 +4364,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5016,12 +4382,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5031,7 +4399,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -5054,17 +4422,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5072,12 +4440,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5087,7 +4457,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -5110,17 +4480,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5128,12 +4498,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5143,7 +4515,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -5166,17 +4538,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5184,12 +4556,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5199,7 +4573,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -5222,17 +4596,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5240,12 +4614,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5255,7 +4631,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -5278,30 +4654,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Past Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-que-20240516.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-que-20240516.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5311,7 +4699,7 @@
       "paper": "1",
       "paper_title": "Markets and Business Behaviour",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/01",
@@ -5334,30 +4722,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Past Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-que-20240521.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-que-20240521.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5367,7 +4767,7 @@
       "paper": "2",
       "paper_title": "The National and Global Economy",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/02",
@@ -5390,30 +4790,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Past Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-que-20240608.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-que-20240608.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5423,7 +4835,7 @@
       "paper": "3",
       "paper_title": "Microeconomics and Macroeconomics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9EC0/03",
@@ -5447,17 +4859,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": false,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5465,12 +4877,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": false,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5504,17 +4918,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": false,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5522,12 +4936,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": false,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5565,17 +4981,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": false,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5583,12 +4999,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": false,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5620,17 +5038,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5638,12 +5056,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5653,7 +5073,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -5675,17 +5095,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5693,12 +5113,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5708,7 +5130,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -5734,17 +5156,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5752,12 +5174,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5767,7 +5191,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -5789,30 +5213,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20190815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20190815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20190606.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20190606.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5822,7 +5258,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -5844,30 +5280,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20190815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20190815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20190613.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20190613.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5877,7 +5325,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -5903,17 +5351,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -5921,12 +5369,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5936,7 +5386,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -5958,30 +5408,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_msc_20201217.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_msc_20201217.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20201008.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20201008.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -5991,7 +5453,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -6013,30 +5475,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_msc_20201217.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_msc_20201217.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20201015.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20201015.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6046,7 +5520,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -6072,17 +5546,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -6090,12 +5564,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6105,7 +5581,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -6127,30 +5603,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20211216.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20211216.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20211007.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_que_20211007.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6160,7 +5648,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -6182,30 +5670,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20211216.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20211216.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20211014.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_que_20211014.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6215,7 +5715,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -6241,17 +5741,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -6259,12 +5759,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6274,7 +5776,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -6296,30 +5798,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-01-rms-20220818.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-01-rms-20220818.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-01-que-20220608.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-01-que-20220608.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6329,7 +5843,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -6351,30 +5865,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-02-rms-20220818.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-02-rms-20220818.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-02-que-20220615.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-02-que-20220615.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6384,7 +5910,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -6410,17 +5936,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -6428,12 +5954,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6443,7 +5971,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -6465,30 +5993,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM329ma0-01-rms-20230817.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM329ma0-01-rms-20230817.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM319ma0-01-que-20230607.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM319ma0-01-que-20230607.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6498,7 +6038,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -6520,30 +6060,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM349ma0-02-rms-20230817.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM349ma0-02-rms-20230817.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM339ma0-02-que-20230614.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM339ma0-02-que-20230614.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6553,7 +6105,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -6579,17 +6131,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -6597,12 +6149,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6612,7 +6166,7 @@
       "paper": "3",
       "paper_title": "Statistics and Mechanics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_found",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/03",
@@ -6634,30 +6188,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20240605.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-que-20240605.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6667,7 +6233,7 @@
       "paper": "1",
       "paper_title": "Pure Mathematics 1",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/01",
@@ -6689,30 +6255,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Mark Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20240612.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-que-20240612.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6722,7 +6300,7 @@
       "paper": "2",
       "paper_title": "Pure Mathematics 2",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9MA0/02",
@@ -6750,17 +6328,17 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
-          ],
+          "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
-          "downloaded": "blocked",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
@@ -6768,12 +6346,14 @@
           "blockers": [],
           "discovered": false,
           "discovery_candidates": [],
+          "discovery_reason": "no_matching_pdf_link",
           "discovery_status": "not_found",
           "discovery_url": "",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6805,30 +6385,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20170816.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20170816.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20170615.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20170615.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6838,7 +6430,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -6860,30 +6452,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20170816.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20170816.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20170621.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20170621.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6893,7 +6497,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -6915,30 +6519,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20170816.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20170816.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20170629.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20170629.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -6948,7 +6564,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -6971,29 +6587,53 @@
         "ms": {
           "approved": "unknown",
           "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+            "edexcel_ms_ambiguous_mapping"
           ],
           "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper1-June2018.pdf"
+            },
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ASPaper1-June2018.pdf"
+            }
+          ],
+          "discovery_reason": "multiple_matching_pdf_links",
+          "discovery_status": "ambiguous",
           "discovery_url": "",
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
-          "blockers": [],
+          "blockers": [
+            "edexcel_qp_ambiguous_mapping"
+          ],
           "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper1-June2018.pdf"
+            },
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ASPaper1-June2018.pdf"
+            }
+          ],
+          "discovery_reason": "multiple_matching_pdf_links",
+          "discovery_status": "ambiguous",
           "discovery_url": "",
-          "downloaded": "not_started",
+          "downloaded": "blocked",
           "expected": true,
-          "extracted": "not_started",
-          "ingested": "not_started",
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7026,29 +6666,53 @@
         "ms": {
           "approved": "unknown",
           "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+            "edexcel_ms_ambiguous_mapping"
           ],
           "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper2-June2018.pdf"
+            },
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ASPaper2-June2018.pdf"
+            }
+          ],
+          "discovery_reason": "multiple_matching_pdf_links",
+          "discovery_status": "ambiguous",
           "discovery_url": "",
           "downloaded": "blocked",
           "expected": true,
           "extracted": "blocked",
           "ingested": "blocked",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
-          "blockers": [],
+          "blockers": [
+            "edexcel_qp_ambiguous_mapping"
+          ],
           "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper2-June2018.pdf"
+            },
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ASPaper2-June2018.pdf"
+            }
+          ],
+          "discovery_reason": "multiple_matching_pdf_links",
+          "discovery_status": "ambiguous",
           "discovery_url": "",
-          "downloaded": "not_started",
+          "downloaded": "blocked",
           "expected": true,
-          "extracted": "not_started",
-          "ingested": "not_started",
+          "extracted": "blocked",
+          "ingested": "blocked",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7080,30 +6744,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper3-June2018.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper3-June2018.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper3-June2018.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper3-June2018.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7113,7 +6789,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7135,30 +6811,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20190815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20190815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20190521.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20190521.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7168,7 +6856,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -7190,30 +6878,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20190815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20190815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20190525.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20190525.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7223,7 +6923,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -7245,30 +6945,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20190815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20190815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20190604.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20190604.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7278,7 +6990,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7300,30 +7012,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20201217.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20201217.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20201010.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20201010.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7333,7 +7057,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -7355,30 +7079,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20201217.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20201217.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20201016.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20201016.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7388,7 +7124,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -7410,30 +7146,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_msc_20201217.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_msc_20201217.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20201022.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20201022.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7443,7 +7191,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7465,30 +7213,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20211216.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20211216.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20211009.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_que_20211009.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7498,7 +7258,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -7520,30 +7280,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20211216.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20211216.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20211015.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_que_20211015.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7553,7 +7325,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -7575,30 +7347,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20211216.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20211216.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20211021.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_que_20211021.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7608,7 +7392,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "november",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7630,30 +7414,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-01-rms-20220818.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-01-rms-20220818.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-01-que-20220527.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-01-que-20220527.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7663,7 +7459,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -7685,30 +7481,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-02-rms-20220818.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-02-rms-20220818.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-02-que-20220611.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-02-que-20220611.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7718,7 +7526,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -7740,30 +7548,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-03-rms-20220818.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-03-rms-20220818.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-03-que-20220617.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-03-que-20220617.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7773,7 +7593,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7795,30 +7615,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH329ph0-01-rms-20230817.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH329ph0-01-rms-20230817.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH319ph0-01-que-20230525.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH319ph0-01-que-20230525.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7828,7 +7660,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -7850,30 +7682,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH349ph0-02-rms-20230817.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH349ph0-02-rms-20230817.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH339ph0-02-que-20230610.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH339ph0-02-que-20230610.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7883,7 +7727,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -7905,30 +7749,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH369ph0-03-rms-20230817.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH369ph0-03-rms-20230817.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH359ph0-03-que-20230616.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH359ph0-03-que-20230616.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7938,7 +7794,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -7960,30 +7816,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-que-20240525.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-que-20240525.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -7993,7 +7861,7 @@
       "paper": "1",
       "paper_title": "Advanced Physics I",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/01",
@@ -8015,30 +7883,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-que-20240607.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-que-20240607.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -8048,7 +7928,7 @@
       "paper": "2",
       "paper_title": "Advanced Physics II",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/02",
@@ -8070,30 +7950,42 @@
       "documents": {
         "ms": {
           "approved": "unknown",
-          "blockers": [
-            "edexcel_mark_scheme_resolver_missing"
+          "blockers": [],
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Marking Scheme",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-rms-20240815.pdf"
+            }
           ],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
-          "downloaded": "blocked",
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-rms-20240815.pdf",
+          "downloaded": "not_started",
           "expected": true,
-          "extracted": "blocked",
-          "ingested": "blocked",
+          "extracted": "not_started",
+          "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         },
         "qp": {
           "approved": "unknown",
           "blockers": [],
-          "discovered": false,
-          "discovery_candidates": [],
-          "discovery_status": "not_found",
-          "discovery_url": "",
+          "discovered": true,
+          "discovery_candidates": [
+            {
+              "label": "Download Paper",
+              "url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-que-20240618.pdf"
+            }
+          ],
+          "discovery_reason": "",
+          "discovery_status": "discovered",
+          "discovery_url": "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-que-20240618.pdf",
           "downloaded": "not_started",
           "expected": true,
           "extracted": "not_started",
           "ingested": "not_started",
+          "rejected_candidates": [],
           "reviewed": "unknown"
         }
       },
@@ -8103,7 +7995,7 @@
       "paper": "3",
       "paper_title": "General and Practical Principles in Physics",
       "pipeline_url": "",
-      "readiness": "blocked",
+      "readiness": "not_started",
       "session": "june",
       "source": "catalog.json:Edexcel.subjects",
       "spec_code": "9PH0/03",
@@ -8112,7 +8004,7 @@
       "year": 2024
     }
   ],
-  "generated_at_utc": "2026-04-27T18:51:35Z",
+  "generated_at_utc": "2026-04-27T20:40:50Z",
   "scope": {
     "boards": [
       "AQA",
@@ -8157,7 +8049,9 @@
         "not_started": 44
       },
       "Edexcel": {
-        "blocked": 72
+        "blocked": 6,
+        "not_found": 29,
+        "not_started": 37
       }
     },
     "by_board_subject_level": [
@@ -8184,21 +8078,25 @@
         "subject": "Physics"
       },
       {
-        "blocked": 24,
         "board": "Edexcel",
         "level": "A-Level",
+        "not_found": 21,
+        "not_started": 3,
         "subject": "Economics"
       },
       {
-        "blocked": 24,
+        "blocked": 4,
         "board": "Edexcel",
         "level": "A-Level",
+        "not_found": 8,
+        "not_started": 12,
         "subject": "Mathematics"
       },
       {
-        "blocked": 24,
+        "blocked": 2,
         "board": "Edexcel",
         "level": "A-Level",
+        "not_started": 22,
         "subject": "Physics"
       }
     ],
@@ -8207,50 +8105,54 @@
       "partial": 69,
       "ready": 56
     },
-    "coverage_gap_count": 149,
+    "coverage_gap_count": 75,
     "documents": {
       "ms": {
-        "discovered": 56,
-        "discovery_discovered": 56,
-        "discovery_not_found": 72,
-        "downloaded_blocked": 72,
+        "discovered": 93,
+        "discovery_ambiguous": 2,
+        "discovery_discovered": 93,
+        "discovery_not_found": 33,
+        "downloaded_blocked": 2,
         "downloaded_done": 8,
-        "downloaded_not_found": 2,
-        "downloaded_not_started": 46,
-        "expected": 125,
-        "ingested_blocked": 72,
-        "ingested_done": 4,
-        "ingested_not_started": 52
-      },
-      "qp": {
-        "discovered": 56,
-        "discovery_discovered": 56,
-        "discovery_not_found": 72,
-        "downloaded_done": 10,
         "downloaded_not_found": 2,
         "downloaded_not_started": 116,
         "expected": 125,
+        "ingested_blocked": 2,
+        "ingested_done": 4,
+        "ingested_not_started": 122
+      },
+      "qp": {
+        "discovered": 93,
+        "discovery_ambiguous": 2,
+        "discovery_discovered": 93,
+        "discovery_not_found": 33,
+        "downloaded_blocked": 2,
+        "downloaded_done": 10,
+        "downloaded_not_found": 2,
+        "downloaded_not_started": 114,
+        "expected": 125,
+        "ingested_blocked": 2,
         "ingested_done": 8,
         "ingested_failed": 1,
-        "ingested_not_started": 118,
+        "ingested_not_started": 116,
         "ingested_skipped": 1
       }
     },
     "entries": 128,
     "readiness": {
-      "blocked": 72,
+      "blocked": 6,
       "failed": 1,
       "in_progress": 6,
       "ingested": 3,
-      "not_found": 2,
-      "not_started": 44
+      "not_found": 31,
+      "not_started": 81
     },
     "totals": {
-      "ms_discovered": 56,
+      "ms_discovered": 93,
       "ms_expected": 125,
       "ms_ingested": 4,
       "paper_rows": 128,
-      "qp_discovered": 56,
+      "qp_discovered": 93,
       "qp_expected": 125,
       "qp_ingested": 8
     }
