@@ -2429,6 +2429,1431 @@
           "status": "not_found"
         }
       }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-01-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:37.434592+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-01-rms-20240815.pdf",
+          "hash": "0c28beb01c73e3234ebb0b72fc498dc8bf7ba52a73d36aba8f6089da5dfbb1a2"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-02-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:37.526580+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-02-rms-20240815.pdf",
+          "hash": "97c007421ba3abac536b9dd7ff127e5a318bea1380f5b4a1117f454f14708a58"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-que-20240621.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:38.402302+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-31-que-20240621.pdf",
+          "hash": "5d8d891d3b5c0036916757108e5e6e7bd1e23819ca2e337a802a4bba67733cd4"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-31-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:38.916365+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-31-rms-20240815.pdf",
+          "hash": "d247f43c4fcb61e60ab5ba5cae4b7f3c60f7be49898221593f99c45ff38d2585"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-que-20240621.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:39.426048+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-32-que-20240621.pdf",
+          "hash": "1010f9c2b08dd8a873901d6d3d50823863ba2f35522c08cae2b409b0790c5855"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Mathematics/2017/Exam-materials/9ma0-32-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:39.924722+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2024\\9ma0-32-rms-20240815.pdf",
+          "hash": "fefc24d78ea4321e1ce5388c4d84a795f637e6bea0b31ad2173c1f8fbccc75ff"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM329ma0-01-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:39.968864+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM329ma0-01-rms-20230817.pdf",
+          "hash": "5f6c8ab5947b5f2fce2a69d4424e50646fd99a2df7db9ee6d9f34de2afb27978"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM349ma0-02-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:40.010690+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM349ma0-02-rms-20230817.pdf",
+          "hash": "a60ee5f4655d55567459659fc2db056fabe8b839045d8a5d9bf0f6d807b835bd"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM359ma0-31-que-20230621.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:40.891479+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM359ma0-31-que-20230621.pdf",
+          "hash": "b46109568eb19657f7a9437c00a0c489a3f468be478230958c98e5b9876d93ce"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM369ma0-31-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:41.357913+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM369ma0-31-rms-20230817.pdf",
+          "hash": "e73f42ea1ab3235f3a1810f7a3c3c079d52d9da5c55ecd1a4fd802601223c574"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM379ma0-32-que-20230621.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:41.832622+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM379ma0-32-que-20230621.pdf",
+          "hash": "4d8b97e58e553322ccfa275ac8b29998340f91146de2996d342b19207ffa0693"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/default/files/revisionmaths/documents/EAM389ma0-32-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:42.852441+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2023\\EAM389ma0-32-rms-20230817.pdf",
+          "hash": "40e3150f10cb6b26d108d43be5378beff6508d5a54ba564d7b5b6bfe25cf693e"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-01-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:42.926924+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-01-rms-20220818.pdf",
+          "hash": "8be74175a766da0e813eb35547b663cd4a3fa8476e08054441f2b8bd07752e88"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-02-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:42.995321+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-02-rms-20220818.pdf",
+          "hash": "c8949b091b4b01a60d18484107a09a9cd9b9f95081f0926bf27c503c406345c3"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-31-que-20220622.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:43.899689+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-31-que-20220622.pdf",
+          "hash": "78e19fee9373b80078cf0b8ae108f742000dffe111b10dcd9f90983e051be284"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-31-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:44.362765+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-31-rms-20220818.pdf",
+          "hash": "06843b05211a723ae456768860e264117ef7e6ee5ac43cccbd1ff075c1ef2beb"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-32-que-20220622.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:44.828111+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-32-que-20220622.pdf",
+          "hash": "76df109bf787c4dcb53745335d5149dd2403df3cdfd18f135f2e04f66b0c8deb"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9ma0-32-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:45.293061+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2022\\9ma0-32-rms-20220818.pdf",
+          "hash": "ecaf942cf0a02bc132ca54675ac7422fcfe4ae56a32ad078a86f8c33bf0706c1"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:45.352744+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_01_rms_20211216.pdf",
+          "hash": "673ce16d928cbc30130128aa3d772a1cea29dde9a1766635aed7f75121280058"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:45.434185+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_02_rms_20211216.pdf",
+          "hash": "4fdc31c848c54cfd43c41ee5fd729988cc4aae04711db4795cc29592cf725ebe"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_que_20211019.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:45.920883+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_31_que_20211019.pdf",
+          "hash": "001f553b92066dc6902b68aa01eef26278c354f476c29ca091037ff398f5f464"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:46.387533+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_31_rms_20211216.pdf",
+          "hash": "555188752325b46a2a723f9c36a5c810150b0146edc210c0ef27029bf1763870"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_que_20211019.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:46.865654+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_32_que_20211019.pdf",
+          "hash": "87b140b6176875d12b65333b123ba5e027c30f2d5580c3f585a21116630ab702"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:47.338296+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2021\\9MA0_32_rms_20211216.pdf",
+          "hash": "bc18f610a160b6fd01e8a9054f22c54701559508ba225032359ee1d9617d278d"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:47.403457+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_01_msc_20201217.pdf",
+          "hash": "7e16c08be251850157e442b31babcc7545bf4dc3d88c360b767869eb2eff2449"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:47.474126+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_02_msc_20201217.pdf",
+          "hash": "31ffd4f6595a46cf90909df6ac211ca5e2880d5f7f262e5b26a93f0aad141aff"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_que_20201020.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:47.978071+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_31_que_20201020.pdf",
+          "hash": "78466ab9ddfe054295c24ee94c91b34e88593a543cc48f905005d2e863378097"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:48.460095+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_31_msc_20201217.pdf",
+          "hash": "04869ada7a68697b0b17ffb30f21e35895ffccfe02100392455a5063423695e8"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_que_20201020.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:48.936483+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_32_que_20201020.pdf",
+          "hash": "8b7be39072db9329218b4b9dcde677474695740c46bbc38ecbdc56109eb47165"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:49.397996+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2020\\9MA0_32_msc_20201217.pdf",
+          "hash": "661d74c8cd26fceb33df209d2a0ed1b2996e4f2b291211dca2749cd0fd2cced4"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_01_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9MA0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:50.117763+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_01_rms_20190815.pdf",
+          "hash": "adba10425dc5498efc93bd332f7360925da7122cd7b364eef29d5ab0187ad930"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_02_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9MA0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:50.193362+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_02_rms_20190815.pdf",
+          "hash": "53e7850a2d7df74e4861af008ac401448815f3326f3d9db7b934f8bc703b5ff6"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_que_20190615.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:51.207502+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_31_que_20190615.pdf",
+          "hash": "caf64ee2be9938a17025f984febdafad499b50b9aeaf413515d9eabfb1640f92"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_31_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "31",
+      "tier": null,
+      "spec_code": "9MA0/31",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:52.158920+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_31_rms_20190815.pdf",
+          "hash": "02ea0bc9a947367f57d3953c354b370d1af015f519850f504f5dd417d745a3f3"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_que_20190615.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:52.657549+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_32_que_20190615.pdf",
+          "hash": "c802bf701889f98b22b9bcf5c343579a4dd1f71093a668e99381cbb171bef738"
+        }
+      }
+    },
+    "https://revisionmaths.com/sites/mathsrevision.net/files/imce/9MA0_32_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Mathematics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "32",
+      "tier": null,
+      "spec_code": "9MA0/32",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:53.133073+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Mathematics\\A-Level\\2019\\9MA0_32_rms_20190815.pdf",
+          "hash": "2400176244ab15340f616119c3852d442fcc33586cda5061262c7df3ce8a9c0d"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:53.179428+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\9ph0-01-rms-20240815.pdf",
+          "hash": "73d572d302289b3cb6be573ca3006ce752e7967e3b62fde21eb5f1ce3b652888"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:53.249609+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\9ph0-02-rms-20240815.pdf",
+          "hash": "184723ce0e46fb343caf451246f8d1121255411967e899190af9c5527c03f7ff"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:53.313945+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\9ph0-03-rms-20240815.pdf",
+          "hash": "a0f64f9638bd95cee4477d67c67b26724b6c85312dbec5a7303d0ef575bfbeac"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/8ph0-01-que-20240516.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "8PH0/01",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:53.863494+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\8ph0-01-que-20240516.pdf",
+          "hash": "5377059ff891f84160134efa678370acf8cede80f60a69d1c6ce2db380111379"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/8ph0-01-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "8PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:54.408443+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\8ph0-01-rms-20240815.pdf",
+          "hash": "9a6f99e691f9cef49ea1fe9563ca34508808ee7a4917e3593256c6e2eff85c2f"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/8ph0-02-que-20240523.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "8PH0/02",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:54.977405+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\8ph0-02-que-20240523.pdf",
+          "hash": "701c1eac7caa423ebff0b0104f18a072dd70d858be7160346b9d802c4faad3d8"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/8ph0-02-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "8PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.500703+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2024\\8ph0-02-rms-20240815.pdf",
+          "hash": "c53d9bd527bee094280dc756df6311462ab1c5b53483e72d37801680b8e690bf"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH329ph0-01-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.586933+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2023\\EAPH329ph0-01-rms-20230817.pdf",
+          "hash": "acf409cdb5b8a4b981f444f4509cebc6cbae32f9348dd87d662fc8a618478236"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH349ph0-02-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.664790+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2023\\EAPH349ph0-02-rms-20230817.pdf",
+          "hash": "fa3afeb9a5e4abfd3c4d2c1cf06f4dba502952c8cc9ffda0c75828160d5d9464"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/default/files/revisionscience/documents/EAPH369ph0-03-rms-20230817.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2023,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.729858+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2023\\EAPH369ph0-03-rms-20230817.pdf",
+          "hash": "3f598b4f0c8ce9c64db1edaea688c8cdfebb12359376e8f4fe641b56fde10897"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-01-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.803323+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2022\\9ph0-01-rms-20220818.pdf",
+          "hash": "a53197c2cd26898b3b79106ddb4fe3af4be6c21556dcacb2c4d342f3f8810812"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-02-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.878677+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2022\\9ph0-02-rms-20220818.pdf",
+          "hash": "8ed913c908b3cd6361068e3d888bc849e748d1e8981c662ec3c941ead016fc65"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9ph0-03-rms-20220818.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2022,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:55.946518+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2022\\9ph0-03-rms-20220818.pdf",
+          "hash": "823fdeb31feb5d3df9a1ab59227b4e211c5c81ed5fae711249ec1b9e47f8c544"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.026201+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2021\\9PH0_01_rms_20211216.pdf",
+          "hash": "88e8ca86e35f822f8c37c11c1b76420c2d896ceab3f0875cb20fdddd03ca8489"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.104653+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2021\\9PH0_02_rms_20211216.pdf",
+          "hash": "e320a1f85e1b8158e3b09eca4a3f3758b44c8237d96a926dfbefbd156c61b892"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20211216.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2021,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.182622+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2021\\9PH0_03_rms_20211216.pdf",
+          "hash": "9277f2f92505f53505fe75b7d79354e98ce6bb3d1424c612f284d5ae91817d37"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.258207+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2020\\9PH0_01_msc_20201217.pdf",
+          "hash": "4f906c79515c7f8c56c9b8731a89ef05c64f5f0919733b5e155df9e776547149"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.328130+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2020\\9PH0_02_msc_20201217.pdf",
+          "hash": "83bec1584b7435621b795173f10539500b08a37e4f5128ba41ff69f26714fedf"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_msc_20201217.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2020,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.396773+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2020\\9PH0_03_msc_20201217.pdf",
+          "hash": "fb499e73b5701fdec31021775945ab688daf2699f3ecddedac2d3ae97addf5af"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:56.988589+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2019\\9PH0_01_rms_20190815.pdf",
+          "hash": "04d54f47123104e6c5b348151863bdb843ce63009fa6af9fa06fe6e091e0842a"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:57.479746+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2019\\9PH0_02_rms_20190815.pdf",
+          "hash": "f9a8c9b82da0d1af7a38fd98e6452c75e8a9ca1c7165129de1d7866d189d2668"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20190815.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2019,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:57.996982+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2019\\9PH0_03_rms_20190815.pdf",
+          "hash": "6e5c7d26869c6f498a49b1bf5a09a4679226d083a0e148869f9efd3d429cdebc"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper1-June2018.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:58.858127+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2018\\Questionpaper-ALevelPaper1-June2018.pdf",
+          "hash": "c0a3f8a95067d8603c5adf23a377342fe9a8cf191214553a79e45d4434080799"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper1-June2018.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T06:59:59.362670+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2018\\Markscheme-ALevelPaper1-June2018.pdf",
+          "hash": "de1963a2f94aadd0bd264deb4202ffe19b40a556e0ba4e0dde1225cf76047670"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/Questionpaper-ALevelPaper2-June2018.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T06:59:59.854725+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2018\\Questionpaper-ALevelPaper2-June2018.pdf",
+          "hash": "92f4156e281c7b8b74c6ea0a9fa354c96328fb10238f64e5b2242449a82e8046"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper2-June2018.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.335506+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2018\\Markscheme-ALevelPaper2-June2018.pdf",
+          "hash": "dc93027005325d865c9b0b7a3afa00b9890fdd77031763cee38acf7084f33dbb"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/Markscheme-ALevelPaper3-June2018.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2018,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.386796+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2018\\Markscheme-ALevelPaper3-June2018.pdf",
+          "hash": "f4bfb20cfa458d3e29467f1116842bfbe0528ef5ab28a91682af0d06f27e2f4e"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_01_msc_20170816.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2017,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9PH0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.463744+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2017\\9PH0_01_msc_20170816.pdf",
+          "hash": "d2eacbf764c96fcab2293e6ab761676758b5664437b2837313037933ab34d14c"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_02_msc_20170816.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2017,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9PH0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.536692+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2017\\9PH0_02_msc_20170816.pdf",
+          "hash": "5aed1b87e9ff13685cf0642772c3437658ef4ad5f03bb5c8f942223d6edc4077"
+        }
+      }
+    },
+    "https://revisionscience.com/sites/revisionscience.com/files/imce/9PH0_03_rms_20170816.pdf": {
+      "board": "Edexcel",
+      "subject": "Physics",
+      "level": "A-Level",
+      "year": 2017,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9PH0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.619099+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Physics\\A-Level\\2017\\9PH0_03_rms_20170816.pdf",
+          "hash": "be5979de8023f6e5f9014df66dba4ff4a7e17e30ad7231107cb1f7e76818e4f6"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9EC0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.699329+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9ec0-01-rms-20240815.pdf",
+          "hash": "068f7674bc1ee48752fe0b900ad74a8f24bf86d9bf92b62943c789288ce8ba03"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9EC0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.803019+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9ec0-02-rms-20240815.pdf",
+          "hash": "1df91dde3ea1c42daf2d8b78bb37a3e6bff7d4926d3716be230d5f7aef4c8a92"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9EC0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:00.887363+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9ec0-03-rms-20240815.pdf",
+          "hash": "0455e4ac03dec8756e628e03d5a08af52e8cc9763806d56b8d1c1b6712685fdb"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-que-20240516.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9EB0/01",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T07:00:01.398320+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-01-que-20240516.pdf",
+          "hash": "f1d5cb0a6e806e0bdc6409a413e16c1bf781de9be856b54110cf8ef3b0df9214"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "1",
+      "tier": null,
+      "spec_code": "9EB0/01",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:01.949654+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-01-rms-20240815.pdf",
+          "hash": "d7cd5fb16774d2bbb2e9c9ad9525961565c53c63d78ba94109fbc4fd3e670aa1"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-02-que-20240521.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9EB0/02",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T07:00:02.461649+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-02-que-20240521.pdf",
+          "hash": "94d0b8ed52bd598efd4ad8e9d89eeb65809d4d02f552e7707cb8f01c7aa920f7"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-02-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "2",
+      "tier": null,
+      "spec_code": "9EB0/02",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:02.991101+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-02-rms-20240815.pdf",
+          "hash": "f314497b3ef86df590758ee48403bb40822900ee28b9cd43ff8ba8fa1a16196e"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-que-20240608.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9EB0/03",
+      "doc_type": "QP",
+      "stages": {
+        "qp_download": {
+          "ts": "2026-04-28T07:00:03.495671+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-03-que-20240608.pdf",
+          "hash": "d7fc76f18a0ccc4b42e020177ac5049ab64968fee00f9da683973e8ea6befee7"
+        }
+      }
+    },
+    "https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-rms-20240815.pdf": {
+      "board": "Edexcel",
+      "subject": "Economics",
+      "level": "A-Level",
+      "year": 2024,
+      "month": "unknown",
+      "paper": "3",
+      "tier": null,
+      "spec_code": "9EB0/03",
+      "doc_type": "MS",
+      "stages": {
+        "ms_download": {
+          "ts": "2026-04-28T07:00:04.030315+00:00",
+          "status": "done",
+          "local_path": "downloads\\Edexcel\\Economics\\A-Level\\2024\\9eb0-03-rms-20240815.pdf",
+          "hash": "2deae266682f192b367c999a5afc871492e92188aef3af63f0a964c759b7691e"
+        }
+      }
     }
   }
 }

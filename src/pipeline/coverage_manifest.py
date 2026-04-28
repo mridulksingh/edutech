@@ -95,6 +95,11 @@ def index_pipeline_state(state: Dict[str, Any]) -> Dict[Tuple[str, ...], Dict[st
             entry.get("paper"),
             entry.get("spec_code"),
         )
+        if key in indexed:
+            indexed[key].setdefault("stages", {}).update(entry.get("stages", {}))
+            if entry.get("doc_type") == "QP":
+                indexed[key]["url"] = url
+            continue
         merged = dict(entry)
         merged["url"] = url
         indexed[key] = merged
